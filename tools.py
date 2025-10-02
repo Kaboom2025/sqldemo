@@ -92,6 +92,7 @@ class QuerySpreadsheetTool(BaseTool):
         try:
             df = spreadsheet_state.df
             result_df = df.copy()
+            operations = []  # Track operations for SQL-like output
 
             # Parse natural language queries
             query_lower = query.lower()
@@ -101,6 +102,7 @@ class QuerySpreadsheetTool(BaseTool):
                 cols_part = query.split(":", 1)[1].strip()
                 columns = [c.strip() for c in cols_part.split(",")]
                 result_df = result_df[columns]
+                operations.append(f"SELECT {', '.join(columns)} FROM data")
 
             # Handle filtering
             elif "where" in query_lower or "filter" in query_lower:
@@ -114,6 +116,7 @@ class QuerySpreadsheetTool(BaseTool):
                 # Try to evaluate as pandas query
                 try:
                     result_df = result_df.query(condition)
+                    operations.append(f"WHERE {condition}")
                 except Exception as e:
                     return f"Error parsing query condition: {e}\nTry using pandas query syntax."
 
@@ -121,13 +124,16 @@ class QuerySpreadsheetTool(BaseTool):
             if "sort" in query_lower:
                 if "descending" in query_lower or "desc" in query_lower:
                     ascending = False
+                    order = "DESC"
                 else:
                     ascending = True
+                    order = "ASC"
 
                 # Extract column name
                 for col in df.columns:
                     if col.lower() in query_lower:
                         result_df = result_df.sort_values(by=col, ascending=ascending)
+                        operations.append(f"ORDER BY {col} {order}")
                         break
 
             # Handle top N
@@ -137,15 +143,28 @@ class QuerySpreadsheetTool(BaseTool):
                 if match:
                     n = int(match.group(1))
                     result_df = result_df.head(n)
+                    operations.append(f"LIMIT {n}")
 
             # Log the operation
             spreadsheet_state.history.append(f"Query: {query}")
 
-            # Format output
-            if len(result_df) == 0:
-                return "Query returned 0 rows."
+            # Format output with SQL-like query
+            output = ""
 
-            output = f"Query returned {len(result_df)} rows:\n\n"
+            # Show SQL-like query if operations were tracked
+            if operations:
+                sql_query = "SELECT * FROM data"
+                for op in operations:
+                    if op.startswith("SELECT"):
+                        sql_query = op
+                    else:
+                        sql_query += f"\n{op}"
+                output += f"🔍 Query executed:\n{sql_query}\n\n"
+
+            if len(result_df) == 0:
+                return output + "Query returned 0 rows."
+
+            output += f"Query returned {len(result_df)} rows:\n\n"
             output += result_df.to_string(index=False, max_rows=20)
 
             if len(result_df) > 20:
@@ -197,6 +216,7 @@ class ProcessSpreadsheetTool(BaseTool):
         try:
             df = spreadsheet_state.df
             operation_lower = operation.lower()
+            sql_output = ""  # Track SQL-like representation
 
             # Handle adding calculated columns
             if "add" in operation_lower and "column" in operation_lower:
@@ -219,7 +239,12 @@ class ProcessSpreadsheetTool(BaseTool):
                         df[col_name] = eval(formula)
                         spreadsheet_state.df = df
                         spreadsheet_state.history.append(f"Added column: {col_name} = {formula}")
-                        return f"Successfully added column '{col_name}'. Current columns: {', '.join(df.columns.tolist())}"
+
+                        # Show SQL-like ALTER TABLE
+                        original_formula = match.group(2).strip()
+                        sql_output = f"🔍 SQL equivalent:\nALTER TABLE data ADD COLUMN {col_name} AS ({original_formula})\n\n"
+
+                        return sql_output + f"Successfully added column '{col_name}'. Current columns: {', '.join(df.columns.tolist())}"
                     except Exception as e:
                         return f"Error evaluating formula: {e}"
                 else:
@@ -263,14 +288,21 @@ class ProcessSpreadsheetTool(BaseTool):
                         spreadsheet_state.df = result
                         spreadsheet_state.history.append(f"Grouped by {group_col}, {agg_func} of {agg_col}")
 
-                        output = f"Grouped by '{group_col}' with {agg_func} of '{agg_col}':\n\n"
+                        # Show SQL equivalent
+                        sql_output = f"🔍 SQL equivalent:\nSELECT {group_col}, {agg_func.upper()}({agg_col}) as {agg_col}_{agg_func}\nFROM data\nGROUP BY {group_col}\n\n"
+
+                        output = sql_output + f"Grouped by '{group_col}' with {agg_func} of '{agg_col}':\n\n"
                         output += result.to_string(index=False)
                         return output
                     else:
                         result = df.groupby(group_col).agg(agg_func).reset_index()
                         spreadsheet_state.df = result
                         spreadsheet_state.history.append(f"Grouped by {group_col}, {agg_func}")
-                        return f"Grouped by '{group_col}':\n\n{result.to_string(index=False)}"
+
+                        # Show SQL equivalent
+                        sql_output = f"🔍 SQL equivalent:\nSELECT {group_col}, {agg_func.upper()}(*)\nFROM data\nGROUP BY {group_col}\n\n"
+
+                        return sql_output + f"Grouped by '{group_col}':\n\n{result.to_string(index=False)}"
 
             # Handle normalization
             elif "normalize" in operation_lower:

@@ -31,6 +31,7 @@ Then type: **`1`** (loads first report)
 ✅ **Multi-LLM support** (GPT-4, Claude, GPT-3.5)
 ✅ **Natural language interface** - just ask questions!
 ✅ **⏱️ Automatic timing** - see how long each query takes
+✅ **🔍 SQL display** - see the SQL queries being executed
 
 ---
 

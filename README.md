@@ -16,6 +16,7 @@ A powerful **LangChain-powered agent** that interacts with spreadsheets using na
 - 📚 **Memory-Enabled**: Maintains context throughout the conversation
 - 🌊 **Streaming Support**: Real-time output via LangChain callbacks
 - ⏱️ **Performance Timing**: See execution time for every query
+- 🔍 **SQL Query Display**: See the SQL equivalent of every operation
 
 ## 🔗 LangChain Integration
 
