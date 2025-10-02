@@ -1,0 +1,101 @@
+Record Type,SKU,Description,Quantity,PO Number,Order ID,Ship By Date,Expected Arrival Date,Dock/Location,Bin ID,Zone,Last Moved Date
+Outbound,FOX-SKU-1000,Smart Home Router Chassis,9,,ORD-2000,2025-05-08,,,,,
+Outbound,FOX-SKU-1001,Plastic Mount Frame,17,,ORD-2001,2025-05-07,,,,,
+Inventory,FOX-SKU-1002,Home Gateway Controller,19,,,,,,BIN-216,D,2025-03-28
+Inbound,FOX-SKU-1003,Home Gateway Controller,159,PO-1003,,,2025-05-06,Dock 2,,,
+Outbound,FOX-SKU-1004,Plastic Mount Frame,10,,ORD-2004,2025-05-08,,,,,
+Inbound,FOX-SKU-1005,Power Adapter Brick,83,PO-1005,,,2025-05-07,Dock 4,,,
+Inbound,FOX-SKU-1006,Plastic Mount Frame,28,PO-1006,,,2025-05-09,Dock 2,,,
+Inventory,FOX-SKU-1007,Home Gateway Controller,58,,,,,,BIN-248,E,2025-03-27
+Inbound,FOX-SKU-1008,Power Adapter Brick,142,PO-1008,,,2025-05-09,Dock 1,,,
+Outbound,FOX-SKU-1009,LED Display Strip,38,,ORD-2009,2025-05-07,,,,,
+Inbound,FOX-SKU-1010,LED Display Strip,21,PO-1010,,,2025-05-06,Dock 2,,,
+Inventory,FOX-SKU-1011,Power Adapter Brick,284,,,,,,BIN-454,D,2025-02-12
+Outbound,FOX-SKU-1012,Power Adapter Brick,20,,ORD-2012,2025-05-08,,,,,
+Inventory,FOX-SKU-1013,PCB Assembly Board,267,,,,,,BIN-952,B,2025-02-07
+Outbound,FOX-SKU-1014,Miniature Cooling Fan,48,,ORD-2014,2025-05-08,,,,,
+Inventory,FOX-SKU-1015,Miniature Cooling Fan,214,,,,,,BIN-476,D,2025-05-06
+Inbound,FOX-SKU-1016,USB Interface Housing,156,PO-1016,,,2025-05-06,Dock 4,,,
+Inbound,FOX-SKU-1017,PCB Assembly Board,131,PO-1017,,,2025-05-07,Dock 1,,,
+Outbound,FOX-SKU-1018,LED Display Strip,28,,ORD-2018,2025-05-06,,,,,
+Inventory,FOX-SKU-1019,Power Adapter Brick,105,,,,,,BIN-203,B,2025-03-23
+Inbound,FOX-SKU-1020,Power Adapter Brick,92,PO-1020,,,2025-05-06,Dock 4,,,
+Inbound,FOX-SKU-1021,PCB Assembly Board,121,PO-1021,,,2025-05-09,Dock 1,,,
+Inventory,FOX-SKU-1022,LED Display Strip,295,,,,,,BIN-614,E,2025-03-29
+Inventory,FOX-SKU-1023,Home Gateway Controller,141,,,,,,BIN-192,B,2025-02-24
+Outbound,FOX-SKU-1024,Power Adapter Brick,8,,ORD-2024,2025-05-06,,,,,
+Outbound,FOX-SKU-1025,Smart Home Router Chassis,29,,ORD-2025,2025-05-07,,,,,
+Inbound,FOX-SKU-1026,LED Display Strip,111,PO-1026,,,2025-05-07,Dock 2,,,
+Outbound,FOX-SKU-1027,Miniature Cooling Fan,38,,ORD-2027,2025-05-08,,,,,
+Inventory,FOX-SKU-1028,USB Interface Housing,135,,,,,,BIN-799,D,2025-04-04
+Inventory,FOX-SKU-1029,Miniature Cooling Fan,242,,,,,,BIN-468,B,2025-03-22
+Inventory,FOX-SKU-1030,LED Display Strip,254,,,,,,BIN-344,B,2025-03-31
+Inventory,FOX-SKU-1031,Home Gateway Controller,249,,,,,,BIN-442,A,2025-04-21
+Outbound,FOX-SKU-1032,USB Interface Housing,20,,ORD-2032,2025-05-07,,,,,
+Inventory,FOX-SKU-1033,Plastic Mount Frame,195,,,,,,BIN-460,E,2025-03-06
+Inventory,FOX-SKU-1034,LED Display Strip,26,,,,,,BIN-421,E,2025-04-25
+Outbound,FOX-SKU-1035,USB Interface Housing,38,,ORD-2035,2025-05-08,,,,,
+Inventory,FOX-SKU-1036,PCB Assembly Board,158,,,,,,BIN-570,A,2025-03-12
+Inbound,FOX-SKU-1037,LED Display Strip,22,PO-1037,,,2025-05-06,Dock 3,,,
+Inbound,FOX-SKU-1038,Plastic Mount Frame,96,PO-1038,,,2025-05-09,Dock 1,,,
+Outbound,FOX-SKU-1039,Smart Home Router Chassis,19,,ORD-2039,2025-05-08,,,,,
+Outbound,FOX-SKU-1040,Home Gateway Controller,49,,ORD-2040,2025-05-07,,,,,
+Outbound,FOX-SKU-1041,Home Gateway Controller,44,,ORD-2041,2025-05-06,,,,,
+Outbound,FOX-SKU-1042,Power Adapter Brick,18,,ORD-2042,2025-05-06,,,,,
+Inbound,FOX-SKU-1043,Plastic Mount Frame,112,PO-1043,,,2025-05-07,Dock 2,,,
+Inventory,FOX-SKU-1044,LED Display Strip,160,,,,,,BIN-661,D,2025-04-02
+Outbound,FOX-SKU-1045,Home Gateway Controller,11,,ORD-2045,2025-05-07,,,,,
+Inventory,FOX-SKU-1046,USB Interface Housing,86,,,,,,BIN-640,A,2025-03-19
+Inventory,FOX-SKU-1047,Miniature Cooling Fan,135,,,,,,BIN-470,E,2025-03-22
+Inbound,FOX-SKU-1048,Power Adapter Brick,27,PO-1048,,,2025-05-07,Dock 2,,,
+Inbound,FOX-SKU-1049,LED Display Strip,84,PO-1049,,,2025-05-08,Dock 4,,,
+Outbound,FOX-SKU-1050,Miniature Cooling Fan,19,,ORD-2050,2025-05-07,,,,,
+Inbound,FOX-SKU-1051,USB Interface Housing,21,PO-1051,,,2025-05-07,Dock 1,,,
+Inbound,FOX-SKU-1052,Plastic Mount Frame,98,PO-1052,,,2025-05-09,Dock 2,,,
+Inbound,FOX-SKU-1053,Power Adapter Brick,145,PO-1053,,,2025-05-06,Dock 3,,,
+Inventory,FOX-SKU-1054,Plastic Mount Frame,88,,,,,,BIN-276,D,2025-02-13
+Inventory,FOX-SKU-1055,Power Adapter Brick,83,,,,,,BIN-157,A,2025-02-28
+Inventory,FOX-SKU-1056,Smart Home Router Chassis,150,,,,,,BIN-358,B,2025-02-11
+Inventory,FOX-SKU-1057,Home Gateway Controller,107,,,,,,BIN-153,E,2025-03-23
+Inventory,FOX-SKU-1058,Home Gateway Controller,141,,,,,,BIN-979,C,2025-03-14
+Inbound,FOX-SKU-1059,Smart Home Router Chassis,172,PO-1059,,,2025-05-07,Dock 3,,,
+Outbound,FOX-SKU-1060,Power Adapter Brick,38,,ORD-2060,2025-05-07,,,,,
+Inbound,FOX-SKU-1061,Smart Home Router Chassis,34,PO-1061,,,2025-05-09,Dock 1,,,
+Inventory,FOX-SKU-1062,LED Display Strip,38,,,,,,BIN-932,D,2025-02-28
+Inventory,FOX-SKU-1063,LED Display Strip,35,,,,,,BIN-687,E,2025-04-30
+Outbound,FOX-SKU-1064,PCB Assembly Board,18,,ORD-2064,2025-05-06,,,,,
+Inventory,FOX-SKU-1065,LED Display Strip,179,,,,,,BIN-700,E,2025-04-13
+Outbound,FOX-SKU-1066,LED Display Strip,17,,ORD-2066,2025-05-08,,,,,
+Inventory,FOX-SKU-1067,LED Display Strip,293,,,,,,BIN-879,D,2025-04-25
+Outbound,FOX-SKU-1068,Home Gateway Controller,22,,ORD-2068,2025-05-06,,,,,
+Inbound,FOX-SKU-1069,Miniature Cooling Fan,150,PO-1069,,,2025-05-06,Dock 3,,,
+Inbound,FOX-SKU-1070,Miniature Cooling Fan,95,PO-1070,,,2025-05-08,Dock 4,,,
+Inbound,FOX-SKU-1071,Power Adapter Brick,122,PO-1071,,,2025-05-06,Dock 1,,,
+Outbound,FOX-SKU-1072,Smart Home Router Chassis,14,,ORD-2072,2025-05-07,,,,,
+Outbound,FOX-SKU-1073,Miniature Cooling Fan,26,,ORD-2073,2025-05-08,,,,,
+Inventory,FOX-SKU-1074,Plastic Mount Frame,70,,,,,,BIN-912,C,2025-03-04
+Inventory,FOX-SKU-1075,Miniature Cooling Fan,5,,,,,,BIN-839,A,2025-04-22
+Inbound,FOX-SKU-1076,PCB Assembly Board,42,PO-1076,,,2025-05-09,Dock 1,,,
+Inbound,FOX-SKU-1077,LED Display Strip,137,PO-1077,,,2025-05-09,Dock 4,,,
+Inbound,FOX-SKU-1078,PCB Assembly Board,43,PO-1078,,,2025-05-06,Dock 1,,,
+Outbound,FOX-SKU-1079,Power Adapter Brick,48,,ORD-2079,2025-05-06,,,,,
+Inventory,FOX-SKU-1080,LED Display Strip,104,,,,,,BIN-171,D,2025-04-08
+Inbound,FOX-SKU-1081,USB Interface Housing,14,PO-1081,,,2025-05-09,Dock 3,,,
+Inbound,FOX-SKU-1082,Miniature Cooling Fan,163,PO-1082,,,2025-05-07,Dock 1,,,
+Inventory,FOX-SKU-1083,USB Interface Housing,192,,,,,,BIN-226,A,2025-04-07
+Inbound,FOX-SKU-1084,Smart Home Router Chassis,133,PO-1084,,,2025-05-09,Dock 3,,,
+Inbound,FOX-SKU-1085,Smart Home Router Chassis,51,PO-1085,,,2025-05-09,Dock 2,,,
+Inventory,FOX-SKU-1086,Power Adapter Brick,14,,,,,,BIN-220,D,2025-02-22
+Inventory,FOX-SKU-1087,Plastic Mount Frame,162,,,,,,BIN-593,C,2025-03-02
+Inbound,FOX-SKU-1088,USB Interface Housing,15,PO-1088,,,2025-05-08,Dock 2,,,
+Outbound,FOX-SKU-1089,Smart Home Router Chassis,23,,ORD-2089,2025-05-07,,,,,
+Outbound,FOX-SKU-1090,LED Display Strip,40,,ORD-2090,2025-05-08,,,,,
+Outbound,FOX-SKU-1091,Miniature Cooling Fan,26,,ORD-2091,2025-05-08,,,,,
+Inbound,FOX-SKU-1092,LED Display Strip,63,PO-1092,,,2025-05-06,Dock 3,,,
+Inbound,FOX-SKU-1093,PCB Assembly Board,195,PO-1093,,,2025-05-08,Dock 4,,,
+Outbound,FOX-SKU-1094,PCB Assembly Board,10,,ORD-2094,2025-05-06,,,,,
+Inbound,FOX-SKU-1095,USB Interface Housing,184,PO-1095,,,2025-05-09,Dock 4,,,
+Outbound,FOX-SKU-1096,LED Display Strip,26,,ORD-2096,2025-05-06,,,,,
+Outbound,FOX-SKU-1097,Miniature Cooling Fan,27,,ORD-2097,2025-05-08,,,,,
+Inventory,FOX-SKU-1098,USB Interface Housing,192,,,,,,BIN-112,D,2025-04-17
+Inventory,FOX-SKU-1099,Home Gateway Controller,146,,,,,,BIN-275,C,2025-05-02

@@ -1,0 +1,201 @@
+record_id,product_id,product_name,final_supplier,intermediate_supplier,foxcon_part,foxcon_lead_time_days,solectron_assembly_lead_time_days,total_delivery_lead_time_days,delivery_status,unit_cost_usd,order_quantity,order_date,delivery_date,carbon_footprint_kg,contract_compliant,quality_score,on_time_delivery_rate,esg_certified,risk_score
+1,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,7,6,16,Backordered,517.31,100,2025-05-20,2025-06-21,3.73,No,89,93.2,No,10
+2,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Optical Transceiver,4,7,12,Partial,595.77,500,2025-05-01,2025-07-02,4.72,Yes,88,84.2,Yes,3
+3,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Optical Transceiver,7,8,17,Delayed,662.67,500,2025-04-23,2025-06-29,2.5,Yes,89,81.2,Yes,5
+4,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,4,11,16,Delayed,686.82,200,2025-01-17,2025-05-11,1.95,No,93,99.2,Yes,6
+5,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,6,8,17,Delayed,330.04,200,2025-06-17,2025-05-07,7.98,No,81,90.4,Yes,7
+6,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Power Module,3,11,15,Delayed,419.9,200,2025-06-16,2025-02-02,7.58,Yes,84,96.6,No,2
+7,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,3,7,12,On Time,442.61,200,2025-02-26,2025-02-04,1.58,No,100,82.7,No,9
+8,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Main PCB,3,11,16,Delayed,389.03,200,2025-03-09,2025-03-15,1.64,No,88,75.2,No,6
+9,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Optical Transceiver,9,5,15,On Time,307.37,100,2025-01-07,2025-06-29,5.44,No,98,99.4,Yes,10
+10,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,4,12,19,Partial,552.33,500,2025-03-19,2025-06-12,8.02,Yes,83,72.1,No,10
+11,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,10,12,24,Partial,770.48,100,2025-02-05,2025-05-18,4.82,No,84,86.0,Yes,8
+12,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Cooling Fan,10,8,20,Delayed,286.37,200,2025-02-14,2025-03-28,2.66,Yes,95,87.4,No,10
+13,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Optical Transceiver,6,8,17,Backordered,267.73,500,2025-04-19,2025-03-11,6.04,No,90,93.9,Yes,8
+14,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,8,11,20,On Time,435.32,200,2025-07-17,2025-07-14,1.64,No,85,93.9,Yes,3
+15,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Connector Block,8,12,21,Backordered,664.21,200,2025-04-30,2025-06-19,7.54,No,86,81.9,Yes,9
+16,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Cooling Fan,3,10,14,Delayed,255.58,200,2025-01-08,2025-04-20,7.25,No,91,78.4,No,8
+17,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,8,10,20,On Time,551.56,500,2025-02-13,2025-04-17,7.85,Yes,82,85.9,No,8
+18,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,4,6,13,Backordered,361.92,100,2025-07-20,2025-03-30,2.92,Yes,87,99.4,No,7
+19,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Connector Block,4,9,14,On Time,594.81,1000,2025-03-10,2025-02-16,4.25,Yes,82,96.1,Yes,9
+20,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Main PCB,3,12,17,Backordered,514.96,100,2025-07-12,2025-03-25,2.95,Yes,99,80.3,No,3
+21,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Cooling Fan,5,11,18,On Time,293.19,500,2025-01-17,2025-02-08,7.59,No,85,89.7,No,5
+22,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Optical Transceiver,8,10,21,Partial,355.26,1000,2025-03-25,2025-02-25,3.03,Yes,91,92.6,Yes,5
+23,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Cooling Fan,9,10,20,Delayed,158.55,500,2025-01-24,2025-06-14,6.42,No,82,97.4,Yes,4
+24,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Connector Block,5,6,14,Delayed,398.62,200,2025-02-14,2025-01-30,1.67,Yes,95,83.4,No,3
+25,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Cooling Fan,9,10,21,Backordered,404.82,1000,2025-06-13,2025-02-24,5.26,Yes,91,83.5,No,1
+26,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Main PCB,6,12,19,On Time,448.04,100,2025-03-25,2025-08-29,5.23,No,95,78.9,Yes,10
+27,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,8,6,15,Backordered,285.22,200,2025-06-06,2025-08-27,3.58,No,96,87.1,No,1
+28,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Connector Block,4,7,14,On Time,446.31,500,2025-01-06,2025-02-14,3.44,No,85,79.3,No,8
+29,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Cooling Fan,9,12,22,On Time,666.54,1000,2025-04-06,2025-06-28,1.5,Yes,93,78.0,No,2
+30,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,4,8,13,Delayed,571.51,1000,2025-01-20,2025-03-29,2.48,No,97,83.2,Yes,5
+31,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,10,8,19,Backordered,728.56,500,2025-03-05,2025-04-30,5.17,No,97,91.8,Yes,5
+32,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,5,12,20,On Time,461.05,500,2025-01-23,2025-06-22,2.98,No,99,91.7,Yes,2
+33,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Main PCB,7,6,14,Delayed,633.53,500,2025-05-26,2025-03-22,2.13,Yes,97,93.2,Yes,7
+34,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Optical Transceiver,3,11,17,Delayed,716.85,100,2025-02-11,2025-04-10,2.19,No,98,96.3,No,9
+35,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Power Module,6,10,17,Delayed,502.89,1000,2025-03-31,2025-02-09,6.42,No,95,85.6,Yes,6
+36,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Connector Block,3,5,11,Partial,698.17,1000,2025-01-07,2025-05-27,7.84,No,90,91.8,No,4
+37,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Connector Block,7,7,17,On Time,308.24,1000,2025-05-31,2025-04-13,5.83,No,99,79.0,No,6
+38,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Connector Block,8,10,19,Partial,666.83,1000,2025-03-25,2025-01-21,5.61,No,82,89.4,Yes,6
+39,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Cooling Fan,7,6,15,Backordered,453.3,200,2025-07-01,2025-08-05,7.5,Yes,100,94.0,No,8
+40,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Optical Transceiver,8,12,23,Delayed,255.29,100,2025-05-25,2025-02-14,7.18,No,95,95.4,No,3
+41,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Optical Transceiver,7,9,17,Delayed,676.64,1000,2025-02-03,2025-06-04,4.92,No,80,98.8,Yes,10
+42,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Main PCB,9,9,21,Partial,793.69,500,2025-01-04,2025-06-25,7.09,Yes,85,96.8,No,3
+43,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Connector Block,6,6,14,Delayed,707.34,500,2025-02-26,2025-05-03,2.85,Yes,83,96.9,Yes,2
+44,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Connector Block,8,9,19,Delayed,472.16,100,2025-07-01,2025-07-20,8.18,Yes,97,83.8,No,4
+45,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Optical Transceiver,3,6,11,Partial,238.29,500,2025-03-24,2025-08-15,7.72,Yes,85,80.2,No,6
+46,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Connector Block,8,5,16,Partial,656.91,1000,2025-06-13,2025-05-03,3.52,No,89,83.5,No,4
+47,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Main PCB,7,8,18,On Time,360.19,200,2025-03-20,2025-04-15,2.26,No,83,82.8,No,10
+48,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Power Module,6,12,19,Backordered,742.43,1000,2025-01-17,2025-01-29,8.35,Yes,98,74.4,No,5
+49,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Cooling Fan,9,9,21,On Time,753.07,500,2025-03-14,2025-05-31,6.45,Yes,81,94.9,No,6
+50,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,8,6,16,On Time,665.89,100,2025-01-15,2025-05-06,7.32,Yes,93,98.7,No,7
+51,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Cooling Fan,5,12,18,On Time,719.48,1000,2025-02-12,2025-09-03,4.55,No,90,80.4,No,1
+52,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,6,5,13,Delayed,675.01,200,2025-02-23,2025-06-05,3.05,Yes,80,98.5,No,7
+53,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,8,6,15,On Time,730.01,200,2025-03-22,2025-07-09,1.28,Yes,86,91.2,Yes,5
+54,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Cooling Fan,3,8,14,On Time,692.13,1000,2025-04-10,2025-08-08,4.95,No,99,71.8,No,8
+55,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Main PCB,4,12,18,Delayed,315.98,500,2025-02-25,2025-03-28,3.48,Yes,82,73.8,Yes,8
+56,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,3,12,18,Partial,425.76,200,2025-07-15,2025-03-15,5.88,Yes,91,93.3,Yes,3
+57,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Power Module,7,12,22,Partial,376.89,500,2025-02-26,2025-04-22,4.31,Yes,80,92.4,No,6
+58,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,8,9,20,On Time,668.94,1000,2025-07-07,2025-07-29,4.0,No,80,81.1,Yes,5
+59,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,6,8,15,Partial,737.44,1000,2025-05-28,2025-05-05,2.19,Yes,92,90.7,Yes,10
+60,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,6,9,16,On Time,338.46,500,2025-07-18,2025-02-16,2.88,No,88,97.5,No,6
+61,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,7,7,15,Partial,654.28,200,2025-01-29,2025-06-17,5.29,Yes,86,86.3,No,2
+62,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,4,12,17,Delayed,322.83,500,2025-07-06,2025-04-02,4.16,No,88,71.6,No,8
+63,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Cooling Fan,10,6,19,Backordered,486.34,100,2025-07-25,2025-04-22,6.11,No,97,84.8,Yes,4
+64,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Main PCB,8,12,23,On Time,401.11,100,2025-03-07,2025-03-29,3.71,No,92,86.7,No,6
+65,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,7,8,17,On Time,393.73,500,2025-06-07,2025-07-18,2.62,Yes,93,81.4,No,10
+66,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,4,5,10,Partial,363.02,500,2025-05-05,2025-07-08,6.07,No,88,77.9,No,10
+67,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Power Module,5,6,14,Backordered,671.21,200,2025-01-02,2025-09-07,4.87,Yes,88,81.1,Yes,7
+68,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Power Module,5,11,19,Backordered,315.2,200,2025-02-25,2025-07-05,6.19,Yes,90,88.6,No,4
+69,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Cooling Fan,8,6,17,Partial,221.21,100,2025-06-01,2025-09-04,1.25,No,85,80.0,No,8
+70,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Main PCB,4,12,17,Delayed,311.53,1000,2025-07-09,2025-05-19,2.3,Yes,98,99.3,Yes,1
+71,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Connector Block,4,11,17,Backordered,719.41,1000,2025-02-06,2025-01-28,3.59,Yes,87,79.1,Yes,4
+72,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Connector Block,10,12,24,On Time,593.45,500,2025-06-16,2025-07-12,5.2,Yes,99,93.8,No,2
+73,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Power Module,5,9,15,Delayed,673.84,100,2025-05-08,2025-07-18,4.61,Yes,88,78.7,Yes,3
+74,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,7,8,18,Backordered,180.26,1000,2025-02-12,2025-04-12,7.9,No,94,85.6,Yes,9
+75,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Main PCB,3,11,15,Partial,638.73,100,2025-05-18,2025-01-27,2.13,No,84,83.3,No,8
+76,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Main PCB,8,11,22,On Time,407.69,100,2025-02-06,2025-05-04,1.52,No,97,91.3,Yes,10
+77,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Connector Block,4,12,18,Backordered,758.11,1000,2025-01-03,2025-02-16,8.23,No,81,87.7,Yes,7
+78,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Power Module,10,10,21,Backordered,184.17,200,2025-02-25,2025-06-08,6.93,Yes,100,84.8,No,9
+79,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Optical Transceiver,6,6,15,Backordered,500.42,200,2025-03-15,2025-05-24,7.92,Yes,82,93.4,No,9
+80,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Power Module,4,5,10,Delayed,469.08,100,2025-05-26,2025-04-07,2.77,No,91,73.9,Yes,3
+81,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,8,7,17,Partial,509.16,200,2025-07-29,2025-08-01,5.08,Yes,100,88.3,No,4
+82,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,10,8,21,Delayed,520.78,100,2025-04-28,2025-03-18,3.16,Yes,91,70.6,Yes,3
+83,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Main PCB,6,9,18,Partial,517.49,200,2025-07-22,2025-06-21,7.76,No,91,96.5,Yes,10
+84,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,4,8,13,On Time,444.04,200,2025-02-22,2025-03-19,1.61,No,90,85.0,No,5
+85,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Connector Block,5,10,16,Partial,451.95,100,2025-06-05,2025-07-03,2.21,Yes,83,90.2,Yes,5
+86,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Connector Block,8,9,19,On Time,418.34,1000,2025-03-31,2025-04-27,1.32,Yes,97,76.3,No,8
+87,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Optical Transceiver,9,7,18,Backordered,604.72,200,2025-06-09,2025-07-16,8.28,No,98,84.7,No,1
+88,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Main PCB,10,9,20,Delayed,166.23,500,2025-01-01,2025-05-18,4.87,No,80,78.3,Yes,6
+89,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Main PCB,7,8,16,Partial,672.29,200,2025-04-07,2025-07-31,4.3,No,96,97.0,Yes,10
+90,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Connector Block,8,6,16,Delayed,319.72,100,2025-05-08,2025-07-03,3.64,Yes,91,96.6,Yes,4
+91,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Connector Block,5,11,19,On Time,252.2,1000,2025-01-13,2025-02-10,4.06,Yes,81,94.3,No,1
+92,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Cooling Fan,4,8,14,Delayed,252.29,200,2025-02-14,2025-08-13,3.68,No,89,98.1,Yes,6
+93,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Cooling Fan,3,10,14,On Time,334.63,200,2025-05-21,2025-06-24,5.23,No,82,78.1,No,8
+94,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Optical Transceiver,5,9,17,Delayed,784.04,1000,2025-05-08,2025-03-17,7.24,No,99,78.2,Yes,10
+95,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Main PCB,8,8,17,On Time,211.37,200,2025-02-16,2025-08-08,1.76,Yes,82,99.5,No,8
+96,CISCO-AP-540,Cisco Access Point 540,Solectron,FoxCon,Optical Transceiver,7,8,18,Partial,519.19,100,2025-05-22,2025-01-29,7.98,No,85,85.1,No,1
+97,CISCO-FW-3100,Cisco Firewall 3100,Solectron,FoxCon,Cooling Fan,9,10,22,Partial,548.26,200,2025-01-04,2025-02-28,3.53,No,88,96.4,No,9
+98,CISCO-SW-2005,Cisco Switch 2005,Solectron,FoxCon,Power Module,3,7,13,Backordered,685.45,200,2025-07-04,2025-06-21,2.82,No,99,99.2,No,9
+99,CISCO-CH-8800,Cisco Chassis 8800,Solectron,FoxCon,Main PCB,9,5,16,On Time,540.39,100,2025-04-17,2025-07-22,2.08,Yes,85,87.0,No,6
+100,CISCO-RTR-1001,Cisco Router 1001,Solectron,FoxCon,Connector Block,4,7,14,Backordered,155.07,100,2025-05-15,2025-05-26,3.11,Yes,100,83.4,No,9
+101,CISCO-RTR-1001,Cisco Router 1001,Sanmina,Wistron,Power Module,7,11,20,On Time,672.08,500,2025-07-18,2025-07-24,6.73,Yes,80,96.0,Yes,9
+102,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Main PCB,5,11,18,Partial,741.86,1000,2025-05-19,2025-06-09,4.32,No,86,87.2,Yes,2
+103,CISCO-FW-3100,Cisco Firewall 3100,Flextronics,Jabil,Main PCB,7,5,14,Partial,773.69,500,2025-06-29,2025-07-10,3.56,Yes,88,94.4,Yes,1
+104,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Power Module,4,11,17,Backordered,527.03,1000,2025-01-26,2025-09-07,3.92,Yes,85,98.0,Yes,3
+105,CISCO-AP-540,Cisco Access Point 540,Flextronics,Jabil,Connector Block,5,6,13,Backordered,424.77,100,2025-02-04,2025-02-07,2.07,No,86,94.2,No,4
+106,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Main PCB,4,6,12,Partial,332.67,100,2025-02-03,2025-05-29,5.58,No,100,73.6,Yes,3
+107,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Power Module,3,5,11,Partial,512.4,200,2025-02-13,2025-04-14,6.55,No,100,85.4,Yes,7
+108,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Connector Block,5,5,12,On Time,624.5,500,2025-07-01,2025-04-05,5.61,No,100,76.4,No,5
+109,CISCO-FW-3100,Cisco Firewall 3100,Flextronics,Jabil,Power Module,5,5,12,Backordered,279.71,500,2025-06-27,2025-06-19,7.71,No,81,98.8,No,3
+110,CISCO-AP-540,Cisco Access Point 540,Flextronics,Jabil,Optical Transceiver,3,12,17,Delayed,684.59,1000,2025-04-21,2025-01-18,7.67,No,86,70.0,Yes,6
+111,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Optical Transceiver,8,12,23,Partial,698.83,500,2025-06-10,2025-08-04,4.7,No,83,70.2,Yes,3
+112,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Cooling Fan,9,6,18,Partial,462.04,1000,2025-01-02,2025-02-04,3.35,No,87,83.3,No,4
+113,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Cooling Fan,6,5,14,On Time,576.1,200,2025-06-10,2025-02-19,3.45,No,95,82.6,Yes,2
+114,CISCO-CH-8800,Cisco Chassis 8800,Sanmina,Wistron,Main PCB,9,6,16,Partial,791.54,500,2025-05-04,2025-03-28,4.95,Yes,91,77.2,No,6
+115,CISCO-AP-540,Cisco Access Point 540,Sanmina,Wistron,Main PCB,7,9,17,Backordered,760.58,200,2025-05-06,2025-06-03,4.27,No,98,98.3,No,1
+116,CISCO-AP-540,Cisco Access Point 540,Sanmina,Wistron,Optical Transceiver,6,7,14,Delayed,540.03,100,2025-01-23,2025-05-31,4.24,Yes,87,83.4,No,9
+117,CISCO-SW-2005,Cisco Switch 2005,Sanmina,Wistron,Power Module,3,11,17,Delayed,321.58,100,2025-05-29,2025-07-15,6.79,Yes,88,73.1,No,8
+118,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Power Module,7,7,17,Backordered,271.44,100,2025-07-04,2025-06-29,4.27,Yes,82,82.7,No,5
+119,CISCO-RTR-1001,Cisco Router 1001,Inventec,Lite-On,Cooling Fan,8,8,17,Partial,197.72,1000,2025-07-23,2025-08-26,1.67,No,84,70.4,Yes,4
+120,CISCO-RTR-1001,Cisco Router 1001,Inventec,Lite-On,Cooling Fan,10,5,17,Delayed,747.66,500,2025-01-22,2025-08-28,5.62,Yes,82,83.6,No,9
+121,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Main PCB,9,6,18,Delayed,278.78,100,2025-03-09,2025-07-05,1.43,Yes,95,96.3,No,6
+122,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Cooling Fan,9,10,20,Delayed,664.23,1000,2025-02-22,2025-01-17,1.26,Yes,80,97.7,Yes,5
+123,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Optical Transceiver,6,5,13,Backordered,775.15,200,2025-01-28,2025-08-14,5.34,No,81,98.8,No,1
+124,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Cooling Fan,4,12,19,Partial,199.36,100,2025-01-23,2025-08-26,8.48,Yes,89,77.8,No,10
+125,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Cooling Fan,7,12,21,Partial,388.48,500,2025-04-18,2025-05-18,2.58,No,90,79.9,No,6
+126,CISCO-SW-2005,Cisco Switch 2005,Celestica,Pegatron,Optical Transceiver,10,10,21,Delayed,591.05,200,2025-07-04,2025-08-06,4.19,Yes,89,76.4,Yes,6
+127,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Connector Block,8,11,20,Backordered,478.45,200,2025-07-29,2025-08-01,3.0,No,87,88.9,No,7
+128,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Power Module,10,5,18,Backordered,412.65,1000,2025-03-01,2025-04-02,7.88,No,95,99.4,No,3
+129,CISCO-SW-2005,Cisco Switch 2005,Celestica,Pegatron,Optical Transceiver,5,5,11,Delayed,399.66,1000,2025-03-22,2025-04-09,3.79,Yes,86,98.2,Yes,10
+130,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Connector Block,8,7,16,On Time,436.08,200,2025-04-24,2025-04-19,2.0,Yes,87,72.4,Yes,10
+131,CISCO-AP-540,Cisco Access Point 540,Sanmina,Wistron,Connector Block,8,8,18,Partial,462.91,1000,2025-01-30,2025-01-18,1.38,No,87,72.4,Yes,10
+132,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Main PCB,6,11,19,On Time,451.36,500,2025-06-10,2025-03-03,5.46,Yes,100,82.5,Yes,9
+133,CISCO-SW-2005,Cisco Switch 2005,Flextronics,Jabil,Connector Block,8,6,17,Partial,637.67,500,2025-02-03,2025-07-06,3.45,No,88,99.6,Yes,8
+134,CISCO-CH-8800,Cisco Chassis 8800,Celestica,Pegatron,Optical Transceiver,10,11,22,On Time,175.77,200,2025-02-15,2025-02-25,3.29,Yes,81,80.1,Yes,9
+135,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Cooling Fan,5,5,11,Backordered,773.22,500,2025-02-04,2025-02-13,1.69,No,80,77.3,No,8
+136,CISCO-FW-3100,Cisco Firewall 3100,Sanmina,Wistron,Cooling Fan,8,10,21,On Time,797.1,200,2025-07-23,2025-07-12,1.79,Yes,100,84.9,Yes,3
+137,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Connector Block,9,10,21,Partial,779.28,500,2025-06-07,2025-05-30,7.93,Yes,90,86.7,Yes,9
+138,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Power Module,10,10,22,Delayed,728.79,500,2025-06-29,2025-02-18,2.52,Yes,98,93.5,Yes,9
+139,CISCO-CH-8800,Cisco Chassis 8800,Celestica,Pegatron,Cooling Fan,5,10,16,Delayed,554.55,100,2025-05-17,2025-04-28,7.53,No,91,88.9,Yes,9
+140,CISCO-SW-2005,Cisco Switch 2005,Flextronics,Jabil,Cooling Fan,5,12,20,Delayed,282.83,500,2025-02-04,2025-07-29,3.06,No,90,86.3,Yes,5
+141,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Cooling Fan,5,9,16,Partial,316.58,100,2025-03-25,2025-02-09,4.65,No,87,98.2,No,1
+142,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Power Module,3,11,16,On Time,188.78,1000,2025-02-05,2025-07-27,2.3,Yes,96,91.0,No,3
+143,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Power Module,4,7,14,Backordered,399.85,1000,2025-07-06,2025-02-05,6.67,Yes,93,78.0,No,2
+144,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Connector Block,10,12,25,Backordered,225.86,1000,2025-02-23,2025-07-09,6.41,No,82,81.0,Yes,3
+145,CISCO-CH-8800,Cisco Chassis 8800,Benchmark,Quanta,Optical Transceiver,9,12,22,Backordered,790.46,1000,2025-04-15,2025-07-14,1.37,No,80,87.2,Yes,1
+146,CISCO-AP-540,Cisco Access Point 540,Flextronics,Jabil,Power Module,9,6,16,Delayed,268.04,500,2025-01-14,2025-01-18,7.38,No,94,87.2,No,10
+147,CISCO-SW-2005,Cisco Switch 2005,Flextronics,Jabil,Optical Transceiver,8,11,21,Partial,393.13,200,2025-07-20,2025-08-04,4.24,Yes,100,93.9,No,8
+148,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Connector Block,7,8,17,Delayed,579.56,100,2025-03-17,2025-03-22,4.63,Yes,97,93.6,No,5
+149,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Connector Block,3,11,17,Partial,171.56,200,2025-05-07,2025-07-24,5.25,No,96,85.3,No,2
+150,CISCO-FW-3100,Cisco Firewall 3100,Flextronics,Jabil,Connector Block,5,5,11,Partial,419.72,100,2025-07-01,2025-05-27,4.66,No,88,88.3,No,6
+151,CISCO-FW-3100,Cisco Firewall 3100,Sanmina,Wistron,Optical Transceiver,7,10,18,Backordered,702.52,500,2025-04-16,2025-01-26,5.08,No,85,70.0,No,6
+152,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Cooling Fan,6,10,19,Backordered,456.1,200,2025-05-14,2025-04-11,3.53,No,92,88.5,No,10
+153,CISCO-AP-540,Cisco Access Point 540,Celestica,Pegatron,Optical Transceiver,3,6,10,Delayed,583.16,200,2025-03-08,2025-04-12,2.13,No,93,89.3,No,8
+154,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Cooling Fan,5,7,14,Delayed,332.22,1000,2025-03-11,2025-08-16,8.34,Yes,96,80.3,Yes,10
+155,CISCO-RTR-1001,Cisco Router 1001,Benchmark,Quanta,Cooling Fan,5,11,17,On Time,481.21,500,2025-01-30,2025-07-08,6.63,Yes,93,95.3,Yes,9
+156,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Connector Block,10,9,20,Partial,525.58,100,2025-03-18,2025-02-24,4.52,No,99,81.3,Yes,9
+157,CISCO-SW-2005,Cisco Switch 2005,Celestica,Pegatron,Main PCB,8,8,18,Delayed,155.27,500,2025-04-19,2025-02-13,5.16,Yes,83,76.9,Yes,8
+158,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Connector Block,7,10,20,Delayed,577.59,100,2025-06-06,2025-05-12,3.87,Yes,89,93.0,Yes,10
+159,CISCO-CH-8800,Cisco Chassis 8800,Celestica,Pegatron,Main PCB,5,10,17,Partial,750.26,200,2025-03-30,2025-07-20,3.66,No,90,85.4,No,2
+160,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Power Module,3,7,11,Delayed,435.21,100,2025-06-12,2025-06-14,1.44,No,88,81.0,Yes,9
+161,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Power Module,10,6,17,On Time,637.76,200,2025-03-28,2025-02-20,7.31,Yes,93,85.6,Yes,5
+162,CISCO-RTR-1001,Cisco Router 1001,Benchmark,Quanta,Power Module,6,11,19,Backordered,350.94,500,2025-02-24,2025-03-10,3.31,Yes,92,83.1,Yes,1
+163,CISCO-CH-8800,Cisco Chassis 8800,Benchmark,Quanta,Cooling Fan,4,6,13,On Time,700.63,200,2025-05-29,2025-08-12,1.44,Yes,95,80.3,No,2
+164,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Power Module,10,8,21,Backordered,266.26,200,2025-07-22,2025-04-09,3.73,No,86,87.5,Yes,6
+165,CISCO-FW-3100,Cisco Firewall 3100,Flextronics,Jabil,Connector Block,9,12,24,On Time,612.15,500,2025-01-24,2025-05-23,7.38,Yes,95,75.9,Yes,2
+166,CISCO-AP-540,Cisco Access Point 540,Inventec,Lite-On,Power Module,10,10,21,Backordered,516.64,100,2025-07-05,2025-01-19,4.05,No,80,81.4,Yes,5
+167,CISCO-RTR-1001,Cisco Router 1001,Sanmina,Wistron,Main PCB,7,5,15,Partial,752.54,200,2025-06-27,2025-01-21,2.21,No,99,76.8,No,6
+168,CISCO-FW-3100,Cisco Firewall 3100,Sanmina,Wistron,Optical Transceiver,5,8,15,Delayed,324.9,500,2025-04-21,2025-08-08,3.58,No,83,84.2,Yes,1
+169,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Main PCB,4,11,17,Delayed,376.84,200,2025-01-23,2025-03-28,4.65,Yes,81,79.9,No,2
+170,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Power Module,3,9,15,On Time,235.62,500,2025-04-24,2025-03-12,5.34,Yes,95,93.4,Yes,10
+171,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Main PCB,5,6,14,On Time,625.17,1000,2025-03-22,2025-06-27,4.87,No,82,80.0,Yes,5
+172,CISCO-RTR-1001,Cisco Router 1001,Celestica,Pegatron,Power Module,9,6,17,Backordered,615.09,1000,2025-07-28,2025-02-27,7.65,Yes,96,71.8,No,8
+173,CISCO-CH-8800,Cisco Chassis 8800,Celestica,Pegatron,Power Module,10,9,21,Backordered,210.62,100,2025-03-05,2025-07-14,6.58,No,93,87.0,No,5
+174,CISCO-FW-3100,Cisco Firewall 3100,Benchmark,Quanta,Optical Transceiver,6,12,19,On Time,326.87,500,2025-04-18,2025-09-03,2.1,No,87,88.0,Yes,1
+175,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Connector Block,7,5,15,Backordered,180.17,500,2025-04-16,2025-03-15,7.36,Yes,84,99.5,No,2
+176,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Cooling Fan,10,7,19,Backordered,217.13,1000,2025-03-03,2025-02-09,5.52,No,96,91.5,No,8
+177,CISCO-AP-540,Cisco Access Point 540,Benchmark,Quanta,Optical Transceiver,5,10,16,Partial,624.75,200,2025-06-28,2025-02-15,7.3,Yes,91,91.3,Yes,2
+178,CISCO-SW-2005,Cisco Switch 2005,Flextronics,Jabil,Connector Block,9,7,17,Partial,443.13,100,2025-07-01,2025-07-16,4.99,Yes,92,86.0,Yes,7
+179,CISCO-RTR-1001,Cisco Router 1001,Benchmark,Quanta,Connector Block,4,8,14,On Time,371.46,1000,2025-07-04,2025-07-19,1.46,Yes,97,90.2,Yes,2
+180,CISCO-CH-8800,Cisco Chassis 8800,Celestica,Pegatron,Connector Block,3,11,15,Delayed,478.76,1000,2025-07-16,2025-05-14,3.17,No,81,76.1,Yes,4
+181,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Main PCB,9,12,22,On Time,406.96,100,2025-05-06,2025-03-05,7.72,No,93,82.3,Yes,3
+182,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Cooling Fan,9,7,17,Backordered,165.1,200,2025-01-21,2025-05-16,2.01,Yes,90,89.0,Yes,9
+183,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Connector Block,6,10,19,Partial,681.72,500,2025-06-19,2025-08-30,7.85,No,95,80.7,No,4
+184,CISCO-AP-540,Cisco Access Point 540,Flextronics,Jabil,Main PCB,4,7,13,On Time,242.43,100,2025-01-19,2025-01-19,3.47,No,83,93.8,Yes,5
+185,CISCO-SW-2005,Cisco Switch 2005,Sanmina,Wistron,Main PCB,7,12,21,Backordered,500.24,200,2025-04-17,2025-08-17,3.66,Yes,88,84.0,Yes,8
+186,CISCO-RTR-1001,Cisco Router 1001,Inventec,Lite-On,Main PCB,4,5,12,Delayed,232.16,200,2025-02-09,2025-08-05,7.83,No,89,78.1,No,4
+187,CISCO-CH-8800,Cisco Chassis 8800,Inventec,Lite-On,Connector Block,8,12,22,Backordered,179.38,1000,2025-01-13,2025-04-04,3.45,No,80,92.8,Yes,1
+188,CISCO-FW-3100,Cisco Firewall 3100,Sanmina,Wistron,Main PCB,7,12,22,Backordered,626.33,1000,2025-04-16,2025-05-10,3.96,Yes,80,84.4,No,3
+189,CISCO-SW-2005,Cisco Switch 2005,Benchmark,Quanta,Cooling Fan,7,10,20,Delayed,361.94,500,2025-04-29,2025-06-07,5.33,No,87,70.5,No,6
+190,CISCO-AP-540,Cisco Access Point 540,Sanmina,Wistron,Cooling Fan,4,7,14,On Time,367.28,1000,2025-04-29,2025-05-15,2.14,Yes,91,87.4,No,9
+191,CISCO-RTR-1001,Cisco Router 1001,Sanmina,Wistron,Power Module,8,5,15,Delayed,514.3,100,2025-06-04,2025-06-19,2.57,No,93,94.1,Yes,7
+192,CISCO-CH-8800,Cisco Chassis 8800,Flextronics,Jabil,Connector Block,7,9,17,Delayed,544.71,100,2025-05-25,2025-09-02,4.21,No,93,99.3,No,8
+193,CISCO-FW-3100,Cisco Firewall 3100,Celestica,Pegatron,Optical Transceiver,3,11,16,Delayed,182.76,200,2025-03-21,2025-03-17,4.11,Yes,95,93.2,No,6
+194,CISCO-RTR-1001,Cisco Router 1001,Celestica,Pegatron,Optical Transceiver,6,10,19,Backordered,370.51,1000,2025-03-17,2025-08-07,3.21,No,82,90.1,Yes,6
+195,CISCO-SW-2005,Cisco Switch 2005,Celestica,Pegatron,Connector Block,9,9,21,Partial,583.02,1000,2025-06-22,2025-07-30,2.28,Yes,87,94.7,Yes,6
+196,CISCO-SW-2005,Cisco Switch 2005,Celestica,Pegatron,Power Module,9,12,24,Partial,581.15,100,2025-06-12,2025-03-27,5.96,Yes,81,78.5,No,8
+197,CISCO-RTR-1001,Cisco Router 1001,Flextronics,Jabil,Main PCB,7,8,18,Partial,640.3,500,2025-04-03,2025-05-27,2.96,No,80,88.2,Yes,7
+198,CISCO-SW-2005,Cisco Switch 2005,Sanmina,Wistron,Main PCB,7,12,21,Backordered,228.84,200,2025-06-17,2025-07-10,7.79,Yes,96,89.2,Yes,4
+199,CISCO-AP-540,Cisco Access Point 540,Celestica,Pegatron,Power Module,8,5,14,On Time,432.11,1000,2025-06-30,2025-06-26,2.16,No,91,73.8,Yes,6
+200,CISCO-FW-3100,Cisco Firewall 3100,Inventec,Lite-On,Cooling Fan,10,6,19,Delayed,628.96,1000,2025-02-02,2025-04-03,3.92,Yes,83,87.4,No,1

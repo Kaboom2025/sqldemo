@@ -1,0 +1,101 @@
+Material ID (SKU),Material Description,Storage Location,Current Stock Quantity,Open Customer Order Quantity,Pending Purchase Order Quantity,Sales Forecast Quantity,Safety Stock Level,Supplier Lead Time (Days)
+FOX-SKU-1000,Fiber Optic Module,DC West,151,428,424,311,129,21
+FOX-SKU-1001,Signal Processing Board,Plant 1,721,346,56,157,223,10
+FOX-SKU-1002,LED Indicator Strip,Warehouse A,770,122,562,761,178,7
+FOX-SKU-1003,Home Gateway Chassis,Plant 1,807,82,664,773,152,30
+FOX-SKU-1004,LED Indicator Strip,Plant 2,792,378,662,321,321,21
+FOX-SKU-1005,Cable Harness,Warehouse A,845,494,462,417,351,30
+FOX-SKU-1006,LED Indicator Strip,Warehouse A,669,485,149,874,390,7
+FOX-SKU-1007,Signal Processing Board,DC East,777,494,173,201,179,7
+FOX-SKU-1008,Cable Harness,DC West,502,31,93,764,195,21
+FOX-SKU-1009,LED Indicator Strip,Warehouse A,914,123,312,815,262,30
+FOX-SKU-1010,Access Point Radio Board,DC East,28,486,576,875,218,30
+FOX-SKU-1011,Low-Profile Power Adapter,DC West,696,117,245,143,351,30
+FOX-SKU-1012,Fiber Optic Module,Plant 2,199,65,673,109,165,10
+FOX-SKU-1013,Signal Processing Board,Plant 2,492,409,669,304,244,14
+FOX-SKU-1014,Access Point Radio Board,Warehouse A,27,273,671,213,154,30
+FOX-SKU-1015,Signal Processing Board,Plant 1,174,358,287,842,232,10
+FOX-SKU-1016,Fiber Optic Module,Plant 2,28,373,473,890,253,30
+FOX-SKU-1017,WiFi Router PCB,DC West,764,78,57,214,181,7
+FOX-SKU-1018,Edge Device Housing,Plant 1,750,124,634,774,261,21
+FOX-SKU-1019,Low-Profile Power Adapter,DC East,65,344,419,271,162,30
+FOX-SKU-1020,Fiber Optic Module,Warehouse A,714,390,316,154,278,10
+FOX-SKU-1021,Edge Device Housing,DC East,277,167,149,305,400,14
+FOX-SKU-1022,Cable Harness,DC West,583,392,672,551,156,10
+FOX-SKU-1023,Fiber Optic Module,Warehouse A,737,286,138,769,157,30
+FOX-SKU-1024,Consumer Network Switch,DC East,427,251,596,979,340,21
+FOX-SKU-1025,Cable Harness,Warehouse A,499,172,279,335,182,30
+FOX-SKU-1026,Consumer Network Switch,DC East,472,16,196,846,112,21
+FOX-SKU-1027,Fiber Optic Module,Warehouse A,286,281,628,835,207,21
+FOX-SKU-1028,Access Point Radio Board,Warehouse A,836,37,443,811,342,14
+FOX-SKU-1029,Signal Processing Board,Plant 2,771,292,498,920,366,21
+FOX-SKU-1030,WiFi Router PCB,DC East,839,175,527,413,122,14
+FOX-SKU-1031,Low-Profile Power Adapter,Plant 1,177,276,256,134,176,21
+FOX-SKU-1032,Consumer Network Switch,Plant 2,370,419,316,908,243,21
+FOX-SKU-1033,Access Point Radio Board,DC East,550,138,512,475,136,10
+FOX-SKU-1034,Fiber Optic Module,Plant 2,596,150,267,345,350,21
+FOX-SKU-1035,Access Point Radio Board,DC West,894,196,188,485,343,21
+FOX-SKU-1036,Signal Processing Board,Plant 1,972,419,367,216,346,21
+FOX-SKU-1037,Fiber Optic Module,Warehouse A,369,81,462,183,252,14
+FOX-SKU-1038,Low-Profile Power Adapter,Plant 1,798,192,598,785,139,30
+FOX-SKU-1039,Access Point Radio Board,DC West,152,248,66,274,396,21
+FOX-SKU-1040,Fiber Optic Module,Warehouse A,348,137,177,331,221,21
+FOX-SKU-1041,LED Indicator Strip,Plant 1,87,21,537,355,205,14
+FOX-SKU-1042,Low-Profile Power Adapter,DC East,447,20,189,320,392,21
+FOX-SKU-1043,Signal Processing Board,Plant 1,240,472,167,993,263,30
+FOX-SKU-1044,Signal Processing Board,DC East,496,101,206,154,381,14
+FOX-SKU-1045,Cable Harness,Plant 1,692,359,587,135,190,7
+FOX-SKU-1046,Consumer Network Switch,DC East,376,98,305,530,125,10
+FOX-SKU-1047,Low-Profile Power Adapter,Plant 2,175,212,100,723,316,21
+FOX-SKU-1048,Consumer Network Switch,Warehouse A,646,325,402,618,345,30
+FOX-SKU-1049,Edge Device Housing,Plant 1,304,412,620,576,376,10
+FOX-SKU-1050,WiFi Router PCB,Warehouse A,693,413,673,861,374,21
+FOX-SKU-1051,WiFi Router PCB,Plant 2,775,175,176,704,400,10
+FOX-SKU-1052,Low-Profile Power Adapter,Plant 2,221,8,99,403,122,30
+FOX-SKU-1053,Fiber Optic Module,DC East,637,431,258,615,327,7
+FOX-SKU-1054,Fiber Optic Module,DC East,225,82,200,159,193,21
+FOX-SKU-1055,Access Point Radio Board,DC East,610,324,597,807,111,14
+FOX-SKU-1056,Edge Device Housing,Warehouse A,784,328,425,373,107,7
+FOX-SKU-1057,WiFi Router PCB,DC West,797,53,582,410,250,14
+FOX-SKU-1058,Cable Harness,DC West,848,480,423,575,161,30
+FOX-SKU-1059,Home Gateway Chassis,Plant 2,99,183,469,209,367,30
+FOX-SKU-1060,Home Gateway Chassis,DC East,202,357,527,252,149,7
+FOX-SKU-1061,Home Gateway Chassis,Plant 1,357,19,23,283,396,30
+FOX-SKU-1062,Fiber Optic Module,Plant 2,380,325,320,203,134,10
+FOX-SKU-1063,Consumer Network Switch,DC West,214,483,700,823,149,14
+FOX-SKU-1064,Low-Profile Power Adapter,Plant 2,929,433,663,483,115,30
+FOX-SKU-1065,Cable Harness,DC West,510,485,532,237,361,21
+FOX-SKU-1066,Signal Processing Board,Plant 2,107,486,177,295,225,14
+FOX-SKU-1067,Fiber Optic Module,DC East,23,203,101,328,242,7
+FOX-SKU-1068,Low-Profile Power Adapter,DC East,241,357,364,728,212,21
+FOX-SKU-1069,Edge Device Housing,DC West,794,176,601,375,350,30
+FOX-SKU-1070,Low-Profile Power Adapter,Plant 2,863,106,100,608,232,30
+FOX-SKU-1071,Access Point Radio Board,Warehouse A,756,417,136,790,364,14
+FOX-SKU-1072,Low-Profile Power Adapter,Warehouse A,987,230,76,991,369,30
+FOX-SKU-1073,Cable Harness,Plant 2,724,484,72,253,255,14
+FOX-SKU-1074,Fiber Optic Module,DC West,165,355,677,671,252,14
+FOX-SKU-1075,Low-Profile Power Adapter,DC West,579,464,468,796,360,7
+FOX-SKU-1076,Low-Profile Power Adapter,DC East,692,471,597,962,149,21
+FOX-SKU-1077,LED Indicator Strip,Plant 2,856,205,349,370,142,10
+FOX-SKU-1078,Access Point Radio Board,DC East,662,303,193,721,400,10
+FOX-SKU-1079,Low-Profile Power Adapter,Plant 1,881,121,684,755,293,10
+FOX-SKU-1080,Home Gateway Chassis,DC East,94,39,488,986,280,7
+FOX-SKU-1081,Access Point Radio Board,Plant 1,631,347,210,855,125,14
+FOX-SKU-1082,WiFi Router PCB,Warehouse A,109,280,97,216,190,21
+FOX-SKU-1083,LED Indicator Strip,DC West,376,219,370,801,304,7
+FOX-SKU-1084,Signal Processing Board,Plant 2,82,59,308,943,164,7
+FOX-SKU-1085,WiFi Router PCB,DC West,620,319,653,897,158,21
+FOX-SKU-1086,Cable Harness,DC East,846,321,563,356,346,10
+FOX-SKU-1087,WiFi Router PCB,Warehouse A,654,99,524,486,233,10
+FOX-SKU-1088,Low-Profile Power Adapter,Plant 2,756,174,215,358,160,7
+FOX-SKU-1089,Consumer Network Switch,Plant 2,136,407,78,361,351,14
+FOX-SKU-1090,Edge Device Housing,Plant 1,237,120,416,533,235,10
+FOX-SKU-1091,Consumer Network Switch,DC East,105,102,684,313,123,30
+FOX-SKU-1092,Access Point Radio Board,DC West,805,329,233,367,378,7
+FOX-SKU-1093,Low-Profile Power Adapter,Plant 1,849,227,433,302,329,14
+FOX-SKU-1094,Access Point Radio Board,Plant 1,387,294,373,238,125,7
+FOX-SKU-1095,Fiber Optic Module,DC East,147,36,640,502,354,14
+FOX-SKU-1096,Signal Processing Board,Warehouse A,748,7,664,707,153,30
+FOX-SKU-1097,Access Point Radio Board,Plant 1,21,464,196,801,196,21
+FOX-SKU-1098,Home Gateway Chassis,DC West,17,229,1,971,351,14
+FOX-SKU-1099,Signal Processing Board,Plant 1,154,412,453,870,121,14

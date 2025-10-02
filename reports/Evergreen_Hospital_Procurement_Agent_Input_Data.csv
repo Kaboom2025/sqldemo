@@ -1,0 +1,101 @@
+SKU,Description,Preferred Supplier,Contract Price (USD),Minimum Order Quantity,Available Quantity,Supplier Lead Time (Days),Contract Valid Until
+EVG-PART-1000,Sterile Gauze Pads,Cardinal Health,7485.68,50,4947,10,2025-06-05
+EVG-PART-1001,Portable Ultrasound,Baxter International,6878.24,100,2223,6,2025-09-19
+EVG-PART-1002,Syringe (10ml),Medline Industries,1438.96,10,2910,18,2025-09-24
+EVG-PART-1003,IV Drip Set,Henry Schein,9511.62,100,334,25,2025-08-03
+EVG-PART-1004,IV Drip Set,Baxter International,518.06,10,4836,14,2025-08-09
+EVG-PART-1005,Portable Ultrasound,Owens & Minor,9834.73,100,92,27,2025-06-25
+EVG-PART-1006,Hand Sanitizer (1L),3M Health Care,3717.0,10,1151,6,2025-11-05
+EVG-PART-1007,Surgical Mask,Owens & Minor,7067.62,10,2237,15,2025-11-23
+EVG-PART-1008,Latex Examination Gloves,Henry Schein,2740.12,250,1908,28,2025-07-09
+EVG-PART-1009,IV Drip Set,Medline Industries,706.86,50,1430,22,2025-07-20
+EVG-PART-1010,Portable Ultrasound,Medline Industries,3412.61,10,2017,22,2025-10-02
+EVG-PART-1011,Latex Examination Gloves,Medline Industries,9549.74,10,83,26,2025-07-09
+EVG-PART-1012,Surgical Mask,Siemens Healthineers,262.09,250,331,2,2025-06-27
+EVG-PART-1013,Latex Examination Gloves,Baxter International,6453.21,100,139,24,2025-06-08
+EVG-PART-1014,Hand Sanitizer (1L),GE Healthcare,7215.74,10,1970,16,2025-07-14
+EVG-PART-1015,Surgical Mask,Owens & Minor,8863.72,100,4172,13,2025-06-13
+EVG-PART-1016,ECG Machine,McKesson,5119.59,250,4755,13,2025-08-03
+EVG-PART-1017,Latex Examination Gloves,Medline Industries,9161.52,250,1168,8,2025-09-07
+EVG-PART-1018,Portable Ultrasound,GE Healthcare,9604.84,250,1683,15,2025-12-21
+EVG-PART-1019,Hand Sanitizer (1L),Owens & Minor,6371.78,250,3271,14,2025-07-26
+EVG-PART-1020,Hand Sanitizer (1L),Siemens Healthineers,2468.21,250,3697,29,2025-11-15
+EVG-PART-1021,Surgical Mask,Owens & Minor,6344.2,250,4289,26,2025-11-28
+EVG-PART-1022,Blood Pressure Monitor,Becton Dickinson,6192.06,100,1633,8,2025-08-22
+EVG-PART-1023,Digital Thermometer,Medline Industries,6283.8,50,3158,4,2025-06-09
+EVG-PART-1024,Surgical Mask,Medline Industries,415.97,100,3211,29,2025-09-08
+EVG-PART-1025,Portable Ultrasound,Baxter International,6010.56,10,768,2,2025-08-16
+EVG-PART-1026,Portable Ultrasound,Owens & Minor,1272.94,50,3191,17,2025-09-01
+EVG-PART-1027,Sterile Gauze Pads,Henry Schein,435.61,10,4553,15,2025-12-07
+EVG-PART-1028,Hand Sanitizer (1L),Baxter International,4594.61,10,1964,18,2025-09-07
+EVG-PART-1029,IV Drip Set,McKesson,765.83,250,2790,9,2025-10-11
+EVG-PART-1030,Portable Ultrasound,Cardinal Health,6264.23,100,4853,30,2025-09-14
+EVG-PART-1031,Blood Pressure Monitor,Baxter International,4325.32,100,4263,7,2025-06-03
+EVG-PART-1032,IV Drip Set,Baxter International,4378.75,10,2603,25,2025-10-12
+EVG-PART-1033,ECG Machine,GE Healthcare,7959.48,100,2160,10,2025-07-01
+EVG-PART-1034,IV Drip Set,GE Healthcare,6192.3,10,3347,4,2025-11-09
+EVG-PART-1035,ECG Machine,GE Healthcare,260.13,250,508,2,2025-08-18
+EVG-PART-1036,IV Drip Set,Henry Schein,7755.9,100,1557,13,2025-09-27
+EVG-PART-1037,Digital Thermometer,Owens & Minor,4173.65,10,178,16,2025-10-08
+EVG-PART-1038,Sterile Gauze Pads,Baxter International,5158.8,50,4285,27,2025-12-22
+EVG-PART-1039,Blood Pressure Monitor,3M Health Care,5534.89,250,2256,13,2025-09-07
+EVG-PART-1040,Blood Pressure Monitor,Medline Industries,9028.07,50,4516,13,2025-11-04
+EVG-PART-1041,Portable Ultrasound,Cardinal Health,9297.23,10,4890,8,2025-10-14
+EVG-PART-1042,Digital Thermometer,Siemens Healthineers,972.13,250,1920,7,2025-10-13
+EVG-PART-1043,Syringe (10ml),Becton Dickinson,863.63,250,2480,26,2025-11-07
+EVG-PART-1044,Sterile Gauze Pads,Henry Schein,7535.38,10,3835,23,2025-06-06
+EVG-PART-1045,Blood Pressure Monitor,3M Health Care,6093.23,50,4858,22,2025-12-20
+EVG-PART-1046,Surgical Mask,Siemens Healthineers,9264.26,10,1519,16,2025-12-14
+EVG-PART-1047,Blood Pressure Monitor,Henry Schein,1210.73,50,2987,28,2025-11-06
+EVG-PART-1048,Latex Examination Gloves,3M Health Care,7867.17,250,657,22,2025-08-27
+EVG-PART-1049,IV Drip Set,Medline Industries,233.87,50,975,9,2025-10-09
+EVG-PART-1050,Surgical Mask,Henry Schein,561.92,250,422,5,2025-07-17
+EVG-PART-1051,IV Drip Set,3M Health Care,1943.34,50,3937,4,2025-11-18
+EVG-PART-1052,Hand Sanitizer (1L),Medline Industries,7427.21,50,952,24,2025-12-07
+EVG-PART-1053,Latex Examination Gloves,Henry Schein,4867.66,250,4988,24,2025-11-04
+EVG-PART-1054,Digital Thermometer,Baxter International,1116.24,50,2570,3,2025-10-16
+EVG-PART-1055,ECG Machine,GE Healthcare,4960.54,250,1591,29,2025-07-27
+EVG-PART-1056,IV Drip Set,GE Healthcare,9775.39,50,1908,8,2025-06-11
+EVG-PART-1057,Blood Pressure Monitor,McKesson,6722.85,100,726,16,2025-09-05
+EVG-PART-1058,ECG Machine,Medline Industries,2072.38,50,4735,3,2025-08-18
+EVG-PART-1059,Sterile Gauze Pads,Medline Industries,6324.41,100,2103,15,2025-11-04
+EVG-PART-1060,Portable Ultrasound,Cardinal Health,177.03,100,2618,16,2025-11-28
+EVG-PART-1061,Blood Pressure Monitor,Siemens Healthineers,4068.6,10,3218,7,2025-07-24
+EVG-PART-1062,Digital Thermometer,Becton Dickinson,5053.04,100,2347,28,2025-08-10
+EVG-PART-1063,Syringe (10ml),3M Health Care,878.33,10,1560,17,2025-07-04
+EVG-PART-1064,Digital Thermometer,Henry Schein,2161.89,250,2404,12,2025-08-27
+EVG-PART-1065,IV Drip Set,Baxter International,3174.15,50,4518,28,2025-11-23
+EVG-PART-1066,Latex Examination Gloves,GE Healthcare,9032.14,10,636,14,2025-08-23
+EVG-PART-1067,Latex Examination Gloves,Becton Dickinson,3104.38,50,423,7,2025-07-07
+EVG-PART-1068,ECG Machine,Siemens Healthineers,151.93,100,3115,4,2025-12-04
+EVG-PART-1069,Surgical Mask,Baxter International,9730.09,10,4789,13,2025-08-28
+EVG-PART-1070,Surgical Mask,3M Health Care,8097.18,10,3722,24,2025-06-06
+EVG-PART-1071,Portable Ultrasound,Baxter International,5257.6,50,104,26,2025-09-25
+EVG-PART-1072,IV Drip Set,Becton Dickinson,886.63,100,2485,29,2025-11-01
+EVG-PART-1073,Blood Pressure Monitor,Owens & Minor,9120.13,100,2141,6,2025-10-07
+EVG-PART-1074,ECG Machine,Becton Dickinson,2606.17,10,950,20,2025-11-06
+EVG-PART-1075,Surgical Mask,Henry Schein,5525.07,250,185,4,2025-12-18
+EVG-PART-1076,Digital Thermometer,Baxter International,8614.64,50,2268,23,2025-12-17
+EVG-PART-1077,Hand Sanitizer (1L),GE Healthcare,9241.85,250,1068,6,2025-12-02
+EVG-PART-1078,ECG Machine,Cardinal Health,1298.04,100,3406,19,2025-06-13
+EVG-PART-1079,IV Drip Set,Owens & Minor,8476.14,10,2713,17,2025-08-08
+EVG-PART-1080,IV Drip Set,Siemens Healthineers,3789.77,50,3267,27,2025-06-04
+EVG-PART-1081,ECG Machine,McKesson,3522.2,10,4552,15,2025-07-03
+EVG-PART-1082,Sterile Gauze Pads,3M Health Care,8869.7,100,1260,13,2025-07-17
+EVG-PART-1083,Surgical Mask,3M Health Care,6226.01,100,4382,7,2025-10-21
+EVG-PART-1084,Portable Ultrasound,Baxter International,8321.24,10,745,25,2025-10-26
+EVG-PART-1085,Sterile Gauze Pads,3M Health Care,4747.52,250,2950,29,2025-06-15
+EVG-PART-1086,Syringe (10ml),Cardinal Health,9585.19,250,1289,24,2025-09-13
+EVG-PART-1087,Latex Examination Gloves,Baxter International,9876.93,250,2993,20,2025-12-17
+EVG-PART-1088,Sterile Gauze Pads,Becton Dickinson,8986.39,100,4459,10,2025-10-05
+EVG-PART-1089,Latex Examination Gloves,Cardinal Health,685.2,10,2556,14,2025-11-02
+EVG-PART-1090,Sterile Gauze Pads,Henry Schein,1865.81,50,1853,11,2025-11-23
+EVG-PART-1091,Portable Ultrasound,GE Healthcare,4462.26,250,3532,30,2025-10-06
+EVG-PART-1092,Portable Ultrasound,Siemens Healthineers,5489.45,50,4581,26,2025-08-19
+EVG-PART-1093,Syringe (10ml),Owens & Minor,4082.28,50,3433,19,2025-07-06
+EVG-PART-1094,Portable Ultrasound,Owens & Minor,4273.15,10,745,16,2025-10-13
+EVG-PART-1095,Syringe (10ml),Henry Schein,4608.26,250,2299,5,2025-10-28
+EVG-PART-1096,Syringe (10ml),Becton Dickinson,4891.53,100,1292,26,2025-11-20
+EVG-PART-1097,Surgical Mask,Cardinal Health,9677.51,250,2259,7,2025-08-24
+EVG-PART-1098,Latex Examination Gloves,McKesson,7059.94,100,2108,3,2025-12-10
+EVG-PART-1099,Surgical Mask,Siemens Healthineers,9974.81,50,1824,12,2025-06-10

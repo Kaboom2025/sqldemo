@@ -1,0 +1,501 @@
+﻿,Customer ID,Customer Name,OPN,Market Type,Customer Tier by MS,Customer Size Desc,Product Function,Shipment Type,Business Unit,Period,PI bin,Revenue,Frequency
+1,100063,St. Jude,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(1.0, 1.1]",326400,1
+2,100063,St. Jude,RFPA2172TR13,Consumer Electronics,Non-Tier,"25,001-250,000",Gain Block Amp,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",32500,5
+3,100063,St. Jude,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,003,Base Station,Current Year,"(0.8, 0.9]",3630,1
+4,100063,St. Jude,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(0.9, 1.0]",363000,15
+5,100063,St. Jude,RFPA2172TR13,Consumer Electronics,Non-Tier,"25,001-250,000",Gain Block Amp,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",275125,41
+6,100063,St. Jude,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(0.8, 0.9]",29040,7
+7,100083,Ericsson,QPC6034TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.5, 0.6]",25500,5
+8,100083,Ericsson,QPQ1297TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.8, 0.9]",11250,2
+9,100083,Ericsson,QPC6014TR7,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.1, 0.2]",257197.5,46
+10,100083,Ericsson,QPC1022TR7,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.6, 0.7]",13900,6
+11,100083,Ericsson,CMD309P4,Defense and Aerospace,Non-Tier,"100,001-250,000",LNA,001,Defense & Aerospace,Current Year,"(0.7, 0.8]",4864,1
+12,100083,Ericsson,QPQ1298TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.6, 0.7]",244200,37
+13,100083,Ericsson,1126168,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.3, 0.4]",10800,3
+14,100083,Ericsson,1077952,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.2, 0.3]",4150,1
+15,100083,Ericsson,QPC9314TR13,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.5, 0.6]",82050,6
+16,100083,Ericsson,QPA9122TR7,Industrial,Platinum,"400,001->9,999,999",Medium Power Amp,001,Base Station,Current Year,"(0.4, 0.5]",10183125,232
+17,100083,Ericsson,QPQ1270TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.9, 1.0]",6250,1
+18,100083,Ericsson,CMD309P4,Defense and Aerospace,Non-Tier,"100,001-250,000",LNA,001,Defense & Aerospace,Current Year,"(0.9, 1.0]",36480,1
+19,100083,Ericsson,QPA4563CTR7,Industrial,Platinum,"400,001->9,999,999",Gain Block Amp,001,Base Station,Current Year,"(0.6, 0.7]",37260,15
+20,100083,Ericsson,QPL9097TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.5, 0.6]",66550,21
+21,100083,Ericsson,QPC6014TR7,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.2, 0.3]",1042155,185
+22,100083,Ericsson,QPL9503TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.7, 0.8]",517750,70
+23,100083,Ericsson,1095395,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.2, 0.3]",31500,5
+24,100083,Ericsson,QPC6044TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.4, 0.5]",2706550,220
+25,100083,Ericsson,CMD317C4,Defense and Aerospace,Non-Tier,"100,001-250,000",Medium Power Amp,001,Defense & Aerospace,Current Year,"(0.9, 1.0]",73892,2
+26,100083,Ericsson,QPA9807TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.7, 0.8]",156800,17
+27,100083,Ericsson,1094846,Industrial,Platinum,"400,001->9,999,999",Power Amplifier,001,Base Station,Current Year,"(0.4, 0.5]",25640,1
+28,100083,Ericsson,QPL9057TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.5, 0.6]",181500,45
+29,100083,Ericsson,1123874,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.2, 0.3]",2925,1
+30,100083,Ericsson,1078986,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.3, 0.4]",10020,2
+31,100083,Ericsson,QPQ1289TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.7, 0.8]",26000,5
+32,100083,Ericsson,QPA9805TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.6, 0.7]",1792150,126
+33,100083,Ericsson,QPL9503TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.6, 0.7]",54625,9
+34,100083,Ericsson,QPA9942TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(1.0, 1.1]",207900,20
+35,100083,Ericsson,QPC6034TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(1.2, 1.3]",2475,1
+36,100083,Ericsson,QPA1019TR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,001,Defense & Aerospace,Current Year,"(0.8, 0.9]",13750,1
+37,100083,Ericsson,QPA1019TR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,001,Defense & Aerospace,Current Year,"(0.9, 1.0]",41250,1
+38,100083,Ericsson,QPQ1286TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.3, 0.4]",115500,15
+39,100083,Ericsson,1116845,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.4, 0.5]",15750,6
+40,100083,Ericsson,QPL9504TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.7, 0.8]",23000,7
+41,100083,Ericsson,QPA9501TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.6, 0.7]",34375,9
+42,100083,Ericsson,QPA9942TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.9, 1.0]",48900,4
+43,100083,Ericsson,QPC6034TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.6, 0.7]",433125,88
+44,100083,Ericsson,QPA9120TR7,Industrial,Platinum,"400,001->9,999,999",Gain Block Amp,001,Base Station,Current Year,"(0.5, 0.6]",1290375,130
+45,100083,Ericsson,QPC6324TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.6, 0.7]",1666300,129
+46,100083,Ericsson,TQC9305TR13,Industrial,Platinum,"400,001->9,999,999",VGA,001,Base Station,Current Year,"(0.5, 0.6]",392450,94
+47,100083,Ericsson,QPQ1270TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.8, 0.9]",26750,5
+48,100083,Ericsson,QPC1022TR7,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.7, 0.8]",56250,25
+49,100083,Ericsson,QPB9329TR13,Industrial,Platinum,"400,001->9,999,999",FEM,001,Base Station,Current Year,"(0.4, 0.5]",776950,61
+50,100083,Ericsson,QPA9805TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.5, 0.6]",439800,27
+51,100083,Ericsson,QPC6324TR13,Industrial,Platinum,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.5, 0.6]",1296750,82
+52,100083,Ericsson,QPA9801TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.6, 0.7]",1441450,90
+53,100083,Ericsson,QPL9547TR7,Industrial,Platinum,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.0, 1.1]",1920,1
+54,100083,Ericsson,QPQ1297TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.5, 0.6]",233700,35
+55,100083,Ericsson,TQC9305TR13,Industrial,Platinum,"400,001->9,999,999",VGA,001,Base Station,Current Year,"(0.4, 0.5]",124700,24
+56,100083,Ericsson,QPQ1286TR7,Industrial,Platinum,"400,001->9,999,999",Filters - RF,001,Base Station,Current Year,"(0.2, 0.3]",3600,1
+57,100083,Ericsson,QPL9057TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.3, 0.4]",4050,3
+58,100083,Ericsson,1125850,Industrial,Platinum,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.2, 0.3]",66750,7
+59,100083,Ericsson,QPL9504SR,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.3, 0.4]",230,1
+60,100083,Ericsson,QPA9226TR13,Industrial,Platinum,"400,001->9,999,999",PAM,001,Base Station,Current Year,"(0.8, 0.9]",46850,8
+61,100083,Ericsson,QPA9120TR7,Industrial,Platinum,"400,001->9,999,999",Gain Block Amp,001,Base Station,Current Year,"(0.6, 0.7]",567450,60
+62,100083,Ericsson,QPL9057TR7,Industrial,Platinum,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.4, 0.5]",598750,77
+63,100090,Mitsubishi,QPF4538TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",229795,50
+64,100090,Mitsubishi,CMD236C4,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Switch,002,Defense & Aerospace,Current Year,"(1.3, 1.4]",127709.75,1
+65,100090,Mitsubishi,QPF4538TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",314536,78
+66,100090,Mitsubishi,QPQ1282TR7,Industrial,Non-Tier,"10,001-75,000",Filters - RF,003,Base Station,Current Year,"(0.7, 0.8]",5621,1
+67,100090,Mitsubishi,1030323,Industrial,Non-Tier,"10,001-75,000",Missing,002,Base Station,Current Year,"(0.7, 0.8]",8472,1
+68,100090,Mitsubishi,CMD318P3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",122200,2
+69,100090,Mitsubishi,CMD309P4,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",21247,2
+70,100090,Mitsubishi,QPF4538TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.5, 0.6]",239573,57
+71,100090,Mitsubishi,QPF4228SR,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",352.14,2
+72,100090,Mitsubishi,1009466,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",136040,3
+73,100090,Mitsubishi,1126168,Industrial,Non-Tier,"10,001-75,000",Missing,002,Base Station,Current Year,"(1.1, 1.2]",6528.5,1
+74,100090,Mitsubishi,CMD315C4,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Medium Power Amp,003,Defense & Aerospace,Current Year,"(0.0, 0.1]",4150.05,2
+75,100090,Mitsubishi,QPF4730SR,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",748.3,2
+76,100090,Mitsubishi,QPQ1282TR7,Industrial,Non-Tier,"10,001-75,000",Filters - RF,003,Base Station,Current Year,"(0.6, 0.7]",5037.5,1
+77,100090,Mitsubishi,CMD315C4,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Medium Power Amp,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",3078,1
+78,100090,Mitsubishi,SBB2089Z,Industrial,Non-Tier,"10,001-75,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",4400,2
+79,100090,Mitsubishi,QPF4538TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.8, 0.9]",19532,4
+80,100090,Mitsubishi,CMD309P4,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",21240,1
+81,100090,Mitsubishi,1009466,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",895,1
+82,100090,Mitsubishi,QPL9503TR7,Industrial,Non-Tier,"10,001-75,000",LNA,002,Base Station,Current Year,"(1.1, 1.2]",8815,1
+83,100091,NEC,QM56022TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",MBPA,002,Advanced Products BU,Current Year,"(0.8, 0.9]",5350,1
+84,100091,NEC,RF5110GTR7,Industrial,Silver,"400,001->9,999,999",Power Amplifier,002,Base Station,Current Year,"(1.8, 1.9]",5801.84,3
+85,100091,NEC,QM56022TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",MBPA,002,Advanced Products BU,Current Year,"(0.9, 1.0]",85600,5
+86,100091,NEC,1081765,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.6, 0.7]",3125,1
+87,100091,NEC,RF1628TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.8, 0.9]",4860,5
+88,100091,NEC,1081718,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.8, 0.9]",1562.5,1
+89,100091,NEC,TGA4549-SM,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.4, 0.5]",29336,1
+90,100091,NEC,1094771,Defense and Aerospace,Non-Tier,"100,001-250,000",Missing,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",11880,2
+91,100091,NEC,1132528,Industrial,Silver,"400,001->9,999,999",Discrete Transistor,003,Base Station,Current Year,"(1.0, 1.1]",76500,8
+92,100091,NEC,QPF4228TR13-5K,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.8, 0.9]",510600,112
+93,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",4500,1
+94,100091,NEC,RF1628TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.9, 1.0]",32080,9
+95,100091,NEC,RF1630TR13,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(1.0, 1.1]",1025,1
+96,100091,NEC,RFSA2033TR7,Industrial,Silver,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.4, 1.5]",11866,1
+97,100091,NEC,QM78207TR13,Cellular,Non-Tier,"1,000,001-5,500,000",S-PAD - UHB,002,Advanced Products BU,Current Year,"(0.6, 0.7]",490152,42
+98,100091,NEC,QPC6324TR13,Industrial,Silver,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.7, 1.8]",265.4964,1
+99,100091,NEC,TGA4548-SMTR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.4, 0.5]",29628,2
+100,100091,NEC,QPA9121TR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(2.0, inf]",30000,1
+101,100091,NEC,QM12324TR13,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.8, 0.9]",17500,5
+102,100091,NEC,1081705,Industrial,Silver,"400,001->9,999,999",Missing,002,Base Station,Current Year,"(1.0, 1.1]",7900,1
+103,100091,NEC,1098636,Defense and Aerospace,Non-Tier,"100,001-250,000",Small,003,Defense & Aerospace,Current Year,"(0.4, 0.5]",15670,2
+104,100091,NEC,QPA4605TR13,Industrial,Silver,"400,001->9,999,999",PAM,003,Base Station,Current Year,"(1.1, 1.2]",448875,2
+105,100091,NEC,TGA4548-SM,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.3, 0.4]",74340,6
+106,100091,NEC,QPF4228TR13-5K,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(0.6, 0.7]",2400,1
+107,100091,NEC,QPL9057TR7,Industrial,Silver,"400,001->9,999,999",LNA,003,Base Station,Current Year,"(0.8, 0.9]",1442500,42
+108,100091,NEC,QPA4605TR13,Industrial,Silver,"400,001->9,999,999",PAM,002,Base Station,Current Year,"(1.1, 1.2]",249375,2
+109,100091,NEC,TQM8M9079TR13,Industrial,Silver,"400,001->9,999,999",VGA,002,Base Station,Current Year,"(0.4, 0.5]",4200,1
+110,100091,NEC,RFFC2072ATR13,Industrial,Silver,"400,001->9,999,999",Frequency Converter,003,Base Station,Current Year,"(0.9, 1.0]",85500,6
+111,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.9, 1.0]",22500,3
+112,100091,NEC,QPA9121TR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(0.9, 1.0]",15000,1
+113,100091,NEC,QM78207TR13,Cellular,Non-Tier,"1,000,001-5,500,000",S-PAD - UHB,002,Advanced Products BU,Current Year,"(0.7, 0.8]",629798,49
+114,100091,NEC,TGA4549-SMTR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.3, 0.4]",14668,1
+115,100091,NEC,QPF4528TR13-5K,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",2825,1
+116,100091,NEC,RF1630TR13,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.9, 1.0]",4009,4
+117,100091,NEC,TGA4549-SMTR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",102676,2
+118,100091,NEC,QPA9122MTR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,002,Base Station,Current Year,"(1.1, 1.2]",83980,10
+119,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(1.0, 1.1]",171000,20
+120,100091,NEC,QPF4228TR13-5K,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",149500,21
+121,100091,NEC,QPQ1907TR13-10K,Consumer Electronics,Non-Tier,"250,001-2,500,000",Filters - RF,003,Connectivity Components BU,Current Year,"(0.4, 0.5]",20000,5
+122,100091,NEC,RFSA2033TR7,Industrial,Silver,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.2, 1.3]",20694,1
+123,100091,NEC,QPF4568TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",126000,35
+124,100091,NEC,QPL9503TR7,Industrial,Silver,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.4, 1.5]",187647.5,11
+125,100091,NEC,RF1628TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.6, 0.7]",960,1
+126,100091,NEC,QPA3908TR13,Industrial,Silver,"400,001->9,999,999",PAM,002,Base Station,Current Year,"(0.5, 0.6]",25560,1
+127,100091,NEC,QPF4568TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",7200,2
+128,100091,NEC,NLB-300-T1,Defense and Aerospace,Non-Tier,"100,001-250,000",Gain Block Amp,002,Defense & Aerospace,Current Year,"(0.8, 0.9]",1645.7,1
+129,100091,NEC,TQM8M9079TR13,Industrial,Silver,"400,001->9,999,999",VGA,003,Base Station,Current Year,"(0.4, 0.5]",4200,1
+130,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.8, 0.9]",18750,3
+131,100091,NEC,QM75041TR13,Cellular,Non-Tier,"1,000,001-5,500,000",S-PAD - UHB,002,Advanced Products BU,Current Year,"(0.7, 0.8]",110500,6
+132,100091,NEC,QPC6713TR7,Industrial,Silver,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.1, 1.2]",4484.75,1
+133,100091,NEC,QPC6324TR13,Industrial,Silver,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.5, 1.6]",435.1296,2
+134,100091,NEC,QM12114TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.9, 1.0]",1150,1
+135,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(1.3, 1.4]",647.04,1
+136,100091,NEC,QM77055TR13,Cellular,Non-Tier,"1,000,001-5,500,000",S-PAD - LB,002,Advanced Products BU,Current Year,"(0.7, 0.8]",201838,9
+137,100091,NEC,QM77058DTR13,Cellular,Non-Tier,"1,000,001-5,500,000",S-PAD - MHB,002,Advanced Products BU,Current Year,"(0.6, 0.7]",219389,9
+138,100091,NEC,RF1628TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(0.7, 0.8]",7665.5,8
+139,100091,NEC,TGA4548-SMTR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",278692,7
+140,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(0.6, 0.7]",2750,1
+141,100091,NEC,QPA9122MTR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,002,Base Station,Current Year,"(1.0, 1.1]",5925,1
+142,100091,NEC,QPL9503TR7,Industrial,Silver,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.5, 1.6]",53143.5,4
+143,100091,NEC,QPD0020TR7,Industrial,Silver,"400,001->9,999,999",Discrete Transistor,002,Base Station,Current Year,"(1.1, 1.2]",87856.7,7
+144,100091,NEC,1132528,Industrial,Silver,"400,001->9,999,999",Discrete Transistor,003,Base Station,Current Year,"(1.1, 1.2]",57375,5
+145,100091,NEC,TQM8M9079TR13,Industrial,Silver,"400,001->9,999,999",VGA,002,Base Station,Current Year,"(2.0, inf]",1049.76,1
+146,100091,NEC,QPA3810TR13,Industrial,Silver,"400,001->9,999,999",High Power Amp,002,Base Station,Current Year,"(0.9, 1.0]",52472.2,2
+147,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",157540,17
+148,100091,NEC,TGA4548-SMTR7,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.3, 0.4]",14668,1
+149,100091,NEC,QM26003TR13,Cellular,Non-Tier,"1,000,001-5,500,000",Filters - RF,002,Advanced Products BU,Current Year,"(0.9, 1.0]",88200,5
+150,100091,NEC,TGA4549-SM,Defense and Aerospace,Non-Tier,"100,001-250,000",High Power Amp,003,Defense & Aerospace,Current Year,"(0.3, 0.4]",50400,4
+151,100091,NEC,QM12114TR13-5K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(1.0, 1.1]",4600,3
+152,100091,NEC,1096347,Defense and Aerospace,Non-Tier,"100,001-250,000",Missing,003,Defense & Aerospace,Current Year,"(0.4, 0.5]",14460,2
+153,100091,NEC,QPA9121TR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(1.3, 1.4]",30000,1
+154,100091,NEC,QM12155TR13-10K,Cellular,Non-Tier,"1,000,001-5,500,000",Switch,002,Advanced Products BU,Current Year,"(1.2, 1.3]",2550,1
+155,100091,NEC,QPQ1907TR13-10K,Consumer Electronics,Non-Tier,"250,001-2,500,000",Filters - RF,002,Connectivity Components BU,Current Year,"(0.4, 0.5]",4000,1
+156,100091,NEC,1094770,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.5, 0.6]",31940,4
+157,100091,NEC,QPC6324TR13,Industrial,Silver,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.1, 1.2]",164.8192,1
+158,100091,NEC,QPA4605TR13,Industrial,Silver,"400,001->9,999,999",PAM,002,Base Station,Current Year,"(1.2, 1.3]",109150,1
+159,100091,NEC,1098636,Defense and Aerospace,Non-Tier,"100,001-250,000",Small,003,Defense & Aerospace,Current Year,"(0.6, 0.7]",7835,1
+160,100091,NEC,QPA4501TR13,Industrial,Silver,"400,001->9,999,999",Missing,002,Base Station,Current Year,"(0.8, 0.9]",55750,1
+161,100091,NEC,QPA9121TR7,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(0.8, 0.9]",1417500,37
+162,100091,NEC,QPF4568TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",137000,38
+163,100091,NEC,QPF4588ATR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",3750,1
+164,100091,NEC,QPC6713TR7,Industrial,Silver,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.0, 1.1]",4140.5,1
+165,100091,NEC,QPF4528TR13-5K,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",1500850,179
+166,100093,Nokia Telecommunications,1077934,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.4, 0.5]",52290,34
+167,100093,Nokia Telecommunications,1110279,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.9, 1.0]",1329000,22
+168,100093,Nokia Telecommunications,1132347,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(0.9, 1.0]",1739750,25
+169,100093,Nokia Telecommunications,QPL9547TR7,Industrial,Silver,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.4, 1.5]",5850,1
+170,100093,Nokia Telecommunications,QPQ1296TR7,Industrial,Silver,"400,001->9,999,999",Filters - RF,003,Base Station,Current Year,"(0.6, 0.7]",3750,1
+171,100093,Nokia Telecommunications,1110279,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(1.0, 1.1]",411250,8
+172,100093,Nokia Telecommunications,QPA9418TR13,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(0.5, 0.6]",44850,5
+173,100093,Nokia Telecommunications,QPL9503TR7,Industrial,Silver,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(0.9, 1.0]",11175,3
+174,100093,Nokia Telecommunications,QPL9096TR7,Industrial,Silver,"400,001->9,999,999",LNA,003,Base Station,Current Year,"(0.9, 1.0]",52875,10
+175,100093,Nokia Telecommunications,QPQ1296TR7,Industrial,Silver,"400,001->9,999,999",Filters - RF,003,Base Station,Current Year,"(0.7, 0.8]",3750,1
+176,100093,Nokia Telecommunications,QPL9503TR7,Industrial,Silver,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.0, 1.1]",3850,1
+177,100093,Nokia Telecommunications,1132347,Industrial,Silver,"400,001->9,999,999",Medium Power Amp,003,Base Station,Current Year,"(0.8, 0.9]",145800,3
+178,100093,Nokia Telecommunications,1126164,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.3, 0.4]",90400,38
+179,100093,Nokia Telecommunications,1126164,Industrial,Silver,"400,001->9,999,999",Missing,003,Base Station,Current Year,"(0.2, 0.3]",10775,5
+180,100094,Panasonic,RF1694ATR13-5K,Cellular,Non-Tier,"100,001-1,000,000",ACS,002,Advanced Products BU,Current Year,"(0.8, 0.9]",1570,1
+181,100094,Panasonic,1120616,Automotive,Non-Tier,"25,001-350,000",Filters - IF,003,Automotive Connectivity BU,Current Year,"(0.9, 1.0]",928200,60
+182,100094,Panasonic,QM25008TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Filters - RF,002,Advanced Products BU,Current Year,"(1.8, 1.9]",46800,5
+183,100094,Panasonic,QPF4551TR13,Consumer Electronics,Non-Tier,"<=10,000",FEM,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",470,2
+184,100094,Panasonic,RFSW8007QTR7,Automotive,Non-Tier,"25,001-350,000",Switch,003,Automotive Connectivity BU,Current Year,"(0.8, 0.9]",23925,24
+185,100094,Panasonic,RF1694ATR13-5K,Cellular,Non-Tier,"100,001-1,000,000",ACS,002,Advanced Products BU,Current Year,"(1.0, 1.1]",21980,14
+186,100094,Panasonic,QM25008TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Filters - RF,002,Advanced Products BU,Current Year,"(1.1, 1.2]",23400,4
+187,100094,Panasonic,RFSA2033TR7,Industrial,Non-Tier,"<=10,000",Attenuator,002,Base Station,Current Year,"(1.0, 1.1]",8800,2
+188,100094,Panasonic,RFFM3482QTR7,Automotive,Non-Tier,"25,001-350,000",FEM,002,Automotive Connectivity BU,Current Year,"(0.6, 0.7]",4075,1
+189,100094,Panasonic,RFFM3482QTR7,Automotive,Non-Tier,"25,001-350,000",FEM,002,Automotive Connectivity BU,Current Year,"(0.8, 0.9]",8150,2
+190,100094,Panasonic,QM48858TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Wi-Fi,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",103740,21
+191,100094,Panasonic,RF1694ATR13-5K,Cellular,Non-Tier,"100,001-1,000,000",ACS,002,Advanced Products BU,Current Year,"(1.1, 1.2]",3140,2
+192,100094,Panasonic,QM48858TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Wi-Fi,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",4940,1
+193,100095,Qualcomm,QPC1220QSR,Automotive,Non-Tier,"25,001-350,000",Switch,001,Automotive Connectivity BU,Current Year,"(0.6, 0.7]",700,2
+194,100095,Qualcomm,QPC8019QTR13,Automotive,Non-Tier,"25,001-350,000",Switch,001,Automotive Connectivity BU,Current Year,"(0.4, 0.5]",2300,1
+195,100095,Qualcomm,QPF4539QTR13,Automotive,Non-Tier,"25,001-350,000",LNA/Switch,001,Automotive Connectivity BU,Current Year,"(0.7, 0.8]",3875,1
+196,100095,Qualcomm,QPC8013QTR13,Automotive,Non-Tier,"25,001-350,000",Switch,001,Automotive Connectivity BU,Current Year,"(1.1, 1.2]",3500,1
+197,100095,Qualcomm,QPC8018QSR,Automotive,Non-Tier,"25,001-350,000",Switch,001,Automotive Connectivity BU,Current Year,"(0.9, 1.0]",65,1
+198,100099,Samsung,QM42389TR13,Cellular,Platinum,"5,500,001->9,999,99",Wi-Fi,001,Connectivity Components BU,Current Year,"(0.6, 0.7]",1129700,58
+199,100099,Samsung,QM78078TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - UHB,001,Advanced Products BU,Current Year,"(0.5, 0.6]",11855350,143
+200,100099,Samsung,QM45389TR13,Cellular,Platinum,"5,500,001->9,999,99",Wi-Fi,001,Connectivity Components BU,Current Year,"(0.6, 0.7]",53820,10
+201,100099,Samsung,QM77048STR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.7, 0.8]",17963040,110
+202,100099,Samsung,QM78041TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - UHB,001,Advanced Products BU,Current Year,"(0.5, 0.6]",15240960,128
+203,100099,Samsung,QM77093TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - LB,001,Advanced Products BU,Current Year,"(0.6, 0.7]",2554700,40
+204,100099,Samsung,QM45389TR13,Cellular,Platinum,"5,500,001->9,999,99",Wi-Fi,001,Connectivity Components BU,Current Year,"(0.7, 0.8]",16760000,283
+205,100099,Samsung,QM78079TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - UHB,001,Advanced Products BU,Current Year,"(0.7, 0.8]",2975000,86
+206,100099,Samsung,1125846,Industrial,Non-Tier,"<=10,000",Missing,003,Base Station,Current Year,"(0.8, 0.9]",4500,1
+207,100099,Samsung,QM77098TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.6, 0.7]",58867695,500
+208,100099,Samsung,QM77098TR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.5, 0.6]",634725,11
+209,100099,Samsung,QM77098BTR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.5, 0.6]",92592.5,2
+210,100099,Samsung,QM77098BTR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.6, 0.7]",166336542.5,406
+211,100099,Samsung,1120420,Industrial,Non-Tier,"<=10,000",Missing,003,Base Station,Current Year,"(0.6, 0.7]",3775,1
+212,100099,Samsung,QM77048STR13,Cellular,Platinum,"5,500,001->9,999,99",S-PAD - MHB,001,Advanced Products BU,Current Year,"(0.8, 0.9]",68845550,332
+213,100099,Samsung,QM42389TR13,Cellular,Platinum,"5,500,001->9,999,99",Wi-Fi,001,Connectivity Components BU,Current Year,"(0.7, 0.8]",14870120,237
+214,100099,Samsung,QPA7489ATR13,Industrial,Non-Tier,"<=10,000",Gain Block Amp,002,Base Station,Current Year,"(1.2, 1.3]",2800,1
+215,100101,SONY,QPF4206TR13-5K,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",105000,11
+216,100101,SONY,QPF4506TR13-5K,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",51750,8
+217,100101,SONY,QPF4206TR13-5K,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,003,Connectivity Components BU,Current Year,"(0.4, 0.5]",33250,7
+218,100101,SONY,QPF4506TR13-5K,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",126000,10
+219,100101,SONY,QPL9503TR7,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(1.1, 1.2]",1245.45,1
+220,100101,SONY,QPL9095TR7,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(1.4, 1.5]",2802.5,1
+221,100101,SONY,RFPA3800TR13,Industrial,Non-Tier,"<=10,000",Power Amplifier,002,Base Station,Current Year,"(1.2, 1.3]",1122.8,1
+222,100101,SONY,QPA2263ATR7,Industrial,Non-Tier,"<=10,000",Gain Block Amp,002,Base Station,Current Year,"(1.2, 1.3]",392.5,1
+223,100105,MOTOROLA SOLUTIONS,RFSW6062TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.9, 1.0]",4725,1
+224,100105,MOTOROLA SOLUTIONS,SPF5189Z,Industrial,Non-Tier,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(1.1, 1.2]",3220,1
+225,100105,MOTOROLA SOLUTIONS,QPA0163LTR7,Industrial,Non-Tier,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(1.0, 1.1]",51330,20
+226,100105,MOTOROLA SOLUTIONS,1077934,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(1.0, 1.1]",15500,9
+227,100105,MOTOROLA SOLUTIONS,QPQ1282TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - RF,002,Base Station,Current Year,"(1.2, 1.3]",13314.59,4
+228,100105,MOTOROLA SOLUTIONS,RFSW6042TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.6, 0.7]",18900,2
+229,100105,MOTOROLA SOLUTIONS,QPQ1270TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - RF,002,Base Station,Current Year,"(1.0, 1.1]",1768.79,2
+230,100105,MOTOROLA SOLUTIONS,QM25032TR13,Cellular,Non-Tier,"100,001-1,000,000",Filters - RF,001,Advanced Products BU,Current Year,"(0.9, 1.0]",7400,1
+231,100105,MOTOROLA SOLUTIONS,QM12648TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Connectivity Components BU,Current Year,"(0.5, 0.6]",36300,11
+232,100105,MOTOROLA SOLUTIONS,QM12114TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,002,Advanced Products BU,Current Year,"(1.0, 1.1]",2300,1
+233,100105,MOTOROLA SOLUTIONS,QPL9096TR7,Industrial,Non-Tier,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(0.9, 1.0]",965.55,1
+234,100105,MOTOROLA SOLUTIONS,QPQ1297TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - RF,002,Base Station,Current Year,"(1.0, 1.1]",719,1
+235,100105,MOTOROLA SOLUTIONS,1076862,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.9, 1.0]",4240,2
+236,100105,MOTOROLA SOLUTIONS,QPC1022TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.2, 1.3]",364.725,1
+237,100105,MOTOROLA SOLUTIONS,QPD1000TR7,Defense and Aerospace,Gold,"250,001->9,999,999",Discrete Transistor,001,Defense & Aerospace,Current Year,"(0.6, 0.7]",570000,4
+238,100105,MOTOROLA SOLUTIONS,QM12158TR13-10K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(1.3, 1.4]",23000,5
+239,100105,MOTOROLA SOLUTIONS,RF5110GTR7,Industrial,Non-Tier,"400,001->9,999,999",Power Amplifier,001,Base Station,Current Year,"(0.3, 0.4]",446400,25
+240,100105,MOTOROLA SOLUTIONS,QM13111TR13-10K,Cellular,Non-Tier,"100,001-1,000,000",ACS,001,Advanced Products BU,Current Year,"(1.0, 1.1]",1940,1
+241,100105,MOTOROLA SOLUTIONS,1073439,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.9, 1.0]",10250,2
+242,100105,MOTOROLA SOLUTIONS,1076862,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(1.1, 1.2]",11100,3
+243,100105,MOTOROLA SOLUTIONS,1083222,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.9, 1.0]",3780,1
+244,100105,MOTOROLA SOLUTIONS,QM23013TR13,Cellular,Non-Tier,"100,001-1,000,000",Filter - High Perf,001,Advanced Products BU,Current Year,"(0.9, 1.0]",17900,2
+245,100105,MOTOROLA SOLUTIONS,RFSA2013TR7,Industrial,Non-Tier,"400,001->9,999,999",Attenuator,001,Base Station,Current Year,"(0.6, 0.7]",40300,7
+246,100105,MOTOROLA SOLUTIONS,QM12114TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(1.0, 1.1]",15330,7
+247,100105,MOTOROLA SOLUTIONS,QPC6713TR7,Industrial,Non-Tier,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.5, 1.6]",491.4,1
+248,100105,MOTOROLA SOLUTIONS,RFSW6042TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.0, 1.1]",166.56,1
+249,100105,MOTOROLA SOLUTIONS,QM12114TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.9, 1.0]",2190,1
+250,100105,MOTOROLA SOLUTIONS,1076862,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(1.0, 1.1]",16160,6
+251,100105,MOTOROLA SOLUTIONS,QPC1022TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.0, 1.1]",245.4,1
+252,100105,MOTOROLA SOLUTIONS,RF1895TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.7, 0.8]",2300,1
+253,100105,MOTOROLA SOLUTIONS,QM13111TR13-10K,Cellular,Non-Tier,"100,001-1,000,000",ACS,001,Advanced Products BU,Current Year,"(0.8, 0.9]",13580,4
+254,100105,MOTOROLA SOLUTIONS,1075842,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.9, 1.0]",47125,5
+255,100105,MOTOROLA SOLUTIONS,1077934,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.8, 0.9]",1550,1
+256,100105,MOTOROLA SOLUTIONS,QPQ1297TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - RF,002,Base Station,Current Year,"(1.2, 1.3]",3767.09,3
+257,100105,MOTOROLA SOLUTIONS,1113626,Cellular,Non-Tier,"100,001-1,000,000",Filter - High Perf,001,Connectivity Components BU,Current Year,"(0.8, 0.9]",6250,1
+258,100105,MOTOROLA SOLUTIONS,QPC6713TR7,Industrial,Non-Tier,"400,001->9,999,999",Attenuator,002,Base Station,Current Year,"(1.0, 1.1]",2189,2
+259,100105,MOTOROLA SOLUTIONS,1071870,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(1.0, 1.1]",112000,21
+260,100105,MOTOROLA SOLUTIONS,QPA2213,Defense and Aerospace,Gold,"250,001->9,999,999",Power Amplifier,002,Defense & Aerospace,Current Year,"(0.9, 1.0]",9764.4,1
+261,100105,MOTOROLA SOLUTIONS,RF1895TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.8, 0.9]",2100,1
+262,100105,MOTOROLA SOLUTIONS,1075842,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.6, 0.7]",7250,1
+263,100105,MOTOROLA SOLUTIONS,QM12648TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Connectivity Components BU,Current Year,"(0.6, 0.7]",14850,2
+264,100105,MOTOROLA SOLUTIONS,QPA2363CTR7,Industrial,Non-Tier,"400,001->9,999,999",Gain Block Amp,001,Base Station,Current Year,"(0.6, 0.7]",72000,25
+265,100105,MOTOROLA SOLUTIONS,RF1896TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.8, 0.9]",6750,3
+266,100105,MOTOROLA SOLUTIONS,QM12113TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.9, 1.0]",2100,1
+267,100105,MOTOROLA SOLUTIONS,RF1895TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.9, 1.0]",2300,1
+268,100105,MOTOROLA SOLUTIONS,1077934,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.9, 1.0]",3100,2
+269,100105,MOTOROLA SOLUTIONS,QM75042TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Missing,001,Advanced Products BU,Current Year,"(0.6, 0.7]",365050,5
+270,100105,MOTOROLA SOLUTIONS,SPF5189Z,Industrial,Non-Tier,"400,001->9,999,999",LNA,002,Base Station,Current Year,"(1.0, 1.1]",9856.35,1
+271,100105,MOTOROLA SOLUTIONS,TQQ0041TTR7,Cellular,Non-Tier,"100,001-1,000,000",Filter - High Perf,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",351.9,1
+272,100105,MOTOROLA SOLUTIONS,RFSW6042TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,001,Base Station,Current Year,"(0.5, 0.6]",506650,68
+273,100105,MOTOROLA SOLUTIONS,RF1660PTR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.8, 0.9]",22950,8
+274,100105,MOTOROLA SOLUTIONS,QPD1000TR7,Defense and Aerospace,Gold,"250,001->9,999,999",Discrete Transistor,001,Defense & Aerospace,Current Year,"(0.7, 0.8]",4658100,54
+275,100105,MOTOROLA SOLUTIONS,1075842,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(0.7, 0.8]",189025,14
+276,100105,MOTOROLA SOLUTIONS,RF1630TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(1.1, 1.2]",27000,5
+277,100105,MOTOROLA SOLUTIONS,QM13111TR13-10K,Cellular,Non-Tier,"100,001-1,000,000",ACS,001,Advanced Products BU,Current Year,"(0.9, 1.0]",31200,13
+278,100105,MOTOROLA SOLUTIONS,1083222,Industrial,Non-Tier,"400,001->9,999,999",Missing,001,Base Station,Current Year,"(1.0, 1.1]",56700,13
+279,100105,MOTOROLA SOLUTIONS,QM12156TR13-10K,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(1.3, 1.4]",41600,13
+280,100105,MOTOROLA SOLUTIONS,CMD316C3,Defense and Aerospace,Gold,"250,001->9,999,999",LNA,002,Defense & Aerospace,Current Year,"(1.0, 1.1]",4427,1
+281,100105,MOTOROLA SOLUTIONS,RFSA2013TR7,Industrial,Non-Tier,"400,001->9,999,999",Attenuator,001,Base Station,Current Year,"(0.5, 0.6]",213650,27
+282,100105,MOTOROLA SOLUTIONS,QM12112TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(0.9, 1.0]",12800,5
+283,100105,MOTOROLA SOLUTIONS,RFSW1012TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.0, 1.1]",132,1
+284,100105,MOTOROLA SOLUTIONS,QPQ6108TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - IF,002,Base Station,Current Year,"(0.9, 1.0]",768,1
+285,100105,MOTOROLA SOLUTIONS,QPC1022TR7,Industrial,Non-Tier,"400,001->9,999,999",Switch,002,Base Station,Current Year,"(1.5, 1.6]",124.56,1
+286,100105,MOTOROLA SOLUTIONS,QM25008TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Filters - RF,001,Advanced Products BU,Current Year,"(1.7, 1.8]",71600,5
+287,100105,MOTOROLA SOLUTIONS,QPQ6108TR7,Industrial,Non-Tier,"400,001->9,999,999",Filters - IF,002,Base Station,Current Year,"(1.2, 1.3]",2697.1,3
+288,100105,MOTOROLA SOLUTIONS,TQQ1007TR7,Automotive,Non-Tier,"15,001-25,000",Duplexer,001,Automotive Connectivity BU,Current Year,"(1.1, 1.2]",7800,2
+289,100105,MOTOROLA SOLUTIONS,QM81050TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Power Management,002,Advanced Products BU,Current Year,"(0.8, 0.9]",13170,2
+290,100105,MOTOROLA SOLUTIONS,QPL9547TR7,Industrial,Non-Tier,"400,001->9,999,999",LNA,001,Base Station,Current Year,"(0.9, 1.0]",170375,9
+291,100105,MOTOROLA SOLUTIONS,RF1630TR13,Cellular,Non-Tier,"100,001-1,000,000",Switch,001,Advanced Products BU,Current Year,"(1.0, 1.1]",6600,3
+292,100105,MOTOROLA SOLUTIONS,QPA2363CTR7,Industrial,Non-Tier,"400,001->9,999,999",Gain Block Amp,001,Base Station,Current Year,"(0.7, 0.8]",11700,4
+293,100105,MOTOROLA SOLUTIONS,QM25008TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",Filters - RF,001,Advanced Products BU,Current Year,"(1.6, 1.7]",9850,1
+294,100120,Kyocera,QM13124CTR13-10K,Cellular,Non-Tier,"100,001-1,000,000",ACS,002,Advanced Products BU,Current Year,"(0.6, 0.7]",32993,18
+295,100120,Kyocera,QPC6324TR13,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(0.9, 1.0]",2050,1
+296,100120,Kyocera,QPL9057TR7,Industrial,Non-Tier,"10,001-75,000",LNA,003,Base Station,Current Year,"(0.9, 1.0]",3800,1
+297,100120,Kyocera,QM56022TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",MBPA,002,Advanced Products BU,Current Year,"(0.7, 0.8]",220392.5,54
+298,100120,Kyocera,QPC6713TR7,Industrial,Non-Tier,"10,001-75,000",Attenuator,002,Base Station,Current Year,"(1.0, 1.1]",4200,1
+299,100120,Kyocera,QM13124CTR13-10K,Cellular,Non-Tier,"100,001-1,000,000",ACS,002,Advanced Products BU,Current Year,"(0.7, 0.8]",53145,27
+300,100120,Kyocera,QM56022TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",MBPA,002,Advanced Products BU,Current Year,"(0.6, 0.7]",173577.5,47
+301,100120,Kyocera,QM45392TR13,Cellular,Non-Tier,"100,001-1,000,000",Wi-Fi,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",13500,3
+302,100120,Kyocera,QM56022TR13-5K,Cellular,Non-Tier,"100,001-1,000,000",MBPA,002,Advanced Products BU,Current Year,"(0.8, 0.9]",13566,3
+303,100120,Kyocera,QPA9121TR7,Industrial,Non-Tier,"10,001-75,000",Medium Power Amp,002,Base Station,Current Year,"(0.9, 1.0]",5475,1
+304,100150,Badger Meter,RFFM6904TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",91875,10
+305,100150,Badger Meter,RFFM6904TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",354375,31
+306,100150,Badger Meter,RFFM6904TR13,Consumer Electronics,Non-Tier,"250,001-2,500,000",FEM,003,Connectivity Components BU,Current Year,"(0.5, 0.6]",472500,29
+307,100153,Ademco Inc. - US,RFFM6205TR7,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,001,Connectivity Components BU,Current Year,"(1.1, 1.2]",7950,1
+308,100153,Ademco Inc. - US,RFFM6205TR7,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,001,Connectivity Components BU,Current Year,"(1.4, 1.5]",58975,7
+309,100153,Ademco Inc. - US,RFFM6205TR7,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,001,Connectivity Components BU,Current Year,"(1.0, 1.1]",34450,2
+310,100194,Airspan,1081731,Industrial,Non-Tier,"10,001-75,000",Missing,003,Base Station,Current Year,"(0.8, 0.9]",76950,1
+311,100194,Airspan,RFSW1012TR7,Industrial,Non-Tier,"10,001-75,000",Switch,003,Base Station,Current Year,"(0.9, 1.0]",2400,1
+312,100194,Airspan,QPL9095TR7,Industrial,Non-Tier,"10,001-75,000",LNA,003,Base Station,Current Year,"(0.9, 1.0]",11752,3
+313,100194,Airspan,RFSW1012TR7,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(1.1, 1.2]",4018,4
+314,100194,Airspan,QPB9348TR13,Industrial,Non-Tier,"10,001-75,000",LNA,003,Base Station,Current Year,"(0.6, 0.7]",32590,2
+315,100194,Airspan,1084455,Industrial,Non-Tier,"10,001-75,000",Missing,003,Base Station,Current Year,"(0.4, 0.5]",36375,11
+316,100194,Airspan,RFSW1012TR7,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(0.9, 1.0]",2400,1
+317,100194,Airspan,RFPA5562TR13,Consumer Electronics,Non-Tier,"<=10,000",Power Amplifier,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",23625,1
+318,100194,Airspan,QPL9095TR7,Industrial,Non-Tier,"10,001-75,000",LNA,003,Base Station,Current Year,"(1.1, 1.2]",9657,2
+319,100194,Airspan,1126164,Industrial,Non-Tier,"10,001-75,000",Missing,003,Base Station,Current Year,"(1.0, 1.1]",7420,2
+320,100194,Airspan,RFSW1012TR7,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(1.4, 1.5]",420,1
+321,100194,Airspan,RFSW1012TR7,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(1.0, 1.1]",4103,4
+322,100194,Airspan,RFSW6024TR13,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(1.1, 1.2]",699.05,1
+323,100194,Airspan,RF3518TR7,Cellular,Non-Tier,"<=30,000",Discrete PAM,002,Advanced Products BU,Current Year,"(2.0, inf]",1925,3
+324,100194,Airspan,1084455,Industrial,Non-Tier,"10,001-75,000",Missing,003,Base Station,Current Year,"(1.0, 1.1]",2910,1
+325,100262,Z-Com,QPF4228TR13-5K,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(0.4, 0.5]",252,2
+326,100262,Z-Com,QPF4216BTR13,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(0.5, 0.6]",1850,1
+327,100262,Z-Com,QPF4568TR13,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",897,2
+328,100262,Z-Com,QPF4568TR13,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",18000,3
+329,100262,Z-Com,QPF4730TR13,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(0.5, 0.6]",6000,1
+330,100262,Z-Com,QPF4588TR13-5K,Consumer Electronics,Non-Tier,"10,001-25,000",FEM,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",9400,2
+331,100293,Anritsu Corporation,1009895,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.6, 0.7]",384.07,1
+332,100293,Anritsu Corporation,1062622,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.7, 0.8]",6904.75,2
+333,100293,Anritsu Corporation,SGL0622Z,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(1.2, 1.3]",4228.2,22
+334,100293,Anritsu Corporation,1059082,Broadband,Non-Tier,"<=15,000",Missing,002,Broadband,Current Year,"(1.2, 1.3]",665,1
+335,100293,Anritsu Corporation,QPA9126TR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",4975,1
+336,100293,Anritsu Corporation,NBB-500-T1,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.9, 1.0]",10940,2
+337,100293,Anritsu Corporation,RFSA2113TR13,Industrial,Non-Tier,"75,001-200,000",Attenuator,002,Base Station,Current Year,"(1.1, 1.2]",82500,5
+338,100293,Anritsu Corporation,CMD245C4,Defense and Aerospace,Non-Tier,"60,001-100,000",Medium Power Amp,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",25912.5,5
+339,100293,Anritsu Corporation,TGL2217-SMTR7,Defense and Aerospace,Non-Tier,"60,001-100,000",Limiter,002,Defense & Aerospace,Current Year,"(1.0, 1.1]",20290,2
+340,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.2, 1.3]",4480,2
+341,100293,Anritsu Corporation,1081714,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(1.1, 1.2]",293.7,1
+342,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.8, 0.9]",1330.85,6
+343,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",7160,4
+344,100293,Anritsu Corporation,1009893,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.6, 0.7]",1448.72,4
+345,100293,Anritsu Corporation,QPA4463ATR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",307.7,2
+346,100293,Anritsu Corporation,SGL0622Z,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(1.3, 1.4]",3547.8,19
+347,100293,Anritsu Corporation,TGL2217-SMTR7,Defense and Aerospace,Non-Tier,"60,001-100,000",Limiter,002,Defense & Aerospace,Current Year,"(0.9, 1.0]",9700,1
+348,100293,Anritsu Corporation,SBB4089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.0, 1.1]",14240,8
+349,100293,Anritsu Corporation,RFSA2113TR13,Industrial,Non-Tier,"75,001-200,000",Attenuator,002,Base Station,Current Year,"(1.0, 1.1]",30000,2
+350,100293,Anritsu Corporation,NBB-400-T1,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.6, 0.7]",7763.4,17
+351,100293,Anritsu Corporation,QPA2463CTR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.3, 1.4]",3262.5,15
+352,100293,Anritsu Corporation,QPA2463CTR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",435,2
+353,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.6, 0.7]",258,1
+354,100293,Anritsu Corporation,NBB-310-T1,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.5, 0.6]",625,1
+355,100293,Anritsu Corporation,SGL0622Z,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(1.1, 1.2]",48.6,1
+356,100293,Anritsu Corporation,QPA4563ATR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",870,1
+357,100293,Anritsu Corporation,RFSW1012TR7,Industrial,Non-Tier,"75,001-200,000",Switch,002,Base Station,Current Year,"(0.8, 0.9]",2550,2
+358,100293,Anritsu Corporation,1059082,Broadband,Non-Tier,"<=15,000",Missing,002,Broadband,Current Year,"(1.1, 1.2]",625,1
+359,100293,Anritsu Corporation,SBB4089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",34080,24
+360,100293,Anritsu Corporation,QPA4263ATR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",412.93,4
+361,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.1, 1.2]",5370,3
+362,100293,Anritsu Corporation,RFSA2113TR13,Industrial,Non-Tier,"75,001-200,000",Attenuator,002,Base Station,Current Year,"(1.2, 1.3]",6090,7
+363,100293,Anritsu Corporation,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.5, 0.6]",369.8,1
+364,100293,Anritsu Corporation,QPA2463CTR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.4, 1.5]",1179.72,5
+365,100293,Anritsu Corporation,CMD245C4,Defense and Aerospace,Non-Tier,"60,001-100,000",Medium Power Amp,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",4146,1
+366,100293,Anritsu Corporation,QPA4263ATR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.7, 0.8]",119,1
+367,100293,Anritsu Corporation,1081742,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(0.6, 0.7]",222.5,1
+368,100293,Anritsu Corporation,1062622,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",15580.5,5
+369,100293,Anritsu Corporation,1072535,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.7, 0.8]",25992.45,3
+370,100293,Anritsu Corporation,1100936,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",19500,3
+371,100293,Anritsu Corporation,NBB-400-T1,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.3, 0.4]",908,2
+372,100293,Anritsu Corporation,QPL9057TR7,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(0.7, 0.8]",519.8,2
+373,100293,Anritsu Corporation,QPA2463CTR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(1.1, 1.2]",2128.89,8
+374,100293,Anritsu Corporation,RF2317TR13,Broadband,Non-Tier,"<=15,000",Gain Block Amp,002,Broadband,Current Year,"(0.3, 0.4]",1087.5,1
+375,100293,Anritsu Corporation,NBB-400-T1,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.5, 0.6]",7796.63,15
+376,100293,Anritsu Corporation,RFSW1012TR7,Industrial,Non-Tier,"75,001-200,000",Switch,002,Base Station,Current Year,"(1.1, 1.2]",1675,1
+377,100293,Anritsu Corporation,1081714,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(0.8, 0.9]",881.1,3
+378,100293,Anritsu Corporation,QPA2463CTR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(1.0, 1.1]",4950,3
+379,100293,Anritsu Corporation,1009895,Defense and Aerospace,Non-Tier,"60,001-100,000",Missing,003,Defense & Aerospace,Current Year,"(0.4, 0.5]",320.39,1
+380,100293,Anritsu Corporation,SBB4089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.8, 0.9]",34080,24
+381,100319,Aselsan,1081705,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",7665,1
+382,100319,Aselsan,1066832,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(1.0, 1.1]",1104,1
+383,100319,Aselsan,1119464,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",76288.5,2
+384,100319,Aselsan,1123632,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,002,Defense & Aerospace,Current Year,"(0.8, 0.9]",5656.25,1
+385,100319,Aselsan,QPA9120TR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.9, 1.0]",4179,1
+386,100319,Aselsan,RFSA2033TR7,Industrial,Non-Tier,"75,001-200,000",Attenuator,002,Base Station,Current Year,"(0.6, 0.7]",285.6,1
+387,100319,Aselsan,CMD244,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Medium Power Amp,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",16500,1
+388,100319,Aselsan,1009466,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",20212,2
+389,100319,Aselsan,TGA2597-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,002,Defense & Aerospace,Current Year,"(0.9, 1.0]",4420,1
+390,100319,Aselsan,SBB2089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",2310,1
+391,100319,Aselsan,1126168,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.8, 0.9]",31110,1
+392,100319,Aselsan,1066834,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(1.1, 1.2]",947.94,1
+393,100319,Aselsan,TGA2597-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,002,Defense & Aerospace,Current Year,"(0.8, 0.9]",9240.75,2
+394,100319,Aselsan,1127952,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Limiter,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",14964,6
+395,100319,Aselsan,SPF5043Z,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(0.8, 0.9]",181,1
+396,100319,Aselsan,RFSA3715TR13,Automotive,Non-Tier,"15,001-25,000",Attenuator,002,Automotive Connectivity BU,Current Year,"(0.8, 0.9]",69120,3
+397,100319,Aselsan,QPC3025TR13,Industrial,Non-Tier,"75,001-200,000",Switch,003,Base Station,Current Year,"(0.6, 0.7]",8580,1
+398,100319,Aselsan,SBB2089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.8, 0.9]",2079,2
+399,100319,Aselsan,1066834,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(1.0, 1.1]",1104,1
+400,100319,Aselsan,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.8, 0.9]",4620,1
+401,100319,Aselsan,1076862,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.3, 0.4]",320,2
+402,100319,Aselsan,SBB5089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,003,Base Station,Current Year,"(0.8, 0.9]",13552,3
+403,100319,Aselsan,QPA2609TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",490922.8,5
+404,100319,Aselsan,CMD196C3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Switch,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",202841.7,4
+405,100319,Aselsan,1126623,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",76288.5,2
+406,100319,Aselsan,1073439,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.5, 0.6]",693,1
+407,100319,Aselsan,SBB3089Z,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.7, 0.8]",2820.8,4
+408,100319,Aselsan,1072535,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",8438,2
+409,100319,Aselsan,1126164,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",14600,1
+410,100319,Aselsan,TGA2227-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,002,Defense & Aerospace,Current Year,"(1.0, 1.1]",46900,1
+411,100319,Aselsan,TGL2927-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Limiter,003,Defense & Aerospace,Current Year,"(0.7, 0.8]",144045,3
+412,100319,Aselsan,RFSW8000TR7,Consumer Electronics,Non-Tier,"<=10,000",Switch,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",770.6,2
+413,100319,Aselsan,1076862,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",23155,7
+414,100319,Aselsan,QPL9058TR7,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(0.9, 1.0]",312,1
+415,100319,Aselsan,1110978,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.8, 0.9]",2960,1
+416,100319,Aselsan,RFSW6042TR7,Industrial,Non-Tier,"75,001-200,000",Switch,003,Base Station,Current Year,"(0.9, 1.0]",2080,1
+417,100319,Aselsan,CMD177C3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Mixer,003,Defense & Aerospace,Current Year,"(1.1, 1.2]",34143.2,2
+418,100319,Aselsan,1125613,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",5355,2
+419,100319,Aselsan,1081718,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(0.6, 0.7]",136,1
+420,100319,Aselsan,1076862,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(1.0, 1.1]",18380,5
+421,100319,Aselsan,1066832,Industrial,Non-Tier,"75,001-200,000",Missing,002,Base Station,Current Year,"(1.1, 1.2]",947.94,1
+422,100319,Aselsan,1072535,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.6, 0.7]",5995.9,2
+423,100319,Aselsan,TGA2227-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",34974,1
+424,100319,Aselsan,1125613,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(1.0, 1.1]",10847.5,3
+425,100319,Aselsan,TGL2927-SMTR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Limiter,002,Defense & Aerospace,Current Year,"(0.7, 0.8]",6300,1
+426,100319,Aselsan,1126168,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",10032,2
+427,100319,Aselsan,QPL9547TR7,Industrial,Non-Tier,"75,001-200,000",LNA,002,Base Station,Current Year,"(0.9, 1.0]",247.8,1
+428,100319,Aselsan,QPA9120TR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",4179,1
+429,100319,Aselsan,QPA4363ATR7,Industrial,Non-Tier,"75,001-200,000",Gain Block Amp,002,Base Station,Current Year,"(0.9, 1.0]",555,1
+430,100319,Aselsan,CMD196C3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Switch,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",18577.87,1
+431,100319,Aselsan,RFSW8000TR7,Consumer Electronics,Non-Tier,"<=10,000",Switch,002,Connectivity Components BU,Current Year,"(1.5, 1.6]",183.6,1
+432,100319,Aselsan,1077952,Industrial,Non-Tier,"75,001-200,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",44352,2
+433,100344,AVM GmbH,QPF4588TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",791875,10
+434,100344,AVM GmbH,RFFM8228PTR13,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,002,Connectivity Components BU,Current Year,"(0.8, 0.9]",13380,3
+435,100344,AVM GmbH,RFFM4203TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.4, 0.5]",22237.5,6
+436,100344,AVM GmbH,QPF8538TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.8, 0.9]",764990,25
+437,100344,AVM GmbH,QPF4530TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",27500,1
+438,100344,AVM GmbH,RFSW1012TR7,Industrial,Non-Tier,"75,001-200,000",Switch,003,Base Station,Current Year,"(0.4, 0.5]",32400,4
+439,100344,AVM GmbH,RFSW1012TR7,Industrial,Non-Tier,"75,001-200,000",Switch,003,Base Station,Current Year,"(0.5, 0.6]",247800,30
+440,100344,AVM GmbH,QPQ1903TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",110400,9
+441,100344,AVM GmbH,QPF4588TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.8, 0.9]",615400,9
+442,100344,AVM GmbH,QPF4528TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.9, 1.0]",45903,1
+443,100344,AVM GmbH,QPF8538TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",903460,46
+444,100344,AVM GmbH,QPQ1904TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",95680,10
+445,100344,AVM GmbH,QPF4530TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",2733445,104
+446,100344,AVM GmbH,RFFM8228PTR13,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",73060,13
+447,100344,AVM GmbH,1110478,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",19650,3
+448,100344,AVM GmbH,QPF4228TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,002,Connectivity Components BU,Current Year,"(0.6, 0.7]",792,1
+449,100344,AVM GmbH,QPF4530TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",11000,1
+450,100344,AVM GmbH,QPF4538TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",798600,23
+451,100344,AVM GmbH,QPQ1904TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",92000,9
+452,100344,AVM GmbH,QPF4538TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",1007260,64
+453,100344,AVM GmbH,QPF4228TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",41976,7
+454,100344,AVM GmbH,RFFM4203TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",50375,9
+455,100344,AVM GmbH,QPQ1903TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",92000,9
+456,100344,AVM GmbH,RFFM4203TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.5, 0.6]",19142.5,3
+457,100344,AVM GmbH,QPF4228TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",554400,30
+458,100344,AVM GmbH,QPF4528TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.7, 0.8]",2576190,44
+459,100344,AVM GmbH,QPF8538TR7,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,002,Connectivity Components BU,Current Year,"(0.7, 0.8]",10215,1
+460,100344,AVM GmbH,QPF4538TR13,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.5, 0.6]",4840,1
+461,100344,AVM GmbH,QPF4588TR13-5K,Consumer Electronics,Gold,"2,500,001->9,999,99",FEM,003,Connectivity Components BU,Current Year,"(0.9, 1.0]",1076950,19
+462,100344,AVM GmbH,1110478,Consumer Electronics,Gold,"2,500,001->9,999,99",Filters - RF,003,Connectivity Components BU,Current Year,"(0.6, 0.7]",90500,14
+463,100354,Ball Aerospace,QPA2626TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,002,Defense & Aerospace,Current Year,"(1.3, 1.4]",8393.6,2
+464,100354,Ball Aerospace,QPC6034TR13,Industrial,Non-Tier,"<=10,000",Switch,002,Base Station,Current Year,"(1.3, 1.4]",6700,1
+465,100354,Ball Aerospace,CMD263P3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",35633,1
+466,100354,Ball Aerospace,RFSW6024TR13,Industrial,Non-Tier,"<=10,000",Switch,002,Base Station,Current Year,"(2.0, inf]",297.45,2
+467,100354,Ball Aerospace,1127952,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Limiter,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",12606.4,2
+468,100354,Ball Aerospace,QPA1010TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",89600,2
+469,100354,Ball Aerospace,1125600,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",34515,2
+470,100354,Ball Aerospace,QPA2626TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.6, 0.7]",37500,2
+471,100354,Ball Aerospace,1095696,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",117040,2
+472,100354,Ball Aerospace,CMD328,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Other,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",13692.8,1
+473,100354,Ball Aerospace,QPA2598TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,003,Defense & Aerospace,Current Year,"(1.1, 1.2]",25284,1
+474,100354,Ball Aerospace,SPF5043Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(0.9, 1.0]",1350,1
+475,100354,Ball Aerospace,QPA2626TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,002,Defense & Aerospace,Current Year,"(1.0, 1.1]",53948.23,3
+476,100354,Ball Aerospace,QPA2598TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Power Amplifier,002,Defense & Aerospace,Current Year,"(1.1, 1.2]",25284,1
+477,100354,Ball Aerospace,SPF5043Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(1.0, 1.1]",1234.944,1
+478,100354,Ball Aerospace,CMD320C3,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",33917.12,1
+479,100354,Ball Aerospace,QPA2626TR7,Defense and Aerospace,Non-Tier,"250,001->9,999,999",LNA,003,Defense & Aerospace,Current Year,"(0.5, 0.6]",37500,3
+480,100408,Boeing,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(0.9, 1.0]",8144.84,1
+481,100408,Boeing,SPF5122Z,Industrial,Non-Tier,"<=10,000",LNA,002,Base Station,Current Year,"(0.8, 0.9]",2235.16,1
+482,100410,BOSE Corporation,QPQ1907TR13-10K,Consumer Electronics,Non-Tier,"250,001-2,500,000",Filters - RF,002,Connectivity Components BU,Current Year,"(1.0, 1.1]",493750,18
+483,100410,BOSE Corporation,QPQ1907TR13-10K,Consumer Electronics,Non-Tier,"250,001-2,500,000",Filters - RF,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",1196850,54
+484,100419,Broadcom Corporation,QPL1811SR,Broadband,Non-Tier,"<=15,000",Power Amplifier,002,Broadband,Current Year,"(0.9, 1.0]",2652,1
+485,100419,Broadcom Corporation,QPA3315,Broadband,Non-Tier,"<=15,000",Power Amplifier,002,Broadband,Current Year,"(0.5, 0.6]",8696,2
+486,100419,Broadcom Corporation,QPC7335SR,Broadband,Non-Tier,"<=15,000",Attenuator,002,Broadband,Current Year,"(0.9, 1.0]",719.6,1
+487,100419,Broadcom Corporation,RFCA8828TR13,Broadband,Non-Tier,"<=15,000",Power Amplifier,002,Broadband,Current Year,"(1.1, 1.2]",1267,2
+488,100419,Broadcom Corporation,QPF4506BSR,Consumer Electronics,Non-Tier,"<=10,000",FEM,002,Connectivity Components BU,Current Year,"(0.9, 1.0]",376,2
+489,100419,Broadcom Corporation,QPL7433TR7,Broadband,Non-Tier,"<=15,000",Gain Block Amp,002,Broadband,Current Year,"(0.3, 0.4]",275.5,1
+490,100419,Broadcom Corporation,QPL1811TR13,Broadband,Non-Tier,"<=15,000",Power Amplifier,002,Broadband,Current Year,"(0.9, 1.0]",4324.4,2
+491,100419,Broadcom Corporation,QPC7337SR,Broadband,Non-Tier,"<=15,000",Attenuator,002,Broadband,Current Year,"(0.3, 0.4]",325,1
+492,100431,Cal-Comp Elec,QPA4563ATR7,Industrial,Non-Tier,"<=10,000",Gain Block Amp,002,Base Station,Current Year,"(1.0, 1.1]",1958,1
+493,100431,Cal-Comp Elec,RFFM4503TR7,Consumer Electronics,Non-Tier,"25,001-250,000",FEM,002,Connectivity Components BU,Current Year,"(0.6, 0.7]",69575,9
+494,100472,FLEXTRONICS,CMD263P3,Defense and Aerospace,Non-Tier,"<=20,000",LNA,001,Defense & Aerospace,Current Year,"(0.6, 0.7]",126000,2
+495,100533,Comtech,SBB4089Z,Industrial,Non-Tier,"10,001-75,000",Gain Block Amp,003,Base Station,Current Year,"(0.8, 0.9]",12540,4
+496,100533,Comtech,1078982,Industrial,Non-Tier,"10,001-75,000",Missing,003,Base Station,Current Year,"(0.9, 1.0]",2987,1
+497,100533,Comtech,1127257,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Discrete Transistor,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",10656,1
+498,100533,Comtech,SBB1089Z,Industrial,Non-Tier,"10,001-75,000",Gain Block Amp,002,Base Station,Current Year,"(0.7, 0.8]",318,1
+499,100533,Comtech,QPC6014TR7,Industrial,Non-Tier,"10,001-75,000",Switch,002,Base Station,Current Year,"(1.0, 1.1]",951.18,2
+500,100533,Comtech,1096004,Defense and Aerospace,Non-Tier,"250,001->9,999,999",Missing,003,Defense & Aerospace,Current Year,"(0.9, 1.0]",24800,1

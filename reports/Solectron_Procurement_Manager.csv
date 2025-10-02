@@ -1,0 +1,101 @@
+SKU,Description,Preferred Supplier,Contract Price (USD),Minimum Order Quantity,Available Quantity,Supplier Lead Time (Days),Contract Valid Until
+SOL-PART-1000,Power Distribution Board,Digi-Key,96.17,200,1015,25,2025-08-21
+SOL-PART-1001,Thermal Interface Pad,Digi-Key,29.4,50,293,24,2025-12-04
+SOL-PART-1002,Board-to-Board Connector,Macnica,42.65,200,2370,18,2025-07-24
+SOL-PART-1003,Cable Kit,Avnet,119.65,500,2466,27,2025-06-25
+SOL-PART-1004,EMI Gasket,Avnet,11.32,50,1487,28,2025-11-21
+SOL-PART-1005,Cable Kit,Mouser,19.23,100,1243,10,2025-07-22
+SOL-PART-1006,High-Speed Backplane,Arrow Electronics,48.43,100,2154,21,2025-07-04
+SOL-PART-1007,EMI Gasket,Future Electronics,108.0,50,2366,18,2025-08-27
+SOL-PART-1008,High-Speed Backplane,Avnet,18.66,50,2358,28,2025-12-04
+SOL-PART-1009,Power Distribution Board,Arrow Electronics,8.19,500,2364,8,2025-07-24
+SOL-PART-1010,Heat Sink Module,Arrow Electronics,106.64,100,2830,30,2025-06-16
+SOL-PART-1011,Power Distribution Board,Mouser,85.55,100,1302,27,2025-08-15
+SOL-PART-1012,Heat Sink Module,Macnica,13.33,100,188,23,2025-07-27
+SOL-PART-1013,Thermal Interface Pad,TTI Inc.,8.32,50,1539,14,2025-12-02
+SOL-PART-1014,Cable Kit,Macnica,107.34,50,1747,13,2025-10-28
+SOL-PART-1015,Heat Sink Module,TTI Inc.,68.18,100,1331,7,2025-12-02
+SOL-PART-1016,Thermal Interface Pad,Future Electronics,91.79,100,2835,28,2025-10-03
+SOL-PART-1017,Thermal Interface Pad,Avnet,112.53,100,2897,24,2025-06-16
+SOL-PART-1018,DC Converter,Digi-Key,35.32,200,2724,14,2025-06-24
+SOL-PART-1019,Integrated Control Chip,Future Electronics,83.32,100,171,7,2025-12-07
+SOL-PART-1020,Cable Kit,Digi-Key,94.45,100,1791,11,2025-06-12
+SOL-PART-1021,High-Speed Backplane,WPG Holdings,39.39,200,1879,19,2025-07-09
+SOL-PART-1022,Thermal Interface Pad,Digi-Key,118.88,200,2373,30,2025-10-07
+SOL-PART-1023,Optical Transceiver,Mouser,88.23,50,1200,12,2025-11-20
+SOL-PART-1024,EMI Gasket,Future Electronics,5.54,200,1413,29,2025-09-23
+SOL-PART-1025,Integrated Control Chip,Future Electronics,102.83,50,2487,7,2025-09-20
+SOL-PART-1026,Integrated Control Chip,Avnet,90.65,50,2086,27,2025-08-24
+SOL-PART-1027,Board-to-Board Connector,WPG Holdings,8.78,50,882,16,2025-07-01
+SOL-PART-1028,Integrated Control Chip,TTI Inc.,53.56,200,191,25,2025-11-16
+SOL-PART-1029,Board-to-Board Connector,WPG Holdings,96.87,200,2936,28,2025-09-13
+SOL-PART-1030,Heat Sink Module,WPG Holdings,66.82,500,886,6,2025-09-24
+SOL-PART-1031,Heat Sink Module,WPG Holdings,58.96,200,703,15,2025-11-09
+SOL-PART-1032,Thermal Interface Pad,Future Electronics,106.45,100,2149,15,2025-07-23
+SOL-PART-1033,Optical Transceiver,Arrow Electronics,95.66,500,449,17,2025-07-09
+SOL-PART-1034,Heat Sink Module,Avnet,13.25,200,1110,23,2025-06-28
+SOL-PART-1035,DC Converter,Mouser,116.49,500,2740,28,2025-06-26
+SOL-PART-1036,Thermal Interface Pad,TTI Inc.,75.2,50,984,11,2025-12-21
+SOL-PART-1037,Optical Transceiver,TTI Inc.,63.12,50,306,14,2025-12-06
+SOL-PART-1038,Power Distribution Board,Macnica,112.45,200,1764,8,2025-09-14
+SOL-PART-1039,High-Speed Backplane,Arrow Electronics,74.96,500,702,24,2025-11-14
+SOL-PART-1040,Cable Kit,Arrow Electronics,110.03,500,982,13,2025-12-10
+SOL-PART-1041,Optical Transceiver,Future Electronics,98.43,100,429,29,2025-10-22
+SOL-PART-1042,Thermal Interface Pad,TTI Inc.,20.59,100,2942,17,2025-12-17
+SOL-PART-1043,Cable Kit,Avnet,62.36,100,1532,24,2025-07-22
+SOL-PART-1044,Thermal Interface Pad,Avnet,23.69,500,2032,24,2025-07-15
+SOL-PART-1045,Thermal Interface Pad,Macnica,3.69,100,275,22,2025-06-28
+SOL-PART-1046,Heat Sink Module,Macnica,2.44,100,454,19,2025-12-06
+SOL-PART-1047,Cable Kit,WPG Holdings,68.69,200,2187,23,2025-07-06
+SOL-PART-1048,DC Converter,Arrow Electronics,68.54,500,1288,15,2025-12-06
+SOL-PART-1049,High-Speed Backplane,Arrow Electronics,109.41,200,1746,29,2025-09-25
+SOL-PART-1050,Cable Kit,WPG Holdings,92.1,50,933,20,2025-12-18
+SOL-PART-1051,Integrated Control Chip,Digi-Key,50.86,50,868,21,2025-09-26
+SOL-PART-1052,Cable Kit,Macnica,98.71,100,2441,21,2025-09-17
+SOL-PART-1053,EMI Gasket,Avnet,51.96,200,1520,28,2025-11-01
+SOL-PART-1054,EMI Gasket,Future Electronics,29.65,500,1984,14,2025-09-07
+SOL-PART-1055,Board-to-Board Connector,Future Electronics,57.25,50,2476,22,2025-08-06
+SOL-PART-1056,Power Distribution Board,Avnet,94.21,50,1625,7,2025-10-19
+SOL-PART-1057,Power Distribution Board,Future Electronics,14.86,50,118,19,2025-07-01
+SOL-PART-1058,Board-to-Board Connector,Future Electronics,80.58,500,755,25,2025-07-09
+SOL-PART-1059,Board-to-Board Connector,WPG Holdings,99.9,200,1949,29,2025-06-06
+SOL-PART-1060,Thermal Interface Pad,Digi-Key,17.22,50,676,22,2025-11-19
+SOL-PART-1061,Board-to-Board Connector,Avnet,88.85,50,803,28,2025-08-19
+SOL-PART-1062,Thermal Interface Pad,Arrow Electronics,25.1,100,592,9,2025-12-10
+SOL-PART-1063,Thermal Interface Pad,WPG Holdings,105.12,50,1660,22,2025-09-16
+SOL-PART-1064,Power Distribution Board,Macnica,64.62,50,2006,7,2025-09-20
+SOL-PART-1065,Power Distribution Board,Future Electronics,32.11,100,2260,28,2025-06-05
+SOL-PART-1066,DC Converter,Arrow Electronics,102.19,50,203,29,2025-10-15
+SOL-PART-1067,Thermal Interface Pad,Digi-Key,50.66,50,308,28,2025-11-08
+SOL-PART-1068,Cable Kit,Digi-Key,62.67,50,1974,10,2025-10-24
+SOL-PART-1069,Cable Kit,Arrow Electronics,17.91,200,1043,17,2025-10-23
+SOL-PART-1070,Heat Sink Module,WPG Holdings,26.53,200,2443,18,2025-08-12
+SOL-PART-1071,Integrated Control Chip,Macnica,53.08,200,2326,24,2025-11-08
+SOL-PART-1072,Integrated Control Chip,Mouser,82.15,50,2187,20,2025-09-21
+SOL-PART-1073,Heat Sink Module,Digi-Key,31.16,100,611,11,2025-12-24
+SOL-PART-1074,Heat Sink Module,Avnet,42.5,50,2666,24,2025-12-05
+SOL-PART-1075,Thermal Interface Pad,Macnica,16.64,200,1789,16,2025-06-15
+SOL-PART-1076,DC Converter,Mouser,38.27,200,319,5,2025-11-15
+SOL-PART-1077,DC Converter,Avnet,42.23,500,2815,10,2025-07-23
+SOL-PART-1078,EMI Gasket,Arrow Electronics,56.42,100,404,6,2025-08-12
+SOL-PART-1079,EMI Gasket,Arrow Electronics,78.54,200,2373,28,2025-09-20
+SOL-PART-1080,Integrated Control Chip,Mouser,91.05,50,525,18,2025-08-13
+SOL-PART-1081,Heat Sink Module,Mouser,39.87,500,2133,22,2025-11-17
+SOL-PART-1082,Power Distribution Board,WPG Holdings,71.5,50,713,7,2025-10-27
+SOL-PART-1083,Cable Kit,Future Electronics,13.81,100,964,26,2025-11-16
+SOL-PART-1084,Optical Transceiver,Arrow Electronics,113.11,500,184,26,2025-12-15
+SOL-PART-1085,Optical Transceiver,TTI Inc.,38.29,50,1043,26,2025-09-05
+SOL-PART-1086,Heat Sink Module,WPG Holdings,3.87,100,931,7,2025-08-20
+SOL-PART-1087,Thermal Interface Pad,WPG Holdings,7.69,100,2739,19,2025-12-25
+SOL-PART-1088,Power Distribution Board,Arrow Electronics,40.23,200,790,20,2025-11-11
+SOL-PART-1089,Board-to-Board Connector,TTI Inc.,35.82,200,842,24,2025-12-24
+SOL-PART-1090,Heat Sink Module,Macnica,18.66,200,537,13,2025-08-03
+SOL-PART-1091,DC Converter,Digi-Key,21.3,100,1618,7,2025-10-09
+SOL-PART-1092,Heat Sink Module,WPG Holdings,23.72,500,842,25,2025-06-17
+SOL-PART-1093,DC Converter,Avnet,96.23,200,1381,12,2025-06-04
+SOL-PART-1094,Power Distribution Board,Mouser,102.22,50,1938,15,2025-11-23
+SOL-PART-1095,Board-to-Board Connector,Mouser,99.61,500,1930,16,2025-10-11
+SOL-PART-1096,Thermal Interface Pad,Macnica,6.75,200,2414,6,2025-09-19
+SOL-PART-1097,Integrated Control Chip,Arrow Electronics,81.86,500,1858,18,2025-08-07
+SOL-PART-1098,DC Converter,Digi-Key,80.27,500,1614,13,2025-10-21
+SOL-PART-1099,Thermal Interface Pad,Digi-Key,53.56,100,2162,7,2025-11-24

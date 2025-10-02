@@ -1,0 +1,101 @@
+Compliance Type,Supplier,Status,Last Audit Date,Next Audit Date,Escalation Level,Action Required
+Non-Conformance,Celestica,Under Review,2024-11-08,2025-07-27,Low,Yes
+Process Monitoring,Jabil,Non-Compliant,2025-04-06,2025-08-24,High,Yes
+Compliance Scorecard,Foxconn,Compliant,2025-02-22,2025-10-05,Medium,No
+Compliance Scorecard,Sanmina,Compliant,2024-07-10,2025-07-13,None,No
+Supplier Certification,Celestica,Under Review,2024-11-14,2025-07-19,Medium,Yes
+Compliance Scorecard,Lite-On,Under Review,2024-12-21,2025-07-22,None,Yes
+Recall Readiness,Wistron,Under Review,2024-05-30,2025-06-10,Medium,Yes
+Process Monitoring,Sanmina,Non-Compliant,2024-12-17,2025-10-18,High,Yes
+Audit Trail,Celestica,Under Review,2024-06-30,2025-08-22,Medium,Yes
+Calibration,Benchmark,Compliant,2024-07-05,2025-10-17,Medium,No
+Data Integrity,Wistron,Compliant,2024-06-12,2025-10-04,Low,No
+Supplier Certification,Jabil,Expired,2024-09-30,2025-08-01,Medium,Yes
+Audit Trail,Wistron,Expired,2024-08-24,2025-07-05,Low,Yes
+Data Integrity,Delta Electronics,Compliant,2024-10-01,2025-09-11,High,No
+Calibration,Lite-On,Non-Compliant,2024-11-25,2025-07-29,High,Yes
+Non-Conformance,Flex,Under Review,2024-09-09,2025-09-23,High,Yes
+Audit Trail,Sanmina,Non-Compliant,2025-02-25,2025-11-03,None,Yes
+FAI,Pegatron,Under Review,2024-07-02,2025-07-04,Low,Yes
+Audit Trail,Foxconn,Non-Compliant,2024-10-23,2025-10-08,Medium,Yes
+FAI,Celestica,Expired,2024-06-21,2025-07-02,Low,Yes
+Data Integrity,Flex,Non-Compliant,2024-07-09,2025-08-22,Medium,Yes
+Audit Trail,Foxconn,Non-Compliant,2024-09-19,2025-06-08,Medium,Yes
+Audit Trail,Benchmark,Expired,2024-07-04,2025-09-19,None,Yes
+Compliance Scorecard,Jabil,Non-Compliant,2025-02-13,2025-08-12,High,Yes
+Process Monitoring,Foxconn,Expired,2024-08-21,2025-10-04,None,Yes
+Supplier Certification,Pegatron,Compliant,2024-10-01,2025-08-28,Low,No
+Lot Traceability,Pegatron,Under Review,2024-06-19,2025-10-26,High,Yes
+Compliance Scorecard,Jabil,Expired,2024-08-08,2025-09-04,High,Yes
+Calibration,Jabil,Under Review,2025-03-01,2025-09-24,None,Yes
+Data Integrity,Celestica,Expired,2024-07-17,2025-10-06,None,Yes
+Audit Trail,Benchmark,Non-Compliant,2025-01-13,2025-06-30,High,Yes
+FAI,Lite-On,Non-Compliant,2024-10-16,2025-10-21,Medium,Yes
+Recall Readiness,Benchmark,Under Review,2024-09-07,2025-07-31,None,Yes
+Data Integrity,Jabil,Under Review,2024-10-20,2025-06-17,High,Yes
+Process Monitoring,Wistron,Non-Compliant,2025-03-07,2025-06-22,Medium,Yes
+Lot Traceability,Flex,Under Review,2024-07-06,2025-08-08,Low,Yes
+Compliance Scorecard,Sanmina,Expired,2025-01-02,2025-09-16,High,Yes
+Supplier Certification,Wistron,Compliant,2025-02-20,2025-06-27,Low,No
+Compliance Scorecard,Lite-On,Under Review,2025-02-27,2025-10-06,Low,Yes
+Non-Conformance,Celestica,Under Review,2024-09-25,2025-08-25,Low,Yes
+Supplier Certification,Benchmark,Expired,2024-11-10,2025-08-25,High,Yes
+Audit Trail,Delta Electronics,Under Review,2024-05-28,2025-10-01,Medium,Yes
+Lot Traceability,Wistron,Non-Compliant,2025-01-18,2025-07-16,High,Yes
+Recall Readiness,Celestica,Under Review,2024-07-29,2025-09-04,Medium,Yes
+Calibration,Jabil,Expired,2024-06-30,2025-07-17,High,Yes
+Supplier Certification,Celestica,Non-Compliant,2024-08-01,2025-09-18,High,Yes
+Lot Traceability,Jabil,Non-Compliant,2024-07-15,2025-10-11,Low,Yes
+Supplier Certification,Celestica,Under Review,2024-09-20,2025-08-12,None,Yes
+Recall Readiness,Flex,Compliant,2024-10-18,2025-06-29,Medium,No
+Supplier Certification,Jabil,Expired,2024-06-24,2025-08-13,High,Yes
+FAI,Benchmark,Compliant,2024-10-31,2025-07-10,Medium,No
+Lot Traceability,Flex,Compliant,2025-01-20,2025-09-08,High,No
+Non-Conformance,Foxconn,Non-Compliant,2024-11-05,2025-08-25,None,Yes
+Compliance Scorecard,Jabil,Compliant,2024-07-16,2025-08-17,Medium,No
+Supplier Certification,Celestica,Compliant,2024-07-04,2025-06-09,Low,No
+Calibration,Pegatron,Expired,2025-01-26,2025-07-09,Low,Yes
+Audit Trail,Lite-On,Under Review,2025-02-12,2025-08-23,None,Yes
+Process Monitoring,Lite-On,Under Review,2024-09-20,2025-08-18,Low,Yes
+Non-Conformance,Delta Electronics,Compliant,2024-08-19,2025-09-19,Low,No
+Data Integrity,Flex,Expired,2024-10-28,2025-09-25,High,Yes
+FAI,Delta Electronics,Expired,2024-12-28,2025-08-14,Low,Yes
+Compliance Scorecard,Wistron,Compliant,2024-10-14,2025-07-26,Low,No
+Calibration,Sanmina,Compliant,2024-09-08,2025-10-23,None,No
+Compliance Scorecard,Pegatron,Compliant,2024-07-18,2025-08-31,Low,No
+Lot Traceability,Wistron,Non-Compliant,2025-04-02,2025-10-06,None,Yes
+Process Monitoring,Lite-On,Expired,2024-09-09,2025-10-03,None,Yes
+Recall Readiness,Foxconn,Non-Compliant,2024-06-08,2025-10-16,Medium,Yes
+Calibration,Jabil,Expired,2024-08-13,2025-10-29,Medium,Yes
+Supplier Certification,Benchmark,Compliant,2024-10-24,2025-06-14,High,No
+Process Monitoring,Foxconn,Expired,2024-06-18,2025-09-11,Low,Yes
+Compliance Scorecard,Jabil,Compliant,2024-09-17,2025-07-05,High,No
+Supplier Certification,Celestica,Compliant,2024-05-27,2025-08-06,Medium,No
+Calibration,Jabil,Under Review,2025-03-15,2025-07-30,High,Yes
+Supplier Certification,Wistron,Expired,2025-02-13,2025-07-14,High,Yes
+Compliance Scorecard,Sanmina,Non-Compliant,2025-03-28,2025-06-22,High,Yes
+FAI,Pegatron,Non-Compliant,2025-01-11,2025-06-28,Medium,Yes
+Non-Conformance,Wistron,Non-Compliant,2024-10-04,2025-06-14,Low,Yes
+Data Integrity,Sanmina,Non-Compliant,2025-01-30,2025-10-17,High,Yes
+Lot Traceability,Jabil,Under Review,2024-05-22,2025-07-31,Medium,Yes
+Calibration,Benchmark,Under Review,2025-02-27,2025-08-20,Medium,Yes
+Data Integrity,Jabil,Expired,2024-07-03,2025-07-30,Medium,Yes
+Lot Traceability,Foxconn,Under Review,2024-07-25,2025-06-17,Low,Yes
+Lot Traceability,Sanmina,Compliant,2024-07-15,2025-07-26,High,No
+Supplier Certification,Flex,Expired,2024-12-21,2025-08-02,None,Yes
+Data Integrity,Sanmina,Compliant,2024-11-03,2025-06-21,Low,No
+Audit Trail,Celestica,Compliant,2025-04-05,2025-08-02,None,No
+FAI,Flex,Non-Compliant,2025-01-03,2025-09-05,High,Yes
+Recall Readiness,Foxconn,Under Review,2024-12-21,2025-10-03,High,Yes
+Recall Readiness,Lite-On,Under Review,2024-10-05,2025-10-18,Low,Yes
+FAI,Delta Electronics,Expired,2024-07-17,2025-08-01,Medium,Yes
+FAI,Sanmina,Expired,2024-10-28,2025-10-31,Medium,Yes
+Non-Conformance,Celestica,Expired,2024-05-15,2025-08-10,None,Yes
+FAI,Benchmark,Expired,2024-11-17,2025-07-31,Medium,Yes
+Supplier Certification,Foxconn,Compliant,2025-02-24,2025-07-20,None,No
+Supplier Certification,Wistron,Compliant,2024-07-15,2025-10-26,High,No
+Non-Conformance,Foxconn,Under Review,2025-03-21,2025-09-23,Low,Yes
+Supplier Certification,Celestica,Compliant,2024-10-22,2025-08-26,Medium,No
+Compliance Scorecard,Pegatron,Non-Compliant,2025-03-19,2025-07-08,Medium,Yes
+Supplier Certification,Wistron,Under Review,2024-11-18,2025-09-25,High,Yes
+Compliance Scorecard,Flex,Non-Compliant,2025-02-04,2025-10-22,None,Yes

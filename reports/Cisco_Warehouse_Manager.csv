@@ -1,0 +1,101 @@
+Record Type,SKU,Description,Quantity,PO Number,Order ID,Ship By Date,Expected Arrival Date,Dock/Location,Bin ID,Zone,Last Moved Date
+Inventory,SKU-28645,Router Module,175,,,,,,BIN-283,A,2025-04-05
+Inventory,SKU-49078,Power Supply,272,,,,,,BIN-570,B,2025-05-04
+Inventory,SKU-23161,Cooling Fan,81,,,,,,BIN-261,B,2025-02-17
+Inventory,SKU-80061,Power Supply,172,,,,,,BIN-991,E,2025-03-06
+Inventory,SKU-11333,Chassis Frame,285,,,,,,BIN-689,A,2025-03-12
+Inventory,SKU-34669,RF Shield,21,,,,,,BIN-181,C,2025-05-05
+Outbound,SKU-56232,Cooling Fan,46,,ORD-2006,2025-05-07,,,,,
+Inventory,SKU-12548,Router Module,290,,,,,,BIN-766,E,2025-04-06
+Outbound,SKU-82955,Power Supply,36,,ORD-2008,2025-05-08,,,,,
+Outbound,SKU-18270,Switch Backplane,47,,ORD-2009,2025-05-08,,,,,
+Inventory,SKU-32525,RF Shield,106,,,,,,BIN-645,C,2025-04-14
+Inventory,SKU-52957,Router Module,184,,,,,,BIN-984,A,2025-04-13
+Inbound,SKU-13719,Switch Backplane,28,PO-1012,,,2025-05-08,Dock 3,,,
+Inventory,SKU-25009,Cooling Fan,210,,,,,,BIN-108,E,2025-03-03
+Outbound,SKU-96727,Cooling Fan,33,,ORD-2014,2025-05-06,,,,,
+Inbound,SKU-71646,Chassis Frame,28,PO-1015,,,2025-05-06,Dock 4,,,
+Outbound,SKU-17530,Switch Backplane,21,,ORD-2016,2025-05-06,,,,,
+Inventory,SKU-69124,Chassis Frame,244,,,,,,BIN-146,D,2025-05-05
+Inventory,SKU-70709,Chassis Frame,258,,,,,,BIN-955,A,2025-04-09
+Inventory,SKU-57987,Transceiver,111,,,,,,BIN-865,A,2025-02-10
+Outbound,SKU-25199,Chassis Frame,29,,ORD-2020,2025-05-06,,,,,
+Outbound,SKU-50254,RF Shield,27,,ORD-2021,2025-05-08,,,,,
+Outbound,SKU-87110,Power Supply,14,,ORD-2022,2025-05-08,,,,,
+Inventory,SKU-90597,Power Supply,154,,,,,,BIN-855,D,2025-04-27
+Outbound,SKU-75246,Router Module,18,,ORD-2024,2025-05-07,,,,,
+Outbound,SKU-46519,Chassis Frame,5,,ORD-2025,2025-05-07,,,,,
+Inbound,SKU-12630,Chassis Frame,187,PO-1026,,,2025-05-08,Dock 2,,,
+Outbound,SKU-93276,Power Supply,32,,ORD-2027,2025-05-08,,,,,
+Inventory,SKU-81489,Chassis Frame,113,,,,,,BIN-121,B,2025-03-27
+Inventory,SKU-58743,RF Shield,2,,,,,,BIN-957,C,2025-04-01
+Outbound,SKU-54015,Power Supply,10,,ORD-2030,2025-05-08,,,,,
+Outbound,SKU-34213,Power Supply,40,,ORD-2031,2025-05-08,,,,,
+Inventory,SKU-62437,Cooling Fan,87,,,,,,BIN-621,D,2025-02-28
+Outbound,SKU-41379,RF Shield,46,,ORD-2033,2025-05-06,,,,,
+Inventory,SKU-25212,Router Module,52,,,,,,BIN-378,D,2025-02-24
+Inbound,SKU-43873,RF Shield,53,PO-1035,,,2025-05-06,Dock 2,,,
+Inbound,SKU-27592,Router Module,22,PO-1036,,,2025-05-09,Dock 2,,,
+Outbound,SKU-41235,Router Module,18,,ORD-2037,2025-05-06,,,,,
+Outbound,SKU-38266,Transceiver,45,,ORD-2038,2025-05-07,,,,,
+Inventory,SKU-10731,RF Shield,170,,,,,,BIN-414,C,2025-03-26
+Outbound,SKU-97116,Cooling Fan,29,,ORD-2040,2025-05-06,,,,,
+Inventory,SKU-18984,Router Module,101,,,,,,BIN-552,C,2025-03-23
+Inbound,SKU-48238,RF Shield,82,PO-1042,,,2025-05-06,Dock 4,,,
+Inbound,SKU-53840,Chassis Frame,126,PO-1043,,,2025-05-07,Dock 4,,,
+Inbound,SKU-13086,Router Module,60,PO-1044,,,2025-05-09,Dock 2,,,
+Outbound,SKU-54009,Power Supply,6,,ORD-2045,2025-05-07,,,,,
+Inbound,SKU-63323,RF Shield,111,PO-1046,,,2025-05-07,Dock 3,,,
+Inbound,SKU-18131,Power Supply,115,PO-1047,,,2025-05-06,Dock 3,,,
+Inbound,SKU-25261,Transceiver,188,PO-1048,,,2025-05-07,Dock 3,,,
+Outbound,SKU-75773,Switch Backplane,13,,ORD-2049,2025-05-07,,,,,
+Outbound,SKU-65375,Transceiver,28,,ORD-2050,2025-05-06,,,,,
+Inbound,SKU-41120,Chassis Frame,160,PO-1051,,,2025-05-07,Dock 3,,,
+Outbound,SKU-67672,RF Shield,7,,ORD-2052,2025-05-08,,,,,
+Outbound,SKU-17512,Switch Backplane,32,,ORD-2053,2025-05-07,,,,,
+Inbound,SKU-55571,Cooling Fan,80,PO-1054,,,2025-05-08,Dock 3,,,
+Inventory,SKU-66360,RF Shield,66,,,,,,BIN-669,C,2025-03-22
+Outbound,SKU-66957,Router Module,50,,ORD-2056,2025-05-08,,,,,
+Outbound,SKU-51779,Power Supply,41,,ORD-2057,2025-05-08,,,,,
+Outbound,SKU-79466,RF Shield,3,,ORD-2058,2025-05-07,,,,,
+Outbound,SKU-93954,Transceiver,14,,ORD-2059,2025-05-07,,,,,
+Inventory,SKU-41856,RF Shield,233,,,,,,BIN-719,B,2025-03-26
+Inventory,SKU-38041,RF Shield,193,,,,,,BIN-324,A,2025-02-08
+Outbound,SKU-80702,Switch Backplane,27,,ORD-2062,2025-05-06,,,,,
+Inventory,SKU-58600,Chassis Frame,105,,,,,,BIN-534,C,2025-04-15
+Inbound,SKU-98705,Transceiver,197,PO-1064,,,2025-05-06,Dock 2,,,
+Inbound,SKU-79326,Transceiver,182,PO-1065,,,2025-05-08,Dock 2,,,
+Inbound,SKU-18997,Cooling Fan,190,PO-1066,,,2025-05-06,Dock 1,,,
+Outbound,SKU-62646,Power Supply,12,,ORD-2067,2025-05-07,,,,,
+Outbound,SKU-81307,RF Shield,32,,ORD-2068,2025-05-08,,,,,
+Inventory,SKU-82857,Power Supply,121,,,,,,BIN-144,E,2025-03-28
+Inventory,SKU-85639,Transceiver,268,,,,,,BIN-608,C,2025-04-18
+Outbound,SKU-44670,Power Supply,45,,ORD-2071,2025-05-08,,,,,
+Inbound,SKU-34675,Switch Backplane,42,PO-1072,,,2025-05-09,Dock 1,,,
+Inbound,SKU-74308,Switch Backplane,45,PO-1073,,,2025-05-09,Dock 2,,,
+Outbound,SKU-49095,Cooling Fan,30,,ORD-2074,2025-05-06,,,,,
+Outbound,SKU-91554,Chassis Frame,14,,ORD-2075,2025-05-08,,,,,
+Inventory,SKU-24046,Transceiver,280,,,,,,BIN-559,A,2025-05-04
+Outbound,SKU-14174,Chassis Frame,37,,ORD-2077,2025-05-07,,,,,
+Inbound,SKU-69877,Chassis Frame,44,PO-1078,,,2025-05-06,Dock 4,,,
+Outbound,SKU-37634,Router Module,20,,ORD-2079,2025-05-06,,,,,
+Inventory,SKU-93992,RF Shield,101,,,,,,BIN-694,C,2025-02-23
+Outbound,SKU-15866,Power Supply,25,,ORD-2081,2025-05-06,,,,,
+Inventory,SKU-24946,Chassis Frame,37,,,,,,BIN-522,D,2025-03-03
+Outbound,SKU-37459,Transceiver,21,,ORD-2083,2025-05-07,,,,,
+Inbound,SKU-12750,Transceiver,172,PO-1084,,,2025-05-09,Dock 4,,,
+Inbound,SKU-13502,Chassis Frame,180,PO-1085,,,2025-05-06,Dock 4,,,
+Inventory,SKU-42063,Power Supply,133,,,,,,BIN-708,A,2025-03-31
+Outbound,SKU-56220,Switch Backplane,30,,ORD-2087,2025-05-08,,,,,
+Inbound,SKU-77412,Chassis Frame,65,PO-1088,,,2025-05-07,Dock 4,,,
+Inventory,SKU-17722,Chassis Frame,276,,,,,,BIN-120,C,2025-02-12
+Inbound,SKU-26912,RF Shield,184,PO-1090,,,2025-05-08,Dock 3,,,
+Outbound,SKU-47695,Cooling Fan,17,,ORD-2091,2025-05-07,,,,,
+Inbound,SKU-56441,RF Shield,138,PO-1092,,,2025-05-09,Dock 3,,,
+Inventory,SKU-41479,Switch Backplane,200,,,,,,BIN-972,C,2025-04-16
+Inbound,SKU-34949,Chassis Frame,14,PO-1094,,,2025-05-06,Dock 2,,,
+Inbound,SKU-93839,Chassis Frame,131,PO-1095,,,2025-05-09,Dock 3,,,
+Inbound,SKU-97649,Switch Backplane,92,PO-1096,,,2025-05-06,Dock 2,,,
+Outbound,SKU-57090,Chassis Frame,9,,ORD-2097,2025-05-08,,,,,
+Outbound,SKU-37632,Switch Backplane,44,,ORD-2098,2025-05-08,,,,,
+Inbound,SKU-32758,Chassis Frame,52,PO-1099,,,2025-05-09,Dock 1,,,

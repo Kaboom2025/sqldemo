@@ -1,0 +1,101 @@
+Material ID (SKU),Material Description,Storage Location,Current Stock Quantity,Open Customer Order Quantity,Pending Purchase Order Quantity,Sales Forecast Quantity,Safety Stock Level,Supplier Lead Time (Days)
+SOL-SKU-1000,Enterprise Router Chassis,DC East,496,297,636,656,300,21
+SOL-SKU-1001,System Logic Board,Plant 1,663,341,44,468,394,7
+SOL-SKU-1002,Multilayer PCB,Warehouse A,549,362,359,163,232,10
+SOL-SKU-1003,System Logic Board,Warehouse A,995,249,411,424,211,10
+SOL-SKU-1004,Modular Power Supply Unit,Plant 1,281,77,595,946,354,30
+SOL-SKU-1005,Cooling Assembly,Plant 1,522,391,172,354,386,7
+SOL-SKU-1006,Cooling Assembly,DC West,770,430,342,466,212,30
+SOL-SKU-1007,ASIC Carrier,Plant 1,302,291,370,377,355,7
+SOL-SKU-1008,Enterprise Router Chassis,DC West,256,345,297,248,267,21
+SOL-SKU-1009,Modular Power Supply Unit,Warehouse A,145,300,677,752,197,21
+SOL-SKU-1010,Multilayer PCB,DC East,596,387,462,199,123,30
+SOL-SKU-1011,Multilayer PCB,Warehouse A,269,44,662,592,357,14
+SOL-SKU-1012,Voltage Regulator Board,DC East,520,259,586,651,218,14
+SOL-SKU-1013,Voltage Regulator Board,Plant 2,899,217,281,136,377,30
+SOL-SKU-1014,Modular Power Supply Unit,Plant 1,755,227,566,702,213,14
+SOL-SKU-1015,System Logic Board,Warehouse A,793,432,572,614,127,30
+SOL-SKU-1016,Backplane Interconnect Panel,Warehouse A,579,231,94,589,212,10
+SOL-SKU-1017,Enterprise Router Chassis,Plant 1,0,409,144,213,313,7
+SOL-SKU-1018,ASIC Carrier,Plant 2,853,482,189,794,164,10
+SOL-SKU-1019,High-Speed Switch Board,Plant 2,497,312,314,705,233,10
+SOL-SKU-1020,Cooling Assembly,DC East,620,25,99,153,102,21
+SOL-SKU-1021,Cooling Assembly,Plant 2,811,291,335,686,384,30
+SOL-SKU-1022,High-Speed Switch Board,Plant 1,801,250,662,286,270,30
+SOL-SKU-1023,Voltage Regulator Board,DC East,534,41,618,856,127,21
+SOL-SKU-1024,Enterprise Router Chassis,DC East,406,365,415,329,124,30
+SOL-SKU-1025,Enterprise Router Chassis,Warehouse A,814,172,139,354,181,14
+SOL-SKU-1026,Cooling Assembly,Plant 1,547,349,473,867,246,7
+SOL-SKU-1027,Backplane Interconnect Panel,Warehouse A,757,357,497,435,309,30
+SOL-SKU-1028,Backplane Interconnect Panel,DC East,804,331,439,207,284,7
+SOL-SKU-1029,EMI Shield,DC West,221,391,383,651,255,21
+SOL-SKU-1030,Cooling Assembly,Plant 1,374,383,73,827,355,21
+SOL-SKU-1031,System Logic Board,DC West,670,242,537,878,162,7
+SOL-SKU-1032,Cooling Assembly,DC East,948,223,130,459,258,7
+SOL-SKU-1033,Cooling Assembly,DC East,555,177,406,858,369,14
+SOL-SKU-1034,Cooling Assembly,DC West,761,259,312,949,333,10
+SOL-SKU-1035,Enterprise Router Chassis,Warehouse A,319,403,134,369,350,14
+SOL-SKU-1036,High-Speed Switch Board,DC West,840,237,150,844,328,10
+SOL-SKU-1037,High-Speed Switch Board,Plant 2,544,206,319,912,116,10
+SOL-SKU-1038,Modular Power Supply Unit,Plant 1,762,262,447,375,264,21
+SOL-SKU-1039,Multilayer PCB,DC West,428,362,444,958,270,21
+SOL-SKU-1040,High-Speed Switch Board,DC East,975,367,255,797,225,10
+SOL-SKU-1041,Cooling Assembly,Plant 2,904,369,358,187,123,7
+SOL-SKU-1042,ASIC Carrier,Plant 2,954,161,281,126,399,21
+SOL-SKU-1043,Enterprise Router Chassis,DC East,348,451,207,448,361,14
+SOL-SKU-1044,High-Speed Switch Board,DC West,165,129,551,532,346,10
+SOL-SKU-1045,Multilayer PCB,DC East,384,495,392,270,237,7
+SOL-SKU-1046,Voltage Regulator Board,Plant 1,443,223,459,688,158,21
+SOL-SKU-1047,ASIC Carrier,Plant 2,695,411,204,303,194,21
+SOL-SKU-1048,EMI Shield,DC East,240,455,254,268,140,10
+SOL-SKU-1049,Enterprise Router Chassis,Warehouse A,861,475,584,886,121,30
+SOL-SKU-1050,Enterprise Router Chassis,DC West,561,339,436,981,360,10
+SOL-SKU-1051,Enterprise Router Chassis,DC West,360,107,375,587,146,30
+SOL-SKU-1052,High-Speed Switch Board,Warehouse A,276,362,302,855,237,14
+SOL-SKU-1053,Cooling Assembly,DC West,891,223,427,101,196,30
+SOL-SKU-1054,Enterprise Router Chassis,Warehouse A,883,407,386,951,382,10
+SOL-SKU-1055,Backplane Interconnect Panel,Plant 1,828,462,498,275,331,10
+SOL-SKU-1056,Enterprise Router Chassis,Plant 2,335,191,663,628,122,30
+SOL-SKU-1057,System Logic Board,DC East,375,82,544,597,335,14
+SOL-SKU-1058,Modular Power Supply Unit,DC West,602,62,110,891,169,7
+SOL-SKU-1059,EMI Shield,Warehouse A,379,437,400,348,338,21
+SOL-SKU-1060,System Logic Board,Warehouse A,763,488,488,895,228,7
+SOL-SKU-1061,Cooling Assembly,DC East,220,366,473,685,393,7
+SOL-SKU-1062,High-Speed Switch Board,DC West,589,454,656,151,320,30
+SOL-SKU-1063,Backplane Interconnect Panel,DC West,307,410,125,300,362,30
+SOL-SKU-1064,EMI Shield,Plant 1,377,496,171,320,281,10
+SOL-SKU-1065,Voltage Regulator Board,DC East,730,468,158,672,394,7
+SOL-SKU-1066,High-Speed Switch Board,DC West,13,112,467,307,151,21
+SOL-SKU-1067,Multilayer PCB,DC West,585,293,153,858,365,30
+SOL-SKU-1068,Cooling Assembly,DC East,145,48,346,490,258,10
+SOL-SKU-1069,ASIC Carrier,Plant 1,607,426,522,334,183,10
+SOL-SKU-1070,Voltage Regulator Board,Warehouse A,699,265,443,810,286,14
+SOL-SKU-1071,Enterprise Router Chassis,Plant 2,405,164,641,215,120,10
+SOL-SKU-1072,Enterprise Router Chassis,DC East,131,3,131,457,253,10
+SOL-SKU-1073,Voltage Regulator Board,Plant 1,157,126,389,645,359,21
+SOL-SKU-1074,Multilayer PCB,Plant 2,692,254,468,879,150,14
+SOL-SKU-1075,Cooling Assembly,DC East,417,292,320,627,396,7
+SOL-SKU-1076,System Logic Board,Plant 1,106,196,559,705,149,21
+SOL-SKU-1077,ASIC Carrier,Plant 2,727,375,661,777,189,7
+SOL-SKU-1078,ASIC Carrier,DC West,757,292,32,943,150,21
+SOL-SKU-1079,Backplane Interconnect Panel,Warehouse A,264,224,213,518,214,14
+SOL-SKU-1080,High-Speed Switch Board,DC West,531,245,245,996,240,14
+SOL-SKU-1081,Cooling Assembly,Plant 2,951,295,481,854,388,21
+SOL-SKU-1082,Multilayer PCB,Plant 1,987,409,698,284,278,10
+SOL-SKU-1083,System Logic Board,DC East,494,255,541,990,176,10
+SOL-SKU-1084,Backplane Interconnect Panel,DC West,942,485,419,794,313,7
+SOL-SKU-1085,Modular Power Supply Unit,Warehouse A,150,210,694,684,238,10
+SOL-SKU-1086,EMI Shield,DC West,412,391,464,132,290,7
+SOL-SKU-1087,Backplane Interconnect Panel,DC West,929,320,149,635,374,30
+SOL-SKU-1088,Voltage Regulator Board,DC West,720,244,115,370,360,21
+SOL-SKU-1089,High-Speed Switch Board,Plant 2,831,131,257,188,275,30
+SOL-SKU-1090,Multilayer PCB,DC West,914,237,693,460,199,10
+SOL-SKU-1091,Modular Power Supply Unit,Warehouse A,373,252,257,898,330,10
+SOL-SKU-1092,System Logic Board,DC East,111,300,697,879,265,30
+SOL-SKU-1093,Enterprise Router Chassis,Plant 2,300,25,302,196,308,21
+SOL-SKU-1094,High-Speed Switch Board,Plant 1,658,38,675,541,218,30
+SOL-SKU-1095,EMI Shield,Plant 1,595,240,24,583,174,21
+SOL-SKU-1096,ASIC Carrier,Plant 2,169,151,467,152,181,21
+SOL-SKU-1097,EMI Shield,Plant 2,709,247,45,948,280,7
+SOL-SKU-1098,Modular Power Supply Unit,DC East,248,496,149,150,235,21
+SOL-SKU-1099,High-Speed Switch Board,Plant 2,526,467,190,381,112,21

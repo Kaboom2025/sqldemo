@@ -1,0 +1,101 @@
+Record Type,SKU,Description,Quantity,PO Number,Order ID,Ship By Date,Expected Arrival Date,Dock/Location,Bin ID,Zone,Last Moved Date
+Inbound,SOL-SKU-1000,Multilayer EMI Panel,11,PO-1000,,,2025-05-09,Dock 2,,,
+Outbound,SOL-SKU-1001,High-Speed Switch Card,37,,ORD-2001,2025-05-07,,,,,
+Outbound,SOL-SKU-1002,Optical Interconnect Cable,22,,ORD-2002,2025-05-08,,,,,
+Outbound,SOL-SKU-1003,Router Power Backplane,44,,ORD-2003,2025-05-07,,,,,
+Inventory,SOL-SKU-1004,Signal Distribution Hub,181,,,,,,BIN-785,A,2025-02-17
+Inventory,SOL-SKU-1005,High-Speed Switch Card,144,,,,,,BIN-789,E,2025-03-28
+Outbound,SOL-SKU-1006,Signal Distribution Hub,50,,ORD-2006,2025-05-08,,,,,
+Inbound,SOL-SKU-1007,Multilayer EMI Panel,94,PO-1007,,,2025-05-07,Dock 2,,,
+Inbound,SOL-SKU-1008,Cooling System Unit,96,PO-1008,,,2025-05-09,Dock 4,,,
+Inbound,SOL-SKU-1009,Metal Chassis Frame,144,PO-1009,,,2025-05-07,Dock 1,,,
+Inbound,SOL-SKU-1010,Power Converter Board,72,PO-1010,,,2025-05-06,Dock 4,,,
+Inventory,SOL-SKU-1011,Cooling System Unit,132,,,,,,BIN-579,C,2025-04-22
+Inbound,SOL-SKU-1012,Optical Interconnect Cable,12,PO-1012,,,2025-05-06,Dock 1,,,
+Inbound,SOL-SKU-1013,Router Power Backplane,22,PO-1013,,,2025-05-09,Dock 1,,,
+Inventory,SOL-SKU-1014,Cooling System Unit,163,,,,,,BIN-154,A,2025-04-23
+Outbound,SOL-SKU-1015,Router Power Backplane,8,,ORD-2015,2025-05-08,,,,,
+Inventory,SOL-SKU-1016,Optical Interconnect Cable,188,,,,,,BIN-902,C,2025-03-23
+Outbound,SOL-SKU-1017,High-Speed Switch Card,10,,ORD-2017,2025-05-08,,,,,
+Inbound,SOL-SKU-1018,Cooling System Unit,195,PO-1018,,,2025-05-08,Dock 2,,,
+Inbound,SOL-SKU-1019,Optical Interconnect Cable,61,PO-1019,,,2025-05-07,Dock 4,,,
+Inventory,SOL-SKU-1020,Multilayer EMI Panel,166,,,,,,BIN-564,A,2025-02-25
+Inbound,SOL-SKU-1021,Cooling System Unit,66,PO-1021,,,2025-05-08,Dock 1,,,
+Inventory,SOL-SKU-1022,Power Converter Board,251,,,,,,BIN-754,B,2025-04-28
+Outbound,SOL-SKU-1023,High-Speed Switch Card,38,,ORD-2023,2025-05-08,,,,,
+Inbound,SOL-SKU-1024,Optical Interconnect Cable,92,PO-1024,,,2025-05-06,Dock 4,,,
+Inventory,SOL-SKU-1025,Optical Interconnect Cable,289,,,,,,BIN-420,B,2025-04-13
+Inbound,SOL-SKU-1026,Router Power Backplane,37,PO-1026,,,2025-05-09,Dock 1,,,
+Outbound,SOL-SKU-1027,Multilayer EMI Panel,43,,ORD-2027,2025-05-08,,,,,
+Inventory,SOL-SKU-1028,Metal Chassis Frame,214,,,,,,BIN-984,C,2025-04-18
+Inventory,SOL-SKU-1029,Cooling System Unit,67,,,,,,BIN-188,B,2025-03-10
+Inbound,SOL-SKU-1030,Power Converter Board,84,PO-1030,,,2025-05-07,Dock 1,,,
+Outbound,SOL-SKU-1031,Power Converter Board,3,,ORD-2031,2025-05-07,,,,,
+Inbound,SOL-SKU-1032,Signal Distribution Hub,121,PO-1032,,,2025-05-08,Dock 2,,,
+Inbound,SOL-SKU-1033,Optical Interconnect Cable,160,PO-1033,,,2025-05-08,Dock 4,,,
+Inbound,SOL-SKU-1034,Multilayer EMI Panel,59,PO-1034,,,2025-05-06,Dock 4,,,
+Inventory,SOL-SKU-1035,Multilayer EMI Panel,292,,,,,,BIN-761,E,2025-02-13
+Inventory,SOL-SKU-1036,High-Speed Switch Card,92,,,,,,BIN-855,A,2025-04-07
+Inbound,SOL-SKU-1037,Signal Distribution Hub,155,PO-1037,,,2025-05-09,Dock 2,,,
+Inbound,SOL-SKU-1038,High-Speed Switch Card,190,PO-1038,,,2025-05-07,Dock 2,,,
+Outbound,SOL-SKU-1039,Router Power Backplane,20,,ORD-2039,2025-05-08,,,,,
+Inventory,SOL-SKU-1040,Router Power Backplane,109,,,,,,BIN-754,B,2025-03-15
+Inventory,SOL-SKU-1041,Metal Chassis Frame,134,,,,,,BIN-187,B,2025-02-28
+Outbound,SOL-SKU-1042,Metal Chassis Frame,11,,ORD-2042,2025-05-07,,,,,
+Inbound,SOL-SKU-1043,Cooling System Unit,144,PO-1043,,,2025-05-06,Dock 4,,,
+Inventory,SOL-SKU-1044,Power Converter Board,184,,,,,,BIN-210,A,2025-02-10
+Inbound,SOL-SKU-1045,Optical Interconnect Cable,182,PO-1045,,,2025-05-09,Dock 3,,,
+Inbound,SOL-SKU-1046,Metal Chassis Frame,112,PO-1046,,,2025-05-09,Dock 4,,,
+Inventory,SOL-SKU-1047,Multilayer EMI Panel,297,,,,,,BIN-919,A,2025-04-11
+Outbound,SOL-SKU-1048,Cooling System Unit,9,,ORD-2048,2025-05-07,,,,,
+Inventory,SOL-SKU-1049,Metal Chassis Frame,282,,,,,,BIN-192,E,2025-02-19
+Inventory,SOL-SKU-1050,High-Speed Switch Card,72,,,,,,BIN-789,D,2025-04-26
+Inbound,SOL-SKU-1051,Power Converter Board,141,PO-1051,,,2025-05-06,Dock 2,,,
+Inventory,SOL-SKU-1052,Optical Interconnect Cable,234,,,,,,BIN-842,A,2025-04-23
+Inbound,SOL-SKU-1053,Multilayer EMI Panel,115,PO-1053,,,2025-05-06,Dock 2,,,
+Inventory,SOL-SKU-1054,Cooling System Unit,199,,,,,,BIN-157,D,2025-04-03
+Inbound,SOL-SKU-1055,High-Speed Switch Card,180,PO-1055,,,2025-05-07,Dock 1,,,
+Inbound,SOL-SKU-1056,Cooling System Unit,113,PO-1056,,,2025-05-07,Dock 3,,,
+Inventory,SOL-SKU-1057,Signal Distribution Hub,175,,,,,,BIN-982,E,2025-03-29
+Outbound,SOL-SKU-1058,Signal Distribution Hub,47,,ORD-2058,2025-05-08,,,,,
+Inventory,SOL-SKU-1059,Multilayer EMI Panel,172,,,,,,BIN-865,D,2025-03-27
+Outbound,SOL-SKU-1060,Optical Interconnect Cable,13,,ORD-2060,2025-05-08,,,,,
+Inbound,SOL-SKU-1061,Signal Distribution Hub,181,PO-1061,,,2025-05-07,Dock 3,,,
+Inventory,SOL-SKU-1062,High-Speed Switch Card,128,,,,,,BIN-629,A,2025-03-27
+Outbound,SOL-SKU-1063,Optical Interconnect Cable,4,,ORD-2063,2025-05-07,,,,,
+Inventory,SOL-SKU-1064,Router Power Backplane,245,,,,,,BIN-382,A,2025-03-22
+Outbound,SOL-SKU-1065,Metal Chassis Frame,36,,ORD-2065,2025-05-07,,,,,
+Inventory,SOL-SKU-1066,Optical Interconnect Cable,125,,,,,,BIN-158,D,2025-03-09
+Outbound,SOL-SKU-1067,Router Power Backplane,35,,ORD-2067,2025-05-07,,,,,
+Inventory,SOL-SKU-1068,Cooling System Unit,33,,,,,,BIN-105,A,2025-04-24
+Inventory,SOL-SKU-1069,Power Converter Board,9,,,,,,BIN-804,B,2025-04-12
+Inbound,SOL-SKU-1070,Multilayer EMI Panel,135,PO-1070,,,2025-05-09,Dock 2,,,
+Outbound,SOL-SKU-1071,Router Power Backplane,1,,ORD-2071,2025-05-08,,,,,
+Outbound,SOL-SKU-1072,High-Speed Switch Card,48,,ORD-2072,2025-05-07,,,,,
+Inventory,SOL-SKU-1073,Signal Distribution Hub,71,,,,,,BIN-911,C,2025-04-23
+Inventory,SOL-SKU-1074,Signal Distribution Hub,177,,,,,,BIN-382,E,2025-03-15
+Outbound,SOL-SKU-1075,Multilayer EMI Panel,7,,ORD-2075,2025-05-08,,,,,
+Inventory,SOL-SKU-1076,Signal Distribution Hub,38,,,,,,BIN-700,D,2025-04-10
+Inventory,SOL-SKU-1077,Cooling System Unit,221,,,,,,BIN-746,A,2025-03-26
+Inventory,SOL-SKU-1078,Multilayer EMI Panel,257,,,,,,BIN-681,D,2025-05-03
+Inventory,SOL-SKU-1079,Signal Distribution Hub,266,,,,,,BIN-776,A,2025-04-29
+Inventory,SOL-SKU-1080,Optical Interconnect Cable,110,,,,,,BIN-126,C,2025-05-05
+Outbound,SOL-SKU-1081,Metal Chassis Frame,18,,ORD-2081,2025-05-08,,,,,
+Outbound,SOL-SKU-1082,Multilayer EMI Panel,33,,ORD-2082,2025-05-06,,,,,
+Inventory,SOL-SKU-1083,Signal Distribution Hub,283,,,,,,BIN-585,D,2025-04-11
+Outbound,SOL-SKU-1084,Cooling System Unit,47,,ORD-2084,2025-05-06,,,,,
+Inventory,SOL-SKU-1085,Signal Distribution Hub,204,,,,,,BIN-670,D,2025-05-01
+Outbound,SOL-SKU-1086,Metal Chassis Frame,37,,ORD-2086,2025-05-08,,,,,
+Outbound,SOL-SKU-1087,High-Speed Switch Card,48,,ORD-2087,2025-05-06,,,,,
+Inventory,SOL-SKU-1088,Router Power Backplane,80,,,,,,BIN-901,B,2025-04-16
+Outbound,SOL-SKU-1089,Cooling System Unit,36,,ORD-2089,2025-05-06,,,,,
+Inventory,SOL-SKU-1090,High-Speed Switch Card,100,,,,,,BIN-311,A,2025-03-06
+Inbound,SOL-SKU-1091,Router Power Backplane,182,PO-1091,,,2025-05-07,Dock 1,,,
+Outbound,SOL-SKU-1092,High-Speed Switch Card,44,,ORD-2092,2025-05-07,,,,,
+Outbound,SOL-SKU-1093,Metal Chassis Frame,11,,ORD-2093,2025-05-07,,,,,
+Outbound,SOL-SKU-1094,Signal Distribution Hub,24,,ORD-2094,2025-05-06,,,,,
+Inventory,SOL-SKU-1095,Multilayer EMI Panel,179,,,,,,BIN-617,D,2025-03-08
+Inbound,SOL-SKU-1096,Router Power Backplane,191,PO-1096,,,2025-05-08,Dock 4,,,
+Outbound,SOL-SKU-1097,Cooling System Unit,2,,ORD-2097,2025-05-06,,,,,
+Inbound,SOL-SKU-1098,Multilayer EMI Panel,48,PO-1098,,,2025-05-08,Dock 1,,,
+Outbound,SOL-SKU-1099,Power Converter Board,7,,ORD-2099,2025-05-07,,,,,

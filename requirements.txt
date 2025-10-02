@@ -1,0 +1,28 @@
+# Core LangChain dependencies
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+
+# LLM Provider integrations (via LangChain)
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Data processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel file support
+
+# Additional utilities
+pydantic>=2.0.0
+python-dotenv>=1.0.0  # For .env file support
+
+# Optional: For Jupyter notebooks
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+
+# Optional: Additional LangChain integrations
+# langchain-google-genai  # For Google Gemini
+# langchain-cohere        # For Cohere
+# langchain-huggingface   # For HuggingFace models

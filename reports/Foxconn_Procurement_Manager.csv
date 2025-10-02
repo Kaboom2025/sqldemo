@@ -1,0 +1,101 @@
+SKU,Description,Preferred Supplier,Contract Price (USD),Minimum Order Quantity,Available Quantity,Supplier Lead Time (Days),Contract Valid Until
+FOX-PART-1000,Low-Profile Chassis,Mouser,28.51,50,1990,16,2025-10-23
+FOX-PART-1001,Fiber Optic Transceiver,Future Electronics,103.46,500,1127,14,2025-10-25
+FOX-PART-1002,Fiber Optic Transceiver,Future Electronics,26.97,100,1331,30,2025-07-16
+FOX-PART-1003,Wi-Fi Chipset,WPG Holdings,65.32,200,909,13,2025-10-21
+FOX-PART-1004,LED Control Board,Macnica,32.09,200,2134,9,2025-09-16
+FOX-PART-1005,USB Interface Connector,Future Electronics,63.57,50,2745,27,2025-10-14
+FOX-PART-1006,Thermal Block,Arrow Electronics,61.9,100,1090,18,2025-07-19
+FOX-PART-1007,Low-Profile Chassis,Mouser,40.93,100,1374,28,2025-12-22
+FOX-PART-1008,Low-Profile Chassis,TTI Inc.,85.5,50,857,5,2025-10-15
+FOX-PART-1009,Antenna Module,Macnica,38.32,200,560,10,2025-10-10
+FOX-PART-1010,USB Interface Connector,Macnica,35.34,100,2075,11,2025-09-01
+FOX-PART-1011,Antenna Module,Future Electronics,37.29,500,777,6,2025-11-05
+FOX-PART-1012,LED Control Board,Avnet,102.06,50,589,17,2025-07-05
+FOX-PART-1013,Capacitor Array,WPG Holdings,36.02,100,149,13,2025-09-19
+FOX-PART-1014,Power Adapter Housing,Arrow Electronics,67.88,200,1576,21,2025-12-01
+FOX-PART-1015,Thermal Block,Avnet,21.39,50,295,24,2025-10-12
+FOX-PART-1016,Fiber Optic Transceiver,Future Electronics,16.21,100,2106,5,2025-12-19
+FOX-PART-1017,Mini-PCB Assembly,WPG Holdings,15.76,100,376,12,2025-08-04
+FOX-PART-1018,Mini-PCB Assembly,TTI Inc.,113.72,50,800,21,2025-12-14
+FOX-PART-1019,Thermal Block,Avnet,86.17,500,208,12,2025-11-20
+FOX-PART-1020,Low-Profile Chassis,Digi-Key,33.21,50,2186,10,2025-09-03
+FOX-PART-1021,Capacitor Array,Macnica,4.39,500,355,29,2025-07-04
+FOX-PART-1022,LED Control Board,Avnet,42.04,500,2470,10,2025-11-24
+FOX-PART-1023,Antenna Module,Arrow Electronics,44.32,200,1121,12,2025-10-08
+FOX-PART-1024,Capacitor Array,Future Electronics,10.61,100,481,7,2025-11-22
+FOX-PART-1025,Low-Profile Chassis,Mouser,73.92,200,1322,25,2025-11-28
+FOX-PART-1026,USB Interface Connector,Macnica,85.73,50,757,23,2025-12-15
+FOX-PART-1027,Mini-PCB Assembly,Mouser,80.49,50,2030,15,2025-10-14
+FOX-PART-1028,Wi-Fi Chipset,Avnet,31.75,50,503,19,2025-07-14
+FOX-PART-1029,LED Control Board,Mouser,68.9,50,534,8,2025-08-07
+FOX-PART-1030,Fiber Optic Transceiver,Macnica,93.85,500,1676,5,2025-10-02
+FOX-PART-1031,Power Adapter Housing,Mouser,105.67,200,602,7,2025-11-17
+FOX-PART-1032,Thermal Block,Macnica,34.69,500,2265,8,2025-12-26
+FOX-PART-1033,Power Adapter Housing,Mouser,103.9,200,421,30,2025-06-26
+FOX-PART-1034,Low-Profile Chassis,Digi-Key,115.67,50,421,13,2025-10-06
+FOX-PART-1035,Mini-PCB Assembly,Macnica,7.53,50,538,28,2025-06-24
+FOX-PART-1036,Mini-PCB Assembly,Future Electronics,37.37,50,555,23,2025-12-12
+FOX-PART-1037,LED Control Board,WPG Holdings,63.9,100,1719,26,2025-06-01
+FOX-PART-1038,USB Interface Connector,Arrow Electronics,26.93,100,357,18,2025-12-26
+FOX-PART-1039,LED Control Board,Future Electronics,9.85,500,618,26,2025-12-20
+FOX-PART-1040,Antenna Module,Future Electronics,34.14,500,1550,5,2025-07-14
+FOX-PART-1041,Fiber Optic Transceiver,Digi-Key,57.39,500,1667,15,2025-07-14
+FOX-PART-1042,LED Control Board,Future Electronics,42.0,200,753,22,2025-07-28
+FOX-PART-1043,USB Interface Connector,WPG Holdings,72.69,50,313,24,2025-08-06
+FOX-PART-1044,Thermal Block,TTI Inc.,17.84,100,2820,19,2025-08-05
+FOX-PART-1045,Low-Profile Chassis,TTI Inc.,32.93,50,901,17,2025-10-14
+FOX-PART-1046,Wi-Fi Chipset,WPG Holdings,50.19,50,1924,17,2025-09-20
+FOX-PART-1047,Capacitor Array,WPG Holdings,102.83,500,2615,7,2025-07-03
+FOX-PART-1048,Wi-Fi Chipset,Future Electronics,37.06,100,1338,20,2025-08-26
+FOX-PART-1049,Mini-PCB Assembly,Digi-Key,30.25,200,2927,14,2025-12-05
+FOX-PART-1050,Mini-PCB Assembly,Future Electronics,90.73,100,2525,14,2025-12-04
+FOX-PART-1051,Antenna Module,Macnica,24.75,200,1840,8,2025-06-05
+FOX-PART-1052,Low-Profile Chassis,TTI Inc.,59.44,100,848,11,2025-12-11
+FOX-PART-1053,USB Interface Connector,Mouser,47.17,100,609,6,2025-06-17
+FOX-PART-1054,LED Control Board,Future Electronics,14.77,50,1922,19,2025-12-09
+FOX-PART-1055,Mini-PCB Assembly,Arrow Electronics,96.84,100,1668,15,2025-09-25
+FOX-PART-1056,Capacitor Array,Mouser,66.38,200,425,26,2025-06-01
+FOX-PART-1057,Power Adapter Housing,Digi-Key,39.03,100,2645,11,2025-12-21
+FOX-PART-1058,Thermal Block,TTI Inc.,36.65,100,1317,29,2025-07-13
+FOX-PART-1059,Thermal Block,TTI Inc.,26.7,500,131,24,2025-12-07
+FOX-PART-1060,Fiber Optic Transceiver,Arrow Electronics,38.37,50,2660,22,2025-09-05
+FOX-PART-1061,Mini-PCB Assembly,TTI Inc.,113.37,500,2343,27,2025-10-24
+FOX-PART-1062,USB Interface Connector,Arrow Electronics,102.77,100,2778,15,2025-06-08
+FOX-PART-1063,Capacitor Array,WPG Holdings,31.82,100,2424,22,2025-06-15
+FOX-PART-1064,Low-Profile Chassis,Digi-Key,6.66,100,1402,5,2025-07-04
+FOX-PART-1065,Fiber Optic Transceiver,TTI Inc.,19.33,50,973,7,2025-06-16
+FOX-PART-1066,Fiber Optic Transceiver,TTI Inc.,77.96,500,2703,20,2025-12-27
+FOX-PART-1067,Capacitor Array,Macnica,112.39,200,1666,25,2025-08-02
+FOX-PART-1068,Wi-Fi Chipset,Mouser,89.91,200,1835,27,2025-07-25
+FOX-PART-1069,USB Interface Connector,Future Electronics,80.15,50,1149,20,2025-10-24
+FOX-PART-1070,Antenna Module,Arrow Electronics,100.59,500,550,10,2025-12-23
+FOX-PART-1071,Thermal Block,WPG Holdings,35.39,50,1807,20,2025-07-18
+FOX-PART-1072,Low-Profile Chassis,Digi-Key,105.58,50,2912,11,2025-06-26
+FOX-PART-1073,Fiber Optic Transceiver,TTI Inc.,23.05,100,2431,7,2025-07-05
+FOX-PART-1074,Mini-PCB Assembly,Future Electronics,56.77,500,404,13,2025-11-13
+FOX-PART-1075,Wi-Fi Chipset,Arrow Electronics,55.47,200,959,24,2025-07-17
+FOX-PART-1076,Power Adapter Housing,Digi-Key,38.05,200,1087,15,2025-06-25
+FOX-PART-1077,Thermal Block,Arrow Electronics,51.42,50,553,19,2025-09-05
+FOX-PART-1078,Fiber Optic Transceiver,Arrow Electronics,24.36,100,999,26,2025-08-28
+FOX-PART-1079,Wi-Fi Chipset,Arrow Electronics,99.27,50,665,25,2025-08-21
+FOX-PART-1080,Power Adapter Housing,Digi-Key,88.19,100,2499,30,2025-10-01
+FOX-PART-1081,Power Adapter Housing,WPG Holdings,96.7,50,1458,24,2025-07-04
+FOX-PART-1082,Capacitor Array,TTI Inc.,58.98,200,2022,30,2025-08-08
+FOX-PART-1083,LED Control Board,Mouser,104.67,500,2396,23,2025-11-09
+FOX-PART-1084,Mini-PCB Assembly,Arrow Electronics,25.76,100,2932,18,2025-06-20
+FOX-PART-1085,USB Interface Connector,WPG Holdings,87.55,100,2196,30,2025-07-07
+FOX-PART-1086,Low-Profile Chassis,TTI Inc.,33.95,200,520,29,2025-07-24
+FOX-PART-1087,Low-Profile Chassis,Digi-Key,67.35,200,611,10,2025-09-21
+FOX-PART-1088,Power Adapter Housing,Mouser,41.47,200,2795,21,2025-11-01
+FOX-PART-1089,Mini-PCB Assembly,Macnica,75.6,200,2136,17,2025-08-20
+FOX-PART-1090,Antenna Module,WPG Holdings,15.75,50,1366,25,2025-07-22
+FOX-PART-1091,Mini-PCB Assembly,TTI Inc.,30.47,50,2981,9,2025-07-05
+FOX-PART-1092,Wi-Fi Chipset,Future Electronics,16.47,200,283,7,2025-08-28
+FOX-PART-1093,Antenna Module,Arrow Electronics,73.39,200,2022,18,2025-08-01
+FOX-PART-1094,LED Control Board,Avnet,27.04,500,1559,23,2025-11-22
+FOX-PART-1095,Antenna Module,Future Electronics,28.14,200,324,17,2025-06-03
+FOX-PART-1096,Power Adapter Housing,Avnet,29.79,50,2536,5,2025-11-27
+FOX-PART-1097,Power Adapter Housing,TTI Inc.,109.25,500,171,30,2025-10-19
+FOX-PART-1098,Low-Profile Chassis,Macnica,18.49,200,857,26,2025-11-21
+FOX-PART-1099,Capacitor Array,WPG Holdings,53.96,200,2926,22,2025-06-20
