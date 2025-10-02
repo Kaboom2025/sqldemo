@@ -12,8 +12,45 @@ from langchain_anthropic import ChatAnthropic
 from langchain.memory import ConversationBufferMemory
 from langchain.prompts import ChatPromptTemplate, MessagesPlaceholder, PromptTemplate
 from langchain.callbacks import StreamingStdOutCallbackHandler
+from langchain.callbacks.base import BaseCallbackHandler
 from langchain_core.language_models import BaseChatModel
 from tools import get_tools
+
+
+class LLMLoggingCallback(BaseCallbackHandler):
+    """Callback handler to log all LLM inputs and outputs."""
+
+    def on_llm_start(self, serialized, prompts, **kwargs):
+        """Log LLM inputs."""
+        print("\n" + "="*80)
+        print("🤖 OPENAI INPUT:")
+        print("="*80)
+        for i, prompt in enumerate(prompts):
+            print(f"Prompt {i+1}:")
+            print(prompt)
+        print("="*80 + "\n")
+
+    def on_chat_model_start(self, serialized, messages, **kwargs):
+        """Log chat model inputs."""
+        print("\n" + "="*80)
+        print("🤖 OPENAI INPUT:")
+        print("="*80)
+        for i, message_list in enumerate(messages):
+            print(f"Message batch {i+1}:")
+            for msg in message_list:
+                print(f"  [{msg.type}]: {msg.content}")
+        print("="*80 + "\n")
+
+    def on_llm_end(self, response, **kwargs):
+        """Log LLM outputs."""
+        print("\n" + "="*80)
+        print("🤖 OPENAI OUTPUT:")
+        print("="*80)
+        for i, generation in enumerate(response.generations):
+            print(f"Generation {i+1}:")
+            for gen in generation:
+                print(gen.text if hasattr(gen, 'text') else gen.message.content)
+        print("="*80 + "\n")
 
 
 class SpreadsheetAgent:
@@ -70,7 +107,7 @@ class SpreadsheetAgent:
         )
 
         # Create LangChain callbacks
-        callbacks = []
+        callbacks = [LLMLoggingCallback()]  # Always add LLM logging
         if streaming:
             callbacks.append(StreamingStdOutCallbackHandler())
 
@@ -108,9 +145,15 @@ class SpreadsheetAgent:
         - OpenAI: gpt-4, gpt-3.5-turbo, etc.
         - Anthropic: claude-3-opus, claude-3-sonnet, etc.
         """
+        # Create callbacks
+        callbacks = [LLMLoggingCallback()]
+        if streaming:
+            callbacks.append(StreamingStdOutCallbackHandler())
+
         llm_kwargs = {
             "temperature": temperature,
-            "streaming": streaming
+            "streaming": streaming,
+            "callbacks": callbacks
         }
 
         if api_key:
@@ -194,6 +237,25 @@ Guidelines:
 - Chain operations as needed to fulfill the user's request
 - Be precise and clear in your tool inputs
 - If an operation fails, try a different approach or ask for clarification
+- Do multiple sql queries at once, ie dont seperate functions in your sql commands when they can be combined, ie
+1. 
+SELECT Product, SUM(TotalSales) as TotalSales_sum
+FROM data
+GROUP BY Product
+
+2. SELECT * FROM data
+ORDER BY TotalSales_sum DESC
+LIMIT 10
+
+Instead do the combined query 
+SELECT Product, TotalSales_sum
+FROM (
+    SELECT Product, SUM(TotalSales) AS TotalSales_sum
+    FROM data
+    GROUP BY Product
+) AS aggregated
+ORDER BY TotalSales_sum DESC
+LIMIT 10;
 
 When the user asks you to perform operations:
 1. Start by loading the spreadsheet if not already loaded

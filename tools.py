@@ -90,6 +90,12 @@ class QuerySpreadsheetTool(BaseTool):
             return "Error: No spreadsheet loaded. Please load a spreadsheet first."
 
         try:
+            print("\n" + "="*80)
+            print("🔍 SQL QUERY INPUT:")
+            print("="*80)
+            print(f"Natural Language Query: {query}")
+            print("="*80 + "\n")
+
             df = spreadsheet_state.df
             result_df = df.copy()
             operations = []  # Track operations for SQL-like output
@@ -152,6 +158,7 @@ class QuerySpreadsheetTool(BaseTool):
             output = ""
 
             # Show SQL-like query if operations were tracked
+            sql_query = ""
             if operations:
                 sql_query = "SELECT * FROM data"
                 for op in operations:
@@ -162,15 +169,37 @@ class QuerySpreadsheetTool(BaseTool):
                 output += f"🔍 Query executed:\n{sql_query}\n\n"
 
             if len(result_df) == 0:
-                return output + "Query returned 0 rows."
+                result_output = output + "Query returned 0 rows."
+            else:
+                output += f"Query returned {len(result_df)} rows:\n\n"
+                output += result_df.to_string(index=False, max_rows=20)
 
-            output += f"Query returned {len(result_df)} rows:\n\n"
-            output += result_df.to_string(index=False, max_rows=20)
+                if len(result_df) > 20:
+                    output += f"\n\n... ({len(result_df) - 20} more rows)"
+                result_output = output
 
-            if len(result_df) > 20:
-                output += f"\n\n... ({len(result_df) - 20} more rows)"
+            # Print SQL query and response
+            print("\n" + "="*80)
+            print("🔍 SQL QUERY EXECUTED:")
+            print("="*80)
+            if sql_query:
+                print(sql_query)
+            else:
+                print("No SQL equivalent generated")
+            print("="*80 + "\n")
 
-            return output
+            print("\n" + "="*80)
+            print("📊 SQL QUERY RESPONSE:")
+            print("="*80)
+            print(f"Rows returned: {len(result_df)}")
+            if len(result_df) > 0:
+                print("\nData preview:")
+                print(result_df.to_string(index=False, max_rows=10))
+                if len(result_df) > 10:
+                    print(f"\n... ({len(result_df) - 10} more rows)")
+            print("="*80 + "\n")
+
+            return result_output
 
         except Exception as e:
             return f"Error executing query: {str(e)}"
@@ -214,6 +243,12 @@ class ProcessSpreadsheetTool(BaseTool):
             return "Error: No spreadsheet loaded. Please load a spreadsheet first."
 
         try:
+            print("\n" + "="*80)
+            print("🔧 PROCESSING OPERATION INPUT:")
+            print("="*80)
+            print(f"Operation: {operation}")
+            print("="*80 + "\n")
+
             df = spreadsheet_state.df
             operation_lower = operation.lower()
             sql_output = ""  # Track SQL-like representation
@@ -244,7 +279,25 @@ class ProcessSpreadsheetTool(BaseTool):
                         original_formula = match.group(2).strip()
                         sql_output = f"🔍 SQL equivalent:\nALTER TABLE data ADD COLUMN {col_name} AS ({original_formula})\n\n"
 
-                        return sql_output + f"Successfully added column '{col_name}'. Current columns: {', '.join(df.columns.tolist())}"
+                        result_text = sql_output + f"Successfully added column '{col_name}'. Current columns: {', '.join(df.columns.tolist())}"
+
+                        # Print SQL query and response
+                        print("\n" + "="*80)
+                        print("🔧 SQL OPERATION EXECUTED:")
+                        print("="*80)
+                        print(f"ALTER TABLE data ADD COLUMN {col_name} AS ({original_formula})")
+                        print("="*80 + "\n")
+
+                        print("\n" + "="*80)
+                        print("📊 OPERATION RESPONSE:")
+                        print("="*80)
+                        print(f"Column '{col_name}' added successfully")
+                        print(f"Current columns: {', '.join(df.columns.tolist())}")
+                        print(f"Sample values (first 5 rows):")
+                        print(df[[col_name]].head().to_string(index=False))
+                        print("="*80 + "\n")
+
+                        return result_text
                     except Exception as e:
                         return f"Error evaluating formula: {e}"
                 else:
@@ -289,7 +342,23 @@ class ProcessSpreadsheetTool(BaseTool):
                         spreadsheet_state.history.append(f"Grouped by {group_col}, {agg_func} of {agg_col}")
 
                         # Show SQL equivalent
-                        sql_output = f"🔍 SQL equivalent:\nSELECT {group_col}, {agg_func.upper()}({agg_col}) as {agg_col}_{agg_func}\nFROM data\nGROUP BY {group_col}\n\n"
+                        sql_query = f"SELECT {group_col}, {agg_func.upper()}({agg_col}) as {agg_col}_{agg_func}\nFROM data\nGROUP BY {group_col}"
+                        sql_output = f"🔍 SQL equivalent:\n{sql_query}\n\n"
+
+                        # Print SQL query and response
+                        print("\n" + "="*80)
+                        print("🔧 SQL OPERATION EXECUTED:")
+                        print("="*80)
+                        print(sql_query)
+                        print("="*80 + "\n")
+
+                        print("\n" + "="*80)
+                        print("📊 OPERATION RESPONSE:")
+                        print("="*80)
+                        print(f"Rows returned: {len(result)}")
+                        print("\nGrouped data:")
+                        print(result.to_string(index=False))
+                        print("="*80 + "\n")
 
                         output = sql_output + f"Grouped by '{group_col}' with {agg_func} of '{agg_col}':\n\n"
                         output += result.to_string(index=False)
@@ -300,7 +369,23 @@ class ProcessSpreadsheetTool(BaseTool):
                         spreadsheet_state.history.append(f"Grouped by {group_col}, {agg_func}")
 
                         # Show SQL equivalent
-                        sql_output = f"🔍 SQL equivalent:\nSELECT {group_col}, {agg_func.upper()}(*)\nFROM data\nGROUP BY {group_col}\n\n"
+                        sql_query = f"SELECT {group_col}, {agg_func.upper()}(*)\nFROM data\nGROUP BY {group_col}"
+                        sql_output = f"🔍 SQL equivalent:\n{sql_query}\n\n"
+
+                        # Print SQL query and response
+                        print("\n" + "="*80)
+                        print("🔧 SQL OPERATION EXECUTED:")
+                        print("="*80)
+                        print(sql_query)
+                        print("="*80 + "\n")
+
+                        print("\n" + "="*80)
+                        print("📊 OPERATION RESPONSE:")
+                        print("="*80)
+                        print(f"Rows returned: {len(result)}")
+                        print("\nGrouped data:")
+                        print(result.to_string(index=False))
+                        print("="*80 + "\n")
 
                         return sql_output + f"Grouped by '{group_col}':\n\n{result.to_string(index=False)}"
 
